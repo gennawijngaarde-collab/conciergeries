@@ -16,6 +16,7 @@ const RESERVED = new Set([
   'conciergerie',
   'blog',
   'contact',
+  'internationale',
   'devis',
   'faq',
   'compte',
