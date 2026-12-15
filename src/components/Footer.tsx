@@ -17,6 +17,8 @@ const Footer = () => {
       { label: 'FAQ', path: '/faq' },
       { label: 'Devenir partenaire', path: '/devenir-partenaire' },
       { label: 'Contact', path: '/contact' },
+      { label: 'Internationale', path: '/internationale' },
+      { label: 'Afrique', path: '/pays-afrique-francophone' },
     ],
     topCities: [
       { label: 'Paris', path: '/conciergeries?city=Paris' },

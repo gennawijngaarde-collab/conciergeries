@@ -14,6 +14,7 @@ const ConciergerieDetail = lazy(() => import('@/pages/ConciergerieDetail'));
 const Blog = lazy(() => import('@/pages/Blog'));
 const BlogPost = lazy(() => import('@/pages/BlogPost'));
 const Contact = lazy(() => import('@/pages/Contact'));
+const Internationale = lazy(() => import('@/pages/Internationale'));
 const MentionsLegales = lazy(() =>
   import('@/pages/Legal').then((m) => ({ default: m.MentionsLegales })),
 );
@@ -100,6 +101,7 @@ function App() {
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/internationale" element={<Internationale />} />
             <Route path="/devenir-partenaire" element={<DevenirPartenaire />} />
             <Route path="/devis" element={<Devis />} />
             <Route path="/faq" element={<FAQ />} />
