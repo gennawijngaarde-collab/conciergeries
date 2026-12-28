@@ -6,7 +6,7 @@ import MyProfileButton from '@/components/MyProfileButton';
 import { useAuth } from '@/context/AuthContext';
 
 const internationalLinks = [
-  { path: '/pays-afrique-francophone', label: 'Afrique' },
+  { path: '/afrique', label: 'Afrique' },
 ];
 
 const compactNavPaths = ['/hub', '/outils-airbnb', '/faq', '/contact'];
@@ -119,7 +119,7 @@ const Header = () => {
               <Link
                 to="/internationale"
                 className={`px-2.5 py-2 rounded-lg text-sm font-medium transition-all inline-flex items-center gap-1 whitespace-nowrap ${
-                  isActive('/internationale') || isActive('/pays-afrique-francophone')
+                  isActive('/internationale') || isActive('/afrique')
                     ? 'bg-blue-600 text-white'
                     : 'text-gray-700 hover:bg-gray-100 hover:text-blue-600'
                 }`}
@@ -213,7 +213,7 @@ const Header = () => {
                 to="/internationale"
                 onClick={closeMobileMenu}
                 className={`px-4 py-3 rounded-lg text-base font-medium transition-all min-h-11 flex items-center ${
-                  isActive('/internationale')
+                  isActive('/internationale') || isActive('/afrique')
                     ? 'bg-blue-600 text-white'
                     : 'text-gray-700 hover:bg-gray-100 hover:text-blue-600'
                 }`}

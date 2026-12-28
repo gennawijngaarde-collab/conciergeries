@@ -18,7 +18,7 @@ const Footer = () => {
       { label: 'Devenir partenaire', path: '/devenir-partenaire' },
       { label: 'Contact', path: '/contact' },
       { label: 'Internationale', path: '/internationale' },
-      { label: 'Afrique', path: '/pays-afrique-francophone' },
+      { label: 'Afrique', path: '/afrique' },
     ],
     topCities: [
       { label: 'Paris', path: '/conciergeries?city=Paris' },
@@ -93,9 +93,15 @@ const Footer = () => {
             <ul className="space-y-3">
               {footerLinks.navigation.map((link) => (
                 <li key={link.path}>
-                  <Link to={link.path} className="text-gray-400 hover:text-white transition-colors text-sm">
-                    {link.label}
-                  </Link>
+                  {link.path.startsWith('http') ? (
+                    <a href={link.path} className="text-gray-400 hover:text-white transition-colors text-sm">
+                      {link.label}
+                    </a>
+                  ) : (
+                    <Link to={link.path} className="text-gray-400 hover:text-white transition-colors text-sm">
+                      {link.label}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

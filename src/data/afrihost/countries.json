@@ -1,0 +1,213 @@
+[
+  {
+    "code": "MA",
+    "nom": "Morocco",
+    "nomFr": "Maroc",
+    "drapeau": "🇲🇦",
+    "villes": [
+      "Marrakech",
+      "Casablanca",
+      "Rabat",
+      "Agadir",
+      "Essaouira"
+    ]
+  },
+  {
+    "code": "TN",
+    "nom": "Tunisia",
+    "nomFr": "Tunisie",
+    "drapeau": "🇹🇳",
+    "villes": [
+      "Djerba",
+      "Tunis",
+      "Sidi Bou Said"
+    ]
+  },
+  {
+    "code": "SN",
+    "nom": "Senegal",
+    "nomFr": "Sénégal",
+    "drapeau": "🇸🇳",
+    "villes": [
+      "Dakar",
+      "Saly",
+      "Cap Skirring"
+    ]
+  },
+  {
+    "code": "CI",
+    "nom": "Côte d'Ivoire",
+    "nomFr": "Côte d'Ivoire",
+    "drapeau": "🇨🇮",
+    "villes": [
+      "Abidjan",
+      "Assinie",
+      "Grand-Bassam"
+    ]
+  },
+  {
+    "code": "MG",
+    "nom": "Madagascar",
+    "nomFr": "Madagascar",
+    "drapeau": "🇲🇬",
+    "villes": [
+      "Antananarivo",
+      "Toamasina",
+      "Nosy Be"
+    ]
+  },
+  {
+    "code": "MU",
+    "nom": "Mauritius",
+    "nomFr": "Maurice",
+    "drapeau": "🇲🇺",
+    "villes": [
+      "Cap Malheureux",
+      "Grand Baie",
+      "Port Louis"
+    ]
+  },
+  {
+    "code": "SC",
+    "nom": "Seychelles",
+    "nomFr": "Seychelles",
+    "drapeau": "🇸🇨",
+    "villes": [
+      "Mahé",
+      "Praslin",
+      "La Digue"
+    ]
+  },
+  {
+    "code": "ZA",
+    "nom": "South Africa",
+    "nomFr": "Afrique du Sud",
+    "drapeau": "🇿🇦",
+    "villes": [
+      "Le Cap",
+      "Johannesburg",
+      "Durban"
+    ]
+  },
+  {
+    "code": "KE",
+    "nom": "Kenya",
+    "nomFr": "Kenya",
+    "drapeau": "🇰🇪",
+    "villes": [
+      "Nairobi",
+      "Mombasa",
+      "Diani Beach"
+    ]
+  },
+  {
+    "code": "TZ",
+    "nom": "Tanzania",
+    "nomFr": "Tanzanie",
+    "drapeau": "🇹🇿",
+    "villes": [
+      "Zanzibar",
+      "Dar es Salaam",
+      "Arusha"
+    ]
+  },
+  {
+    "code": "EG",
+    "nom": "Egypt",
+    "nomFr": "Égypte",
+    "drapeau": "🇪🇬",
+    "villes": [
+      "Le Caire",
+      "Sharm El-Sheikh",
+      "Hurghada"
+    ]
+  },
+  {
+    "code": "GH",
+    "nom": "Ghana",
+    "nomFr": "Ghana",
+    "drapeau": "🇬🇭",
+    "villes": [
+      "Accra",
+      "Kumasi",
+      "Cape Coast"
+    ]
+  },
+  {
+    "code": "NG",
+    "nom": "Nigeria",
+    "nomFr": "Nigeria",
+    "drapeau": "🇳🇬",
+    "villes": [
+      "Lagos",
+      "Abuja",
+      "Ibadan"
+    ]
+  },
+  {
+    "code": "RW",
+    "nom": "Rwanda",
+    "nomFr": "Rwanda",
+    "drapeau": "🇷🇼",
+    "villes": [
+      "Kigali",
+      "Gisenyi",
+      "Butare"
+    ]
+  },
+  {
+    "code": "ET",
+    "nom": "Ethiopia",
+    "nomFr": "Éthiopie",
+    "drapeau": "🇪🇹",
+    "villes": [
+      "Addis Abeba",
+      "Gondar",
+      "Lalibela"
+    ]
+  },
+  {
+    "code": "CV",
+    "nom": "Cape Verde",
+    "nomFr": "Cap Vert",
+    "drapeau": "🇨🇻",
+    "villes": [
+      "Sal",
+      "Santiago",
+      "Boa Vista"
+    ]
+  },
+  {
+    "code": "NA",
+    "nom": "Namibia",
+    "nomFr": "Namibie",
+    "drapeau": "🇳🇦",
+    "villes": [
+      "Windhoek",
+      "Swakopmund",
+      "Walvis Bay"
+    ]
+  },
+  {
+    "code": "BW",
+    "nom": "Botswana",
+    "nomFr": "Botswana",
+    "drapeau": "🇧🇼",
+    "villes": [
+      "Gaborone",
+      "Maun",
+      "Kasane"
+    ]
+  },
+  {
+    "code": "ZM",
+    "nom": "Zambia",
+    "nomFr": "Zambie",
+    "drapeau": "🇿🇲",
+    "villes": [
+      "Lusaka",
+      "Livingstone",
+      "Ndola"
+    ]
+  }
+]
