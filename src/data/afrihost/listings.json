@@ -729,5 +729,472 @@
     ],
     "siteWeb": "https://www.namokoproperty.com/services",
     "commission": "Sur devis"
+  },
+  {
+    "id": "tn2",
+    "nom": "Conciergerie Nesma",
+    "pays": "TN",
+    "ville": "Tunis",
+    "description": "Conciergerie Airbnb en Tunisie, de Tunis à Djerba. Photos, tarification dynamique, accueil 24h/24, ménage et virement mensuel.",
+    "services": [
+      "Annonce et photographie",
+      "Tarification dynamique",
+      "Conciergerie 24/7",
+      "Ménage et linge",
+      "Maintenance",
+      "Reporting mensuel"
+    ],
+    "telephone": "+216 96 351 401",
+    "email": "contact@conciergerienesma.com",
+    "siteWeb": "https://www.conciergerienesma.com/",
+    "commission": "20%"
+  },
+  {
+    "id": "tn3",
+    "nom": "The Landlord",
+    "pays": "TN",
+    "ville": "Tunis",
+    "description": "Conciergerie tunisienne depuis 2019, plus de 120 logements à La Marsa, Sidi Bou Saïd, Hammamet et Djerba.",
+    "services": [
+      "Gestion complète",
+      "Ménage professionnel",
+      "Accueil voyageurs",
+      "Maintenance",
+      "Optimisation tarifaire",
+      "Conciergerie 24/7"
+    ],
+    "telephone": "+216 58 59 59 00",
+    "email": "contact@thelandlord.tn",
+    "siteWeb": "https://thelandlord.tn/",
+    "commission": "20% à 25% HT"
+  },
+  {
+    "id": "tn4",
+    "nom": "My Villa Rise",
+    "pays": "TN",
+    "ville": "Djerba",
+    "description": "Gestion de villas à Djerba depuis Midoun. Annonces Airbnb et Booking, accueil, contrôle avant arrivée, ménage et piscine en option.",
+    "services": [
+      "Publication d'annonce",
+      "Accueil des voyageurs",
+      "Contrôle avant arrivée",
+      "Ménage",
+      "Entretien piscine",
+      "Suivi propriétaire"
+    ],
+    "telephone": "+216 99 573 082",
+    "email": "contact@myvillarise.com",
+    "siteWeb": "https://www.myvillarise.com/gestion-locative",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "tn5",
+    "nom": "My Easy Conciergerie",
+    "pays": "TN",
+    "ville": "Djerba",
+    "description": "Gestion de locations courte durée à Djerba et Zarzis : annonces, réservations, accueil, ménage, linge et suivi propriétaire.",
+    "services": [
+      "Optimisation d'annonce",
+      "Tarification dynamique",
+      "Gestion des réservations",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Maintenance"
+    ],
+    "telephone": "+33 7 68 80 78 85",
+    "email": "contact@myeasyconciergerie.org",
+    "siteWeb": "https://myeasyconciergerie.org/en/short-term-rental-in-tunisia",
+    "commission": "30% HT"
+  },
+  {
+    "id": "ci2",
+    "nom": "Ivory Stays",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "description": "Conciergerie Airbnb et gestion locative à Abidjan pour propriétaires, y compris la diaspora. Lancement d'annonce, voyageurs et relevé mensuel.",
+    "services": [
+      "Lancement Airbnb",
+      "Gestion des voyageurs",
+      "Ménage",
+      "Entretien",
+      "Relevé mensuel",
+      "Rénovation"
+    ],
+    "telephone": "+225 07 57 56 56 14",
+    "email": "ivorystaysi@gmail.com",
+    "siteWeb": "https://ivorystaysci.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ci3",
+    "nom": "Eya Conciergerie",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "description": "Gestion complète de biens à Abidjan, notamment Riviera, Angré et Deux Plateaux : annonces, check-in, ménage et conciergerie 24h/24.",
+    "services": [
+      "Création d'annonces",
+      "Check-in et check-out",
+      "Photographie",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie 24/7"
+    ],
+    "telephone": "+225 07 07 44 04 71",
+    "siteWeb": "https://www.eyaconciergerie.com/about-us",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ci4",
+    "nom": "Prestige Stay CI",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "description": "Conciergerie Airbnb à Abidjan, Assinie et Grand-Bassam. Réservations, accueil, ménage, maintenance et assistance 24h/24.",
+    "services": [
+      "Gestion des réservations",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Assistance 24/7",
+      "Maintenance",
+      "Reporting"
+    ],
+    "telephone": "+225 01 60 13 83 35",
+    "email": "contact@prestigestayci.com",
+    "siteWeb": "https://prestigestayci.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ci5",
+    "nom": "Ayyoka",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "description": "Gestion de locations courte durée à Abidjan depuis 2019. Préparation du bien, annonces, accueil, ménage et relevé mensuel.",
+    "services": [
+      "Photographie et annonce",
+      "Diffusion plateformes",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Maintenance",
+      "Reporting mensuel"
+    ],
+    "telephone": "+33 6 21 66 07 83",
+    "email": "info@ayyoka.com",
+    "siteWeb": "https://www.ayyoka.com/en/proprietaires.html",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "mu2",
+    "nom": "Keys.mu",
+    "pays": "MU",
+    "ville": "Grand Baie",
+    "description": "Conciergerie Airbnb et Booking dans le nord de Maurice, de Pointe aux Piments à Grand Gaube. Gestion digitale ou gestion 360°.",
+    "services": [
+      "Création d'annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie"
+    ],
+    "telephone": "+230 5 747 74 93",
+    "siteWeb": "https://keys.mu/",
+    "commission": "Dès 9,9%"
+  },
+  {
+    "id": "mu3",
+    "nom": "BNB Maurice",
+    "pays": "MU",
+    "ville": "Grand Baie",
+    "description": "Conciergerie familiale dans le nord de Maurice. Gestion clé en main des villas, accueil, ménage hôtelier et assistance 24h/24.",
+    "services": [
+      "Tarification dynamique",
+      "Annonces Airbnb et Booking",
+      "Accueil personnalisé",
+      "Ménage hôtelier",
+      "Assistance 24/7",
+      "Reporting mensuel"
+    ],
+    "telephone": "+230 5832 7052",
+    "email": "frederic@bnbmaurice.com",
+    "siteWeb": "https://www.bnbmaurice.com/",
+    "commission": "20% à 25% TTC"
+  },
+  {
+    "id": "mu4",
+    "nom": "Mauricéa Conciergerie",
+    "pays": "MU",
+    "ville": "Grand Baie",
+    "description": "Gestion clé en main de locations courte durée dans le nord de Maurice : accueil, ménage, réservations et conciergerie 7j/7.",
+    "services": [
+      "Gestion des réservations",
+      "Accueil voyageurs",
+      "Ménage professionnel",
+      "Entretien du bien",
+      "Conciergerie 7j/7"
+    ],
+    "telephone": "+230 5453 8132",
+    "email": "contact@mauricea-conciergerie.com",
+    "siteWeb": "https://mauricea-conciergerie.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "mu5",
+    "nom": "Host Agents Maurice",
+    "pays": "MU",
+    "ville": "Grand Baie",
+    "description": "Gestion Airbnb à Maurice, basée à Grand Baie. Photos, annonces, check-in, ménage et conciergerie 24h/24.",
+    "services": [
+      "Création d'annonce",
+      "Photos professionnelles",
+      "Check-in et check-out",
+      "Conciergerie 24/7",
+      "Ménage et linge",
+      "Maintenance"
+    ],
+    "telephone": "+27 87 238 1796",
+    "email": "info@hostagents.mu",
+    "siteWeb": "https://hostagents.mu/",
+    "commission": "À partir de 15%"
+  },
+  {
+    "id": "sc2",
+    "nom": "MJ Pillay Property Management",
+    "pays": "SC",
+    "ville": "Mahé",
+    "description": "Gestion de locations courte et longue durée à Mahé. Réservations, voyageurs, tarification, annonces et check-in.",
+    "services": [
+      "Gestion des réservations",
+      "Check-in et check-out",
+      "Tarification dynamique",
+      "Optimisation d'annonces",
+      "Synchronisation calendriers"
+    ],
+    "email": "hello@mjpillay.com",
+    "siteWeb": "https://mjpillay.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "sc3",
+    "nom": "All Stars Property Management",
+    "pays": "SC",
+    "ville": "Mahé",
+    "description": "Gestion de propriétés locatives haut de gamme aux Seychelles, avec une équipe formée à l'accueil de séjours exigeants.",
+    "services": [
+      "Gestion locative",
+      "Accueil des voyageurs",
+      "Services haut de gamme",
+      "Suivi propriétaire"
+    ],
+    "telephone": "+33 7 89 80 95 55",
+    "email": "contact@my-allstars.com",
+    "siteWeb": "https://www.my-allstars.com/about-us",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "sc4",
+    "nom": "Moominia Property Management",
+    "pays": "SC",
+    "ville": "Mahé",
+    "description": "Gestion immobilière aux Seychelles : entretien du bien, recherche de locataires et locations courte ou longue durée.",
+    "services": [
+      "Entretien du bien",
+      "Locations courte durée",
+      "Locations longue durée",
+      "Sélection des locataires",
+      "Suivi propriétaire"
+    ],
+    "telephone": "+248 2 600 777",
+    "email": "info@moominia.com",
+    "siteWeb": "https://moominia.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "sc5",
+    "nom": "Julius Homes",
+    "pays": "SC",
+    "ville": "Mahé",
+    "description": "Gestion de locations de vacances, y compris aux Seychelles. Annonces, tarifs, voyageurs, ménage et portail propriétaire.",
+    "services": [
+      "Gestion d'annonces",
+      "Photographie",
+      "Optimisation des tarifs",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.juliushomes.com/homeowners/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "rw2",
+    "nom": "KERUB",
+    "pays": "RW",
+    "ville": "Kigali",
+    "description": "Gestion de séjours courte durée et d'appartements Airbnb à Kigali : voyageurs, ménage, tarifs et relevé mensuel.",
+    "services": [
+      "Sélection des voyageurs",
+      "Check-in et check-out",
+      "Ménage et linge",
+      "Tarification",
+      "Relevé mensuel",
+      "Maintenance"
+    ],
+    "telephone": "+250 792 004 709",
+    "email": "enquiries@kerubem.com",
+    "siteWeb": "https://www.kerubem.com/services/short-stay-management",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "rw3",
+    "nom": "Zuristay",
+    "pays": "RW",
+    "ville": "Kigali",
+    "description": "Gestion de logements pour propriétaires à Kigali. Annonces, réservations, check-in, ménage et reversement mensuel.",
+    "services": [
+      "Gestion des annonces",
+      "Réservations",
+      "Check-in",
+      "Ménage",
+      "Reporting mensuel"
+    ],
+    "email": "info@zuri-stay.com",
+    "siteWeb": "https://www.zuri-stay.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "rw4",
+    "nom": "Huza Realty Solutions",
+    "pays": "RW",
+    "ville": "Kigali",
+    "description": "Gestion Airbnb et locations de vacances à Kigali : annonces, tarification, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces et marketing",
+      "Tarification dynamique",
+      "Sélection des voyageurs",
+      "Communication 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "telephone": "+250 787 550 632",
+    "siteWeb": "https://hrs.huzagateway.com/short-term-rental-management/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "rw5",
+    "nom": "Akouma Ventures",
+    "pays": "RW",
+    "ville": "Kigali",
+    "description": "Gestion locative à Kigali pour propriétaires, y compris la diaspora. Annonces, réservations, conciergerie, ménage et reporting.",
+    "services": [
+      "Annonces et photographie",
+      "Réservations",
+      "Conciergerie",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "telephone": "+250 781 562 914",
+    "email": "info@akouma-ventures.com",
+    "siteWeb": "https://www.akouma-ventures.com/real-estate/manage",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "et2",
+    "nom": "Precision Real Estate",
+    "pays": "ET",
+    "ville": "Addis Abeba",
+    "description": "Gestion d'appartements meublés en court séjour à Addis-Abeba, notamment Bole, 4 Kilo et Meskel Flower, réservables sur Airbnb.",
+    "services": [
+      "Gestion court séjour",
+      "Appartements meublés",
+      "Maintenance",
+      "Sécurité 24h",
+      "Suivi propriétaire"
+    ],
+    "telephone": "+251 91 140 0729",
+    "email": "info@precisionrealestateplc.com",
+    "siteWeb": "https://precisionrealestateplc.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "et3",
+    "nom": "Apex Property Management",
+    "pays": "ET",
+    "ville": "Addis Abeba",
+    "description": "Gestion de maisons d'hôtes et de logements meublés à Addis-Abeba, avec accueil voyageurs et suivi des biens.",
+    "services": [
+      "Gestion de logements",
+      "Accueil voyageurs",
+      "Entretien",
+      "Réservations",
+      "Suivi propriétaire"
+    ],
+    "telephone": "+251 99 713 9093",
+    "siteWeb": "https://apexguesthouse.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "et4",
+    "nom": "Stay Grandly",
+    "pays": "ET",
+    "ville": "Addis Abeba",
+    "description": "Gestion de locations courte durée à Addis-Abeba, notamment à Bole. Cinq logements gérés sur Airbnb, Booking.com et Vrbo.",
+    "services": [
+      "Gestion Airbnb",
+      "Sélection des voyageurs",
+      "Accueil",
+      "Ménage",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.booking.com/hotel/et/stay-grandly-meskel-flower-bole-2br-luxury-apt.html",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "et5",
+    "nom": "Addis Ababa Property Management",
+    "pays": "ET",
+    "ville": "Addis Abeba",
+    "description": "Gestion d'appartements meublés à Addis-Abeba pour séjours courts, longs et locations avec services.",
+    "services": [
+      "Gestion d'appartements meublés",
+      "Séjours courts",
+      "Entretien",
+      "Inspections",
+      "Suivi propriétaire"
+    ],
+    "telephone": "+251 29 089 70",
+    "siteWeb": "https://www.addisababapropertymanagement.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bw2",
+    "nom": "Blissful Lvng",
+    "pays": "BW",
+    "ville": "Gaborone",
+    "description": "Préparation et gestion Airbnb à Gaborone : aménagement, mise en location et suivi du logement.",
+    "services": [
+      "Aménagement Airbnb",
+      "Mise en location",
+      "Gestion Airbnb",
+      "Suivi du logement"
+    ],
+    "siteWeb": "https://www.linkedin.com/company/blissful-lvng",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bw3",
+    "nom": "Jennifer Baendi",
+    "pays": "BW",
+    "ville": "Gaborone",
+    "description": "Gestion Airbnb et Booking.com à Gaborone : annonces, voyageurs, ménage, calendrier et suivi des revenus.",
+    "services": [
+      "Création d'annonces",
+      "Communication voyageurs",
+      "Coordination du ménage",
+      "Gestion du calendrier",
+      "Suivi financier",
+      "Gestion des avis"
+    ],
+    "siteWeb": "https://www.linkedin.com/in/jennifer-baendi-5959a1214",
+    "commission": "Sur devis"
   }
 ]
