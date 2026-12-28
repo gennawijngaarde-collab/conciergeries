@@ -18,7 +18,7 @@ const Footer = () => {
       { label: 'Devenir partenaire', path: '/devenir-partenaire' },
       { label: 'Contact', path: '/contact' },
       { label: 'Internationale', path: '/internationale' },
-      { label: 'Afrique', path: 'https://n5ve6hwpbccck.kimi.page' },
+      { label: 'Afrique', path: '/afrique' },
     ],
     topCities: [
       { label: 'Paris', path: '/conciergeries?city=Paris' },

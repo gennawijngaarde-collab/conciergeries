@@ -6,7 +6,7 @@ import MyProfileButton from '@/components/MyProfileButton';
 import { useAuth } from '@/context/AuthContext';
 
 const internationalLinks = [
-  { href: 'https://n5ve6hwpbccck.kimi.page', label: 'Afrique' },
+  { path: '/afrique', label: 'Afrique' },
 ];
 
 const compactNavPaths = ['/hub', '/outils-airbnb', '/faq', '/contact'];
@@ -119,7 +119,7 @@ const Header = () => {
               <Link
                 to="/internationale"
                 className={`px-2.5 py-2 rounded-lg text-sm font-medium transition-all inline-flex items-center gap-1 whitespace-nowrap ${
-                  isActive('/internationale')
+                  isActive('/internationale') || isActive('/afrique')
                     ? 'bg-blue-600 text-white'
                     : 'text-gray-700 hover:bg-gray-100 hover:text-blue-600'
                 }`}
@@ -131,13 +131,13 @@ const Header = () => {
               <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute right-0 top-full z-50 min-w-44 pt-1">
                 <div className="rounded-lg border border-gray-100 bg-white py-1 shadow-lg">
                   {internationalLinks.map((link) => (
-                    <a
-                      key={link.href}
-                      href={link.href}
+                    <Link
+                      key={link.path}
+                      to={link.path}
                       className="block px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100 hover:text-blue-600"
                     >
                       {link.label}
-                    </a>
+                    </Link>
                   ))}
                 </div>
               </div>
@@ -213,7 +213,7 @@ const Header = () => {
                 to="/internationale"
                 onClick={closeMobileMenu}
                 className={`px-4 py-3 rounded-lg text-base font-medium transition-all min-h-11 flex items-center ${
-                  isActive('/internationale')
+                  isActive('/internationale') || isActive('/afrique')
                     ? 'bg-blue-600 text-white'
                     : 'text-gray-700 hover:bg-gray-100 hover:text-blue-600'
                 }`}
@@ -221,14 +221,18 @@ const Header = () => {
                 Internationale
               </Link>
               {internationalLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
+                <Link
+                  key={link.path}
+                  to={link.path}
                   onClick={closeMobileMenu}
-                  className="px-4 py-3 pl-8 rounded-lg text-base font-medium transition-all min-h-11 flex items-center text-gray-700 hover:bg-gray-100 hover:text-blue-600"
+                  className={`px-4 py-3 pl-8 rounded-lg text-base font-medium transition-all min-h-11 flex items-center ${
+                    isActive(link.path)
+                      ? 'bg-blue-600 text-white'
+                      : 'text-gray-700 hover:bg-gray-100 hover:text-blue-600'
+                  }`}
                 >
                   {link.label}
-                </a>
+                </Link>
               ))}
 
               <div className="border-t border-gray-100 my-2 pt-2 space-y-1">

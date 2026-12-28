@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -5,7 +6,7 @@ import { Card, CardContent } from '@/components/ui/card';
 const markets = [
   {
     name: 'Afrique',
-    path: 'https://n5ve6hwpbccck.kimi.page',
+    path: '/afrique',
     description:
       'AfriHost, l’annuaire des conciergeries Airbnb en Afrique : Maroc, Tunisie, Sénégal, Côte d’Ivoire, Madagascar, Maurice et Seychelles.',
   },
@@ -34,7 +35,7 @@ export default function Internationale() {
                 <h2 className="text-xl font-semibold text-gray-900 mb-2">{market.name}</h2>
                 <p className="text-sm text-gray-600 mb-4">{market.description}</p>
                 <Button asChild className="w-full bg-blue-600 hover:bg-blue-700">
-                  <a href={market.path}>Voir l’annuaire {market.name}</a>
+                  <Link to={market.path}>Voir l’annuaire {market.name}</Link>
                 </Button>
               </CardContent>
             </Card>

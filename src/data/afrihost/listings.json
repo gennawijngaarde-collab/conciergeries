@@ -1,0 +1,293 @@
+[
+  {
+    "id": "ma1",
+    "nom": "Morokeys",
+    "pays": "MA",
+    "ville": "Marrakech",
+    "description": "Leader de la conciergerie Airbnb au Maroc. Gestion locative nouvelle génération pour villas, riads et appartements luxe et premium.",
+    "services": [
+      "Référencement optimisé",
+      "Relation voyageurs 7j/7 24h/24",
+      "Ménage haute qualité",
+      "Entretien garanti",
+      "Maîtrise consommation électricité"
+    ],
+    "siteWeb": "https://www.morokeys.com",
+    "commission": "15% Villa/Riad, 20% Appartement"
+  },
+  {
+    "id": "ma2",
+    "nom": "YourHostHelper Maroc",
+    "pays": "MA",
+    "ville": "Marrakech",
+    "description": "Conciergerie Airbnb avec plus de 10 ans d'expérience. Gestion complète avec 15 services d'hôtellerie et de conciergerie.",
+    "services": [
+      "Gestion complète 15 services",
+      "Photographie professionnelle",
+      "Optimisation tarifs",
+      "Assistance 24/7",
+      "Maintenance préventive"
+    ],
+    "siteWeb": "https://yourhosthelper.com/agences-conciergerie-maroc/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ma3",
+    "nom": "La Conciergerie Rabat",
+    "pays": "MA",
+    "ville": "Rabat",
+    "description": "Spécialiste de la gestion immobilière des biens en location courte durée type Airbnb et Booking dans la région de Rabat.",
+    "services": [
+      "Optimisation annonce",
+      "Photo professionnel",
+      "Gestion réservations",
+      "Checking",
+      "Ménage et blanchisserie",
+      "Communication voyageurs"
+    ],
+    "siteWeb": "https://www.laconciergerierabat.com/",
+    "commission": "20% + forfait ménage/linge"
+  },
+  {
+    "id": "ma4",
+    "nom": "BnB Maroc",
+    "pays": "MA",
+    "ville": "Casablanca",
+    "description": "Gestion de vos locations saisonnières. Rentabilisez votre logement sans contraintes avec un service complet.",
+    "services": [
+      "Création/reprise annonce",
+      "Ménage & linge",
+      "Correspondance voyageurs",
+      "Assistance voyageurs",
+      "Transfert aéroport",
+      "Location voiture"
+    ],
+    "siteWeb": "https://bnbmaroc.ma/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ma5",
+    "nom": "M. Confidential",
+    "pays": "MA",
+    "ville": "Marrakech",
+    "description": "Conciergerie Airbnb au Maroc : gestion complète, optimisation de revenus, sécurité et service pour vos biens immobiliers.",
+    "services": [
+      "Gestion complète",
+      "Optimisation revenus",
+      "Sécurité bien",
+      "Service premium",
+      "Rapports réguliers"
+    ],
+    "siteWeb": "https://mconfidential.ma/conciergerie/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ma6",
+    "nom": "Casa Conciergerie",
+    "pays": "MA",
+    "ville": "Casablanca",
+    "description": "Conciergerie Airbnb à Casablanca. Gestion locative complète pour une sérénité totale.",
+    "services": [
+      "Gestion en ligne",
+      "Gestion voyageurs",
+      "Gestion immobilière",
+      "Photographie professionnel",
+      "Nettoyage professionnel"
+    ],
+    "siteWeb": "https://casa-conciergerie.ma/",
+    "commission": "À partir de 20%"
+  },
+  {
+    "id": "ma7",
+    "nom": "Kazen",
+    "pays": "MA",
+    "ville": "Marrakech",
+    "description": "Gestion locative à Marrakech et conciergerie Airbnb. Sérénité assurée avec une équipe dévouée.",
+    "services": [
+      "Gestion complète",
+      "Optimisation revenus",
+      "Accueil voyageurs",
+      "Ménage professionnel",
+      "Maintenance"
+    ],
+    "siteWeb": "https://kazen.ma/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "tn1",
+    "nom": "YourHostHelper Djerba",
+    "pays": "TN",
+    "ville": "Djerba",
+    "description": "Conciergerie à Djerba avec plus de 10 ans d'expertise en location courte durée. Gestion complète sans engagement.",
+    "services": [
+      "Création et diffusion annonce",
+      "Photographie professionnelle",
+      "Optimisation tarifs",
+      "Gestion calendrier",
+      "Check-in/check-out",
+      "Ménage professionnel",
+      "Assistance 24/7"
+    ],
+    "telephone": "+33 4 93 30 37 96",
+    "email": "djerba@yourhosthelper.com",
+    "siteWeb": "https://yourhosthelper.com/conciergerie-djerba/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "sn1",
+    "nom": "Conciergerie Airbnb Sénégal",
+    "pays": "SN",
+    "ville": "Dakar",
+    "description": "Agence immobilière spécialisée en logements meublés à Dakar. Aide à investir dans la location saisonnière.",
+    "services": [
+      "Gestion locations saisonnières",
+      "Recherche logements meublés",
+      "Investissement locatif",
+      "Accompagnement propriétaires"
+    ],
+    "telephone": "+221 76 563 04 30",
+    "email": "conciergerieairbnbsn@gmail.com",
+    "siteWeb": "https://senhubimmo.com/agences/10504",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "sn2",
+    "nom": "Conciergerie Sénégal",
+    "pays": "SN",
+    "ville": "Dakar",
+    "description": "Partenaire de confiance pour vos investissements au Sénégal. Gestion experte de vos locations meublées.",
+    "services": [
+      "Gestion complète locations",
+      "Maintenance & Entretien",
+      "Marketing & Commercialisation",
+      "Accueil & Conciergerie Premium",
+      "Recherche de Biens"
+    ],
+    "siteWeb": "https://www.conciergerie-senegal.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "sn3",
+    "nom": "Demba Conciergerie",
+    "pays": "SN",
+    "ville": "Dakar",
+    "description": "Gestion complète pour vos locations saisonnières à Dakar. Équipe professionnelle pour villas et appartements.",
+    "services": [
+      "Gestion Airbnb complète",
+      "Accueil invités",
+      "Entretien lieux",
+      "Optimisation rentabilité",
+      "Expériences sur mesure"
+    ],
+    "telephone": "+221 77 542 82 35",
+    "email": "contact@dembaconciergerie.com",
+    "siteWeb": "https://dembaconciergerie.com/conciergerie-airbnb/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ci1",
+    "nom": "Interconfimo",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "description": "Plus de 30 ans d'expérience sur le marché immobilier ivoirien. Service de conciergerie haut de gamme à Abidjan.",
+    "services": [
+      "Gestion locations courte durée",
+      "Accueil locataires",
+      "Check-in/check-out",
+      "Entretien et ménage",
+      "Maintenance technique",
+      "Transfert aéroport",
+      "Location véhicules"
+    ],
+    "siteWeb": "https://interconfimo.com/services-de-conciergerie/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "mg1",
+    "nom": "MadaKey Conciergerie",
+    "pays": "MG",
+    "ville": "Antananarivo",
+    "description": "Conciergerie qui valorise votre bien à Madagascar, sans complexité. Gestion professionnelle de logements en location courte durée.",
+    "services": [
+      "Création et optimisation annonces",
+      "Gestion réservations",
+      "Communication voyageurs",
+      "Ménage professionnel",
+      "Suivi avis",
+      "Optimisation tarifs",
+      "Photographie professionnelle"
+    ],
+    "siteWeb": "https://www.madakey.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "mg2",
+    "nom": "YourHostHelper Antananarivo",
+    "pays": "MG",
+    "ville": "Antananarivo",
+    "description": "Conciergerie Airbnb à Antananarivo. Gestion locative sans stress avec standards hôteliers professionnels.",
+    "services": [
+      "Création annonces optimisées",
+      "Photographie professionnelle",
+      "Gestion tarifaire dynamique",
+      "Check-in/check-out",
+      "Nettoyage professionnel",
+      "Linge et consommables",
+      "Assistance 24/7"
+    ],
+    "siteWeb": "https://yourhosthelper.com/conciergerie/antananarivo/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "mg3",
+    "nom": "YourHostHelper Toamasina",
+    "pays": "MG",
+    "ville": "Toamasina",
+    "description": "Conciergerie Airbnb à Toamasina. Solution complète de gestion locative clé en main sur la côte est.",
+    "services": [
+      "Création et diffusion annonce",
+      "Suivi voyageurs",
+      "Check-in/check-out",
+      "Photographie professionnelle",
+      "Fourniture linge",
+      "Optimisation tarifs",
+      "Nettoyage professionnel"
+    ],
+    "siteWeb": "https://yourhosthelper.com/conciergerie/toamasina/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "mu1",
+    "nom": "YourHostHelper Maurice",
+    "pays": "MU",
+    "ville": "Cap Malheureux",
+    "description": "Conciergerie à l'île Maurice. Gestion complète et personnalisée pour vos locations saisonnières.",
+    "services": [
+      "Relation voyageurs",
+      "Arrivées et départs",
+      "Maintenance et suivi",
+      "Gestion urgences",
+      "Nettoyage professionnel",
+      "Conciergerie 24/7"
+    ],
+    "siteWeb": "https://yourhosthelper.com/en/agences-conciergerie-ile-maurice/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "sc1",
+    "nom": "YourHostHelper Cap Malheureux",
+    "pays": "SC",
+    "ville": "Mahé",
+    "description": "Conciergerie aux Seychelles. Service complet pour libérer les propriétaires du stress quotidien.",
+    "services": [
+      "Relation voyageurs 100%",
+      "Arrivées et départs",
+      "Maintenance quotidienne",
+      "Gestion urgences",
+      "Nettoyage professionnel",
+      "Conciergerie premium"
+    ],
+    "siteWeb": "https://yourhosthelper.com/en/conciergerie-cap-malheureux/",
+    "commission": "Sur devis"
+  }
+]
