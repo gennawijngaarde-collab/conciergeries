@@ -138,12 +138,21 @@ export default function AfriHost() {
     }
     if (query) {
       const needle = query.toLowerCase();
-      results = results.filter(
-        (listing) =>
-          listing.nom.toLowerCase().includes(needle) ||
-          listing.ville.toLowerCase().includes(needle) ||
-          listing.description.toLowerCase().includes(needle),
-      );
+      results = results.filter((listing) => {
+        const country = getAfriHostCountry(listing.pays);
+        const haystack = [
+          listing.nom,
+          listing.ville,
+          listing.description,
+          listing.commission || '',
+          country?.nomFr || '',
+          country?.nom || '',
+          ...listing.services,
+        ]
+          .join(' ')
+          .toLowerCase();
+        return haystack.includes(needle);
+      });
     }
     return results;
   }, [selectedCountry, query]);
@@ -203,21 +212,17 @@ export default function AfriHost() {
             {afriHostCountries.map((country) => {
               const count = afriHostListings.filter((listing) => listing.pays === country.code).length;
               const selected = selectedCountry === country.code;
-              const available = count > 0;
               return (
                 <button
                   key={country.code}
                   type="button"
-                  onClick={() => available && setSelectedCountry(selected ? null : country.code)}
-                  disabled={!available}
+                  onClick={() => setSelectedCountry(selected ? null : country.code)}
                   className={`
                     relative flex items-center gap-2 px-3 py-2 rounded-lg border transition-all duration-200
                     ${
                       selected
                         ? 'bg-amber-50 border-amber-300 shadow-md ring-2 ring-amber-200'
-                        : available
-                          ? 'bg-white border-slate-200 hover:border-amber-300 hover:shadow-md cursor-pointer'
-                          : 'bg-slate-50 border-slate-100 opacity-50 cursor-not-allowed'
+                        : 'bg-white border-slate-200 hover:border-amber-300 hover:shadow-md cursor-pointer'
                     }
                   `}
                 >
@@ -226,11 +231,9 @@ export default function AfriHost() {
                     <span className={`text-sm font-medium ${selected ? 'text-amber-900' : 'text-slate-700'}`}>
                       {country.nomFr}
                     </span>
-                    {available && (
-                      <span className={`text-xs ${selected ? 'text-amber-700' : 'text-slate-500'}`}>
-                        {count} conciergerie{count > 1 ? 's' : ''}
-                      </span>
-                    )}
+                    <span className={`text-xs ${selected ? 'text-amber-700' : 'text-slate-500'}`}>
+                      {count} conciergerie{count > 1 ? 's' : ''}
+                    </span>
                   </div>
                   {selected && (
                     <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-500 rounded-full border-2 border-white" />

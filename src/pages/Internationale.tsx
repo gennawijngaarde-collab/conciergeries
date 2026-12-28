@@ -8,7 +8,7 @@ const markets = [
     name: 'Afrique',
     path: '/afrique',
     description:
-      'AfriHost, l’annuaire des conciergeries Airbnb en Afrique : Maroc, Tunisie, Sénégal, Côte d’Ivoire, Madagascar, Maurice et Seychelles.',
+      'AfriHost, l’annuaire des conciergeries Airbnb en Afrique, avec des fiches pour les 19 pays référencés, du Maroc à l’Afrique australe.',
   },
 ];
 

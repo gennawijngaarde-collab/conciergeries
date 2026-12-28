@@ -289,5 +289,445 @@
     ],
     "siteWeb": "https://yourhosthelper.com/en/conciergerie-cap-malheureux/",
     "commission": "Sur devis"
+  },
+  {
+    "id": "za1",
+    "nom": "Host Agents",
+    "pays": "ZA",
+    "ville": "Le Cap",
+    "description": "Gestion de locations de vacances et conciergerie Airbnb au Cap. Check-in en personne, tarification dynamique et assistance voyageurs 24h/24.",
+    "services": [
+      "Création d'annonce",
+      "Photos professionnelles",
+      "Check-in et check-out",
+      "Conciergerie 24/7",
+      "Ménage et linge",
+      "Maintenance"
+    ],
+    "telephone": "+27 87 238 1796",
+    "email": "info@hostagents.co.za",
+    "siteWeb": "https://www.hostagents.co.za/holiday-property-management-cape-town/",
+    "commission": "À partir de 15%"
+  },
+  {
+    "id": "za2",
+    "nom": "Mafadi Air",
+    "pays": "ZA",
+    "ville": "Johannesburg",
+    "description": "Gestion Airbnb complète à Johannesburg, Durban et au Cap : annonce, conciergerie, ménage et tarification dynamique.",
+    "services": [
+      "Photographie professionnelle",
+      "Conciergerie voyageurs",
+      "Ménage et maintenance",
+      "Tarification dynamique",
+      "Création d'annonces",
+      "Guides d'arrivée"
+    ],
+    "telephone": "+27 11 610 9900",
+    "email": "reservations@mafadiair.co.za",
+    "siteWeb": "https://www.mafadiair.co.za/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "za3",
+    "nom": "Host Agents Durban",
+    "pays": "ZA",
+    "ville": "Durban",
+    "description": "Conciergerie Airbnb à Durban : photos, calendrier, accueil des voyageurs, ménage et assistance 24h/24.",
+    "services": [
+      "Photos professionnelles",
+      "Gestion du calendrier",
+      "Conciergerie 24/7",
+      "Check-in et check-out",
+      "Ménage et linge",
+      "Relevés propriétaires"
+    ],
+    "telephone": "+27 87 238 1796",
+    "email": "info@hostagents.co.za",
+    "siteWeb": "https://www.hostagents.co.za/airbnb-concierge-durban/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ke1",
+    "nom": "Goldstay",
+    "pays": "KE",
+    "ville": "Nairobi",
+    "description": "Gestion locative courte durée à Nairobi : photos, tarifs, voyageurs, ménage et maintenance, avec relevé mensuel.",
+    "services": [
+      "Annonce et photographie",
+      "Tarification dynamique",
+      "Communication voyageurs 24/7",
+      "Ménage",
+      "Maintenance",
+      "Relevés mensuels"
+    ],
+    "telephone": "+254 702 471 993",
+    "siteWeb": "https://goldstay.co.ke/airbnb-management",
+    "commission": "20% des revenus"
+  },
+  {
+    "id": "ke2",
+    "nom": "Diani Stays",
+    "pays": "KE",
+    "ville": "Diani Beach",
+    "description": "Gestion d'appartements, maisons et villas à Diani Beach. Annonces, voyageurs, ménage et rapports mensuels.",
+    "services": [
+      "Gestion des annonces",
+      "Sélection des voyageurs",
+      "Supervision du ménage",
+      "Rapports mensuels",
+      "Équipe locale",
+      "Assistance WhatsApp"
+    ],
+    "telephone": "+254 780 110 472",
+    "email": "hello.dianistays@gmail.com",
+    "siteWeb": "https://dianistays.com/owners",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "tz1",
+    "nom": "Zanzibar Stays",
+    "pays": "TZ",
+    "ville": "Zanzibar",
+    "description": "Gestion locative à Zanzibar depuis 2021, licenciée par la Zanzibar Commission for Tourism. Appartements et villas à Paje, Jambiani et dans le nord.",
+    "services": [
+      "Annonces et tarification",
+      "Accueil voyageurs",
+      "Ménage et maintenance",
+      "Rapports propriétaires",
+      "Conciergerie séjours",
+      "Transferts et activités"
+    ],
+    "telephone": "+255 776 099 969",
+    "email": "contact@zanzibarstays.com",
+    "siteWeb": "https://zanzibarstays.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "tz2",
+    "nom": "Von Zenj Real Estate",
+    "pays": "TZ",
+    "ville": "Zanzibar",
+    "description": "Gestion Airbnb et Booking.com à Stone Town, avec conciergerie, ménage et suivi propriétaire selon la formule choisie.",
+    "services": [
+      "Distribution des réservations",
+      "Gestion complète courte durée",
+      "Conciergerie",
+      "Ménage et linge",
+      "Maintenance",
+      "Reporting propriétaire"
+    ],
+    "telephone": "+255 769 391 802",
+    "email": "info@realestate.co.tz",
+    "siteWeb": "https://realestate.co.tz/property-management",
+    "commission": "À partir de 18%"
+  },
+  {
+    "id": "eg1",
+    "nom": "Chez Marie Hospitality",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Conciergerie et gestion de locations courte durée au Caire, basée à Maadi. Annonces, voyageurs, ménage et tarification.",
+    "services": [
+      "Ameublement",
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Conciergerie 24/7",
+      "Ménage hôtelier",
+      "Maintenance"
+    ],
+    "telephone": "+20 155 885 7795",
+    "email": "help@chezmariehospitality.com",
+    "siteWeb": "https://chezmariehospitality.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "eg2",
+    "nom": "Mazar Stays",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion Airbnb au Caire, du co-hosting à la gestion complète avec check-in, ménage et suivi propriétaire.",
+    "services": [
+      "Gestion d'annonce",
+      "Marketing multi-canal",
+      "Check-in et check-out",
+      "Coordination ménage",
+      "Suivi propriétaire",
+      "Tarification"
+    ],
+    "siteWeb": "https://www.mazarstays.com/list-your-home",
+    "commission": "De 5% à 20%"
+  },
+  {
+    "id": "gh1",
+    "nom": "Sky Suites",
+    "pays": "GH",
+    "ville": "Accra",
+    "description": "Gestion Airbnb à Accra, plus de 100 logements. Tarification, assistance voyageurs 24/7, ménage et maintenance.",
+    "services": [
+      "Tarification dynamique",
+      "Assistance voyageurs 24/7",
+      "Ménage et maintenance",
+      "Diffusion multi-plateformes",
+      "Photographie",
+      "Reporting mensuel"
+    ],
+    "telephone": "+233 27 099 7700",
+    "email": "ceo@skysuites.pro",
+    "siteWeb": "https://skysuites.pro/",
+    "commission": "À partir de 15%"
+  },
+  {
+    "id": "gh2",
+    "nom": "KORÉ",
+    "pays": "GH",
+    "ville": "Accra",
+    "description": "Gestion d'hébergements et conciergerie à Airport Residential, Accra : voyageurs, transferts, ménage et suivi propriétaire.",
+    "services": [
+      "Gestion locative",
+      "Conciergerie voyageurs",
+      "Transferts aéroport",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "telephone": "+233 55 449 8581",
+    "email": "info@kore.com.gh",
+    "siteWeb": "https://kore.com.gh/our-services/concierge-services/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ng1",
+    "nom": "Avantgora",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion short-let à Lekki, Lagos : annonces, tarification, voyageurs, check-in, ménage et maintenance.",
+    "services": [
+      "Audit du bien",
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Conciergerie séjour",
+      "Ménage",
+      "Maintenance"
+    ],
+    "telephone": "+234 817 000 0650",
+    "email": "solutions@avantgora.com",
+    "siteWeb": "https://avantgora.com/shortlet-management",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ng2",
+    "nom": "Apartments.ng",
+    "pays": "NG",
+    "ville": "Abuja",
+    "description": "Gestion complète de locations courte durée à Lagos et Abuja : annonces, voyageurs, check-in, ménage, énergie et reversement mensuel.",
+    "services": [
+      "Annonces et marketing",
+      "Tarification dynamique",
+      "Sélection des voyageurs",
+      "Check-in en personne",
+      "Ménage et linge",
+      "Gestion de l'énergie"
+    ],
+    "siteWeb": "https://apartments.ng/managed-shortlets-p73",
+    "commission": "25% du revenu brut"
+  },
+  {
+    "id": "rw1",
+    "nom": "Green Peak Stays",
+    "pays": "RW",
+    "ville": "Kigali",
+    "description": "Co-hosting et gestion Airbnb à Kigali pour les propriétaires. Annonces, voyageurs, check-in, ménage et suivi mensuel.",
+    "services": [
+      "Optimisation d'annonce",
+      "Photographie",
+      "Messages et sélection voyageurs",
+      "Check-in et check-out",
+      "Ménage",
+      "Suivi mensuel"
+    ],
+    "email": "hello@greenpeakstays.com",
+    "siteWeb": "https://www.greenpeakstays.com/",
+    "commission": "15%"
+  },
+  {
+    "id": "et1",
+    "nom": "aHa Shortlet",
+    "pays": "ET",
+    "ville": "Addis Abeba",
+    "description": "Gestion de locations courte et longue durée à Addis-Abeba, avec diffusion Airbnb, Booking.com et assistance 24h/24.",
+    "services": [
+      "Gestion Airbnb",
+      "Locations courte durée",
+      "Locations longue durée",
+      "Appartements avec services",
+      "Marketing des annonces",
+      "Assistance 24/7"
+    ],
+    "telephone": "+251 933 85 22 22",
+    "email": "ahashortlet@gmail.com",
+    "siteWeb": "https://www.linkedin.com/in/aha-shortlet-68420a175",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "cv1",
+    "nom": "La Conciergerie Cap-Vert",
+    "pays": "CV",
+    "ville": "Santiago",
+    "description": "Gestion Airbnb et locations courte durée à Praia, Santiago. Annonces, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces et marketing",
+      "Photographie",
+      "Gestion des voyageurs",
+      "Check-in et check-out",
+      "Ménage",
+      "Maintenance"
+    ],
+    "email": "contato@laconciergerie.cv",
+    "siteWeb": "https://www.laconciergerie.cv/our-services/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "cv2",
+    "nom": "Alísio Stays",
+    "pays": "CV",
+    "ville": "Sal",
+    "description": "Gestion de locations de vacances à Sal et Boa Vista. Annonces, tarifs, voyageurs, ménage et licence locale.",
+    "services": [
+      "Annonces Airbnb Booking Vrbo",
+      "Tarification dynamique",
+      "Assistance voyageurs",
+      "Check-in",
+      "Ménage et linge",
+      "Maintenance"
+    ],
+    "email": "contact@alisiostays.com",
+    "siteWeb": "https://alisiostays.com/",
+    "commission": "15%"
+  },
+  {
+    "id": "cv3",
+    "nom": "BobbyWasHere",
+    "pays": "CV",
+    "ville": "Boa Vista",
+    "description": "Gestion de locations saisonnières à Sal Rei, Boa Vista, et Santa Maria, Sal, depuis 2016. Voyageurs, ménage, maintenance et paiements.",
+    "services": [
+      "Réservations et paiements",
+      "Check-in et check-out",
+      "Assistance 24/7",
+      "Ménage et linge",
+      "Maintenance",
+      "Portail propriétaire"
+    ],
+    "telephone": "+238 591 82 54",
+    "email": "info@bobbywashere.com",
+    "siteWeb": "https://bobbywashere.com/property-management/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "na1",
+    "nom": "NamStay",
+    "pays": "NA",
+    "ville": "Swakopmund",
+    "description": "Gestion Airbnb en Namibie depuis Swakopmund : voyageurs, check-in, ménage, annonces et assistance 24h/24.",
+    "services": [
+      "Gestion des réservations",
+      "Check-in et check-out",
+      "Ménage et maintenance",
+      "Optimisation d'annonce",
+      "Assistance 24/7",
+      "Tarification"
+    ],
+    "telephone": "+264 81 200 4090",
+    "email": "info@namstay.com.na",
+    "siteWeb": "https://namstay.com.na/en/about-us",
+    "commission": "25%"
+  },
+  {
+    "id": "na2",
+    "nom": "NDA ModernStays",
+    "pays": "NA",
+    "ville": "Windhoek",
+    "description": "Gestion de locations courte durée et d'appartements avec services à Windhoek : réservations, voyageurs, ménage et maintenance.",
+    "services": [
+      "Gestion locative",
+      "Réservations",
+      "Assistance voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Inspections"
+    ],
+    "siteWeb": "https://ndamodernstays.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "na3",
+    "nom": "PerfectStay",
+    "pays": "NA",
+    "ville": "Swakopmund",
+    "description": "Gestion de locations de vacances à Swakopmund et Long Beach, avec conciergerie, check-in autonome et assistance 24h/24.",
+    "services": [
+      "Gestion complète",
+      "Photographie",
+      "Diffusion multi-canal",
+      "Conciergerie digitale",
+      "Ménage",
+      "Assistance 24/7"
+    ],
+    "siteWeb": "https://perfectstay.rentals/about-us",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bw1",
+    "nom": "Cushion.ly",
+    "pays": "BW",
+    "ville": "Maun",
+    "description": "Gestion Airbnb à Maun, Botswana. Accompagnement des propriétaires pour l'annonce, l'accueil et la visibilité des locations.",
+    "services": [
+      "Gestion Airbnb",
+      "Optimisation d'annonce",
+      "Communication voyageurs",
+      "Marketing digital",
+      "Accueil des séjours"
+    ],
+    "email": "cushionly@gmail.com",
+    "siteWeb": "https://www.linkedin.com/company/cushion-ly",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "zm1",
+    "nom": "Biyashara",
+    "pays": "ZM",
+    "ville": "Lusaka",
+    "description": "Gestion de séjours à Lusaka : inspection du logement, accueil, annonces Airbnb et Booking.com, ménage et assistance voyageurs.",
+    "services": [
+      "Inspection du logement",
+      "Accueil des voyageurs",
+      "Annonces Airbnb et Booking",
+      "Ménage et linge",
+      "Assistance 24/7",
+      "Transferts"
+    ],
+    "telephone": "+260 770 057 437",
+    "email": "bookings@biyashara.online",
+    "siteWeb": "https://biyashara.online/host/",
+    "commission": "18% des réservations plateformes"
+  },
+  {
+    "id": "zm2",
+    "nom": "Namoko Diaspora Property Management",
+    "pays": "ZM",
+    "ville": "Lusaka",
+    "description": "Gestion de biens à Lusaka pour propriétaires à l'étranger, y compris les locations courte durée Airbnb : accueil, entretien et suivi.",
+    "services": [
+      "Gestion Airbnb",
+      "Accueil des voyageurs",
+      "Maintenance",
+      "Ménage",
+      "Remise des clés",
+      "Suivi budgétaire"
+    ],
+    "siteWeb": "https://www.namokoproperty.com/services",
+    "commission": "Sur devis"
   }
 ]
