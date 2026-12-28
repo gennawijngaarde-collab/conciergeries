@@ -747,7 +747,8 @@
     "telephone": "+216 96 351 401",
     "email": "contact@conciergerienesma.com",
     "siteWeb": "https://www.conciergerienesma.com/",
-    "commission": "20%"
+    "commission": "20%",
+    "whatsapp": "+216 96 351 401"
   },
   {
     "id": "tn3",
@@ -785,7 +786,8 @@
     "telephone": "+216 99 573 082",
     "email": "contact@myvillarise.com",
     "siteWeb": "https://www.myvillarise.com/gestion-locative",
-    "commission": "Sur devis"
+    "commission": "Sur devis",
+    "whatsapp": "+216 99 573 082"
   },
   {
     "id": "tn5",
@@ -841,7 +843,8 @@
     ],
     "telephone": "+225 07 07 44 04 71",
     "siteWeb": "https://www.eyaconciergerie.com/about-us",
-    "commission": "Sur devis"
+    "commission": "Sur devis",
+    "whatsapp": "+225 07 07 44 04 71"
   },
   {
     "id": "ci4",
@@ -860,7 +863,8 @@
     "telephone": "+225 01 60 13 83 35",
     "email": "contact@prestigestayci.com",
     "siteWeb": "https://prestigestayci.com/",
-    "commission": "Sur devis"
+    "commission": "Sur devis",
+    "whatsapp": "+225 01 60 13 83 35"
   },
   {
     "id": "ci5",
@@ -879,7 +883,8 @@
     "telephone": "+33 6 21 66 07 83",
     "email": "info@ayyoka.com",
     "siteWeb": "https://www.ayyoka.com/en/proprietaires.html",
-    "commission": "Sur devis"
+    "commission": "Sur devis",
+    "whatsapp": "+33 6 21 66 07 83"
   },
   {
     "id": "mu2",
@@ -897,7 +902,8 @@
     ],
     "telephone": "+230 5 747 74 93",
     "siteWeb": "https://keys.mu/",
-    "commission": "Dès 9,9%"
+    "commission": "Dès 9,9%",
+    "whatsapp": "+230 5 747 74 93"
   },
   {
     "id": "mu3",
@@ -916,7 +922,8 @@
     "telephone": "+230 5832 7052",
     "email": "frederic@bnbmaurice.com",
     "siteWeb": "https://www.bnbmaurice.com/",
-    "commission": "20% à 25% TTC"
+    "commission": "20% à 25% TTC",
+    "whatsapp": "+230 5832 7052"
   },
   {
     "id": "mu4",
@@ -934,7 +941,8 @@
     "telephone": "+230 5453 8132",
     "email": "contact@mauricea-conciergerie.com",
     "siteWeb": "https://mauricea-conciergerie.com/",
-    "commission": "Sur devis"
+    "commission": "Sur devis",
+    "whatsapp": "+230 5453 8132"
   },
   {
     "id": "mu5",

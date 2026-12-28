@@ -16,6 +16,7 @@ const BlogPost = lazy(() => import('@/pages/BlogPost'));
 const Contact = lazy(() => import('@/pages/Contact'));
 const Internationale = lazy(() => import('@/pages/Internationale'));
 const AfriHost = lazy(() => import('@/pages/AfriHost'));
+const Caraibes = lazy(() => import('@/pages/Caraibes'));
 const MentionsLegales = lazy(() =>
   import('@/pages/Legal').then((m) => ({ default: m.MentionsLegales })),
 );
@@ -104,6 +105,7 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="/internationale" element={<Internationale />} />
             <Route path="/afrique" element={<AfriHost />} />
+            <Route path="/caraibes" element={<Caraibes />} />
             <Route path="/devenir-partenaire" element={<DevenirPartenaire />} />
             <Route path="/devis" element={<Devis />} />
             <Route path="/faq" element={<FAQ />} />

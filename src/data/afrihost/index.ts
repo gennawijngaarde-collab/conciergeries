@@ -19,6 +19,7 @@ export type AfriHostListing = {
   siteWeb?: string;
   commission?: string;
   telephone?: string;
+  whatsapp?: string;
   email?: string;
 };
 

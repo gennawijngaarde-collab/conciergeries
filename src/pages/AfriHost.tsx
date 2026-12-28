@@ -14,6 +14,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
+import { WhatsAppLink } from '@/components/WhatsAppLink';
 import {
   afriHostCountries,
   afriHostListings,
@@ -94,6 +95,7 @@ function ListingCard({ listing }: { listing: AfriHostListing }) {
               </a>
             </div>
           )}
+          {listing.whatsapp && <WhatsAppLink number={listing.whatsapp} />}
           {listing.email && (
             <div className="flex items-center gap-2 text-sm min-w-0">
               <Mail className="w-4 h-4 text-slate-400 shrink-0" />

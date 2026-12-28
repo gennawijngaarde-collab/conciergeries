@@ -19,6 +19,7 @@ const Footer = () => {
       { label: 'Contact', path: '/contact' },
       { label: 'Internationale', path: '/internationale' },
       { label: 'Afrique', path: '/afrique' },
+      { label: 'Caraïbes', path: '/caraibes' },
     ],
     topCities: [
       { label: 'Paris', path: '/conciergeries?city=Paris' },
