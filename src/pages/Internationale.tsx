@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -6,9 +5,9 @@ import { Card, CardContent } from '@/components/ui/card';
 const markets = [
   {
     name: 'Afrique',
-    path: '/pays-afrique-francophone',
+    path: 'https://n5ve6hwpbccck.kimi.page',
     description:
-      'Conciergerie Airbnb en Afrique francophone : ressources pour hôtes et investisseurs déjà présentes dans l’annuaire.',
+      'AfriHost, l’annuaire des conciergeries Airbnb en Afrique : Maroc, Tunisie, Sénégal, Côte d’Ivoire, Madagascar, Maurice et Seychelles.',
   },
 ];
 
@@ -22,7 +21,7 @@ export default function Internationale() {
           </Badge>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 leading-tight">Internationale</h1>
           <p className="text-lg text-blue-100 leading-relaxed max-w-3xl">
-            Les conciergeries hors de France métropolitaine. L’Afrique francophone est la première zone ouverte.
+            Les conciergeries hors de France. L’Afrique ouvre l’annuaire AfriHost.
           </p>
         </div>
       </section>
@@ -35,7 +34,7 @@ export default function Internationale() {
                 <h2 className="text-xl font-semibold text-gray-900 mb-2">{market.name}</h2>
                 <p className="text-sm text-gray-600 mb-4">{market.description}</p>
                 <Button asChild className="w-full bg-blue-600 hover:bg-blue-700">
-                  <Link to={market.path}>Voir la conciergerie {market.name}</Link>
+                  <a href={market.path}>Voir l’annuaire {market.name}</a>
                 </Button>
               </CardContent>
             </Card>
