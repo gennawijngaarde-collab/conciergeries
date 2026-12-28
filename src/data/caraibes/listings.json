@@ -5,7 +5,14 @@
     "pays": "GP",
     "ville": "Baie-Mahault",
     "description": "Conciergerie Airbnb en Guadeloupe, sur Grande-Terre et Basse-Terre. Annonces, prix, voyageurs, arrivées et ménage.",
-    "services": ["Photos professionnelles", "Création d'annonces", "Tarification dynamique", "Gestion des réservations", "Accueil voyageurs", "Ménage"],
+    "services": [
+      "Photos professionnelles",
+      "Création d'annonces",
+      "Tarification dynamique",
+      "Gestion des réservations",
+      "Accueil voyageurs",
+      "Ménage"
+    ],
     "telephone": "+33 6 30 26 37 21",
     "whatsapp": "+33 6 30 26 37 21",
     "email": "contact@keyflowconciergerie.fr",
@@ -18,7 +25,14 @@
     "pays": "GP",
     "ville": "Saint-François",
     "description": "Gestion locative saisonnière en Guadeloupe et dans l'archipel. Diffusion multi-plateformes, tarification dynamique et suivi administratif.",
-    "services": ["Gestion des réservations", "Tarification dynamique", "Photos professionnelles", "Taxe de séjour", "Gestion des cautions", "Reporting"],
+    "services": [
+      "Gestion des réservations",
+      "Tarification dynamique",
+      "Photos professionnelles",
+      "Taxe de séjour",
+      "Gestion des cautions",
+      "Reporting"
+    ],
     "telephone": "+33 1 59 48 09 90",
     "email": "contact@zewelcome.com",
     "siteWeb": "https://zewelcome.com/fr/vous-etes-proprietaires",
@@ -30,7 +44,14 @@
     "pays": "GP",
     "ville": "Pointe-Noire",
     "description": "Conciergerie de locations saisonnières à Pointe-Noire, Deshaies et Bouillante. Accueil, ménage, channel manager et entretien.",
-    "services": ["Accueil voyageurs", "Ménage", "Channel manager", "Entretien piscine", "Petits travaux", "Suivi locatif"],
+    "services": [
+      "Accueil voyageurs",
+      "Ménage",
+      "Channel manager",
+      "Entretien piscine",
+      "Petits travaux",
+      "Suivi locatif"
+    ],
     "telephone": "+590 690 82 22 17",
     "whatsapp": "+590 690 82 22 17",
     "email": "info@caraibeservices.com",
@@ -43,7 +64,13 @@
     "pays": "GP",
     "ville": "Guadeloupe",
     "description": "Conciergerie Airbnb en Guadeloupe. Annonces, réservations, check-in, ménage et assistance voyageurs 24h/24.",
-    "services": ["Création d'annonces", "Gestion des réservations", "Check-in et check-out", "Ménage et linge", "Assistance 24/7"],
+    "services": [
+      "Création d'annonces",
+      "Gestion des réservations",
+      "Check-in et check-out",
+      "Ménage et linge",
+      "Assistance 24/7"
+    ],
     "telephone": "+33 7 66 52 46 20",
     "email": "conciergerie@peaceandloc.com",
     "siteWeb": "https://www.peaceandloc.com/",
@@ -55,7 +82,13 @@
     "pays": "GP",
     "ville": "Guadeloupe",
     "description": "Gestion de villas et appartements en Guadeloupe, avec équipe sur place, prix ajustés chaque jour et accueil des voyageurs.",
-    "services": ["Annonce bilingue", "Tarification quotidienne", "Accueil voyageurs", "Ménage", "Entretien"],
+    "services": [
+      "Annonce bilingue",
+      "Tarification quotidienne",
+      "Accueil voyageurs",
+      "Ménage",
+      "Entretien"
+    ],
     "telephone": "+33 1 89 71 86 96",
     "email": "contact@homesuitehome.fr",
     "siteWeb": "https://www.homesuitehome.fr/conciergerie-airbnb-antilles",
@@ -67,7 +100,13 @@
     "pays": "MQ",
     "ville": "Saint-Pierre",
     "description": "Conciergerie Airbnb dans le nord de la Martinique. Accueil, ménage, réservations et tarification dynamique, sans engagement.",
-    "services": ["Accueil voyageurs", "Ménage", "Gestion des réservations", "Photos professionnelles", "Tarification dynamique"],
+    "services": [
+      "Accueil voyageurs",
+      "Ménage",
+      "Gestion des réservations",
+      "Photos professionnelles",
+      "Tarification dynamique"
+    ],
     "telephone": "+596 696 19 93 38",
     "email": "contact@kaysoley.fr",
     "siteWeb": "https://kaysoley.fr/",
@@ -79,7 +118,13 @@
     "pays": "MQ",
     "ville": "Les Trois-Îlets",
     "description": "Conciergerie et gestion de locations saisonnières aux Trois-Îlets et aux Anses-d'Arlet. Annonces, accueil, ménage et linge.",
-    "services": ["Gestion d'annonces", "Accueil en personne", "Ménage", "Linge", "Maintenance"],
+    "services": [
+      "Gestion d'annonces",
+      "Accueil en personne",
+      "Ménage",
+      "Linge",
+      "Maintenance"
+    ],
     "telephone": "+596 696 26 15 80",
     "email": "contact@madikeys.com",
     "siteWeb": "https://madikeys.com/",
@@ -91,7 +136,13 @@
     "pays": "MQ",
     "ville": "Le Lamentin",
     "description": "Conciergerie Airbnb en Martinique. Gestion complète, sous-location à loyer garanti, ou ménage et linge seuls.",
-    "services": ["Création d'annonces", "Yield management", "Communication voyageurs", "Check-in et check-out", "Ménage et linge"],
+    "services": [
+      "Création d'annonces",
+      "Yield management",
+      "Communication voyageurs",
+      "Check-in et check-out",
+      "Ménage et linge"
+    ],
     "telephone": "+596 696 07 69 64",
     "whatsapp": "+596 696 07 69 64",
     "siteWeb": "https://terre-et-truffes.com/pages/conciergerie-airbnb-martinique",
@@ -103,7 +154,13 @@
     "pays": "MQ",
     "ville": "Les Trois-Îlets",
     "description": "Gestion de locations saisonnières aux Trois-Îlets. Coordination seule ou gestion complète des annonces et des voyageurs.",
-    "services": ["Gestion des plateformes", "Check-in et check-out", "Ménage", "Linge", "Assistance 24/7"],
+    "services": [
+      "Gestion des plateformes",
+      "Check-in et check-out",
+      "Ménage",
+      "Linge",
+      "Assistance 24/7"
+    ],
     "siteWeb": "https://conciergeriedoucemartinique.fr/",
     "commission": "15% ou 20%"
   },
@@ -113,7 +170,13 @@
     "pays": "MQ",
     "ville": "Fort-de-France",
     "description": "Conciergerie Airbnb en Martinique avec un concierge dédié. Annonces, tarification, ménage, linge et accueil des voyageurs.",
-    "services": ["Concierge dédié", "Création d'annonces", "Tarification dynamique", "Ménage", "Accueil voyageurs"],
+    "services": [
+      "Concierge dédié",
+      "Création d'annonces",
+      "Tarification dynamique",
+      "Ménage",
+      "Accueil voyageurs"
+    ],
     "siteWeb": "https://hostcarefrance.fr/conciergerie/martinique",
     "commission": "À partir de 19% TTC"
   },
@@ -123,7 +186,13 @@
     "pays": "MF",
     "ville": "Marigot",
     "description": "Gestion de villas et appartements à Saint-Martin, côté français et côté hollandais. Accueil, ménage et entretien sur place.",
-    "services": ["Annonce bilingue", "Tarification quotidienne", "Accueil voyageurs", "Ménage", "Entretien piscine"],
+    "services": [
+      "Annonce bilingue",
+      "Tarification quotidienne",
+      "Accueil voyageurs",
+      "Ménage",
+      "Entretien piscine"
+    ],
     "telephone": "+33 1 89 71 86 96",
     "email": "contact@homesuitehome.fr",
     "siteWeb": "https://www.homesuitehome.fr/conciergerie-airbnb-saint-martin",
@@ -135,7 +204,13 @@
     "pays": "MF",
     "ville": "Marigot",
     "description": "Conciergerie locale à Saint-Martin. Annonce, réservations, check-in, ménage et suivi pour propriétaires à distance.",
-    "services": ["Création d'annonce", "Gestion des réservations", "Check-in et check-out", "Ménage et linge", "Suivi à distance"],
+    "services": [
+      "Création d'annonce",
+      "Gestion des réservations",
+      "Check-in et check-out",
+      "Ménage et linge",
+      "Suivi à distance"
+    ],
     "telephone": "+590 690 22 03 35",
     "whatsapp": "+590 690 22 03 35",
     "email": "lapetiteconciergerie.cb@outlook.fr",
@@ -148,7 +223,14 @@
     "pays": "MF",
     "ville": "Marigot",
     "description": "Gestion de locations de vacances à Saint-Martin. Réservations, accueil, ménage, communication voyageurs et conciergerie.",
-    "services": ["Gestion des réservations", "Accueil voyageurs", "Ménage", "Communication voyageurs", "Conciergerie", "Urgences 24/7"],
+    "services": [
+      "Gestion des réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Communication voyageurs",
+      "Conciergerie",
+      "Urgences 24/7"
+    ],
     "siteWeb": "https://www.mkconciergerie-sxm.com/en/services-proprietaires",
     "commission": "Sur devis"
   },
@@ -158,7 +240,13 @@
     "pays": "BL",
     "ville": "Gustavia",
     "description": "Gestion de villas et appartements à Saint-Barthélemy. Accueil, ménage hôtelier, entretien et services premium pour les voyageurs.",
-    "services": ["Annonce bilingue", "Accueil voyageurs", "Ménage hôtelier", "Entretien", "Services premium"],
+    "services": [
+      "Annonce bilingue",
+      "Accueil voyageurs",
+      "Ménage hôtelier",
+      "Entretien",
+      "Services premium"
+    ],
     "telephone": "+33 1 89 71 86 96",
     "email": "contact@homesuitehome.fr",
     "siteWeb": "https://www.homesuitehome.fr/conciergerie-airbnb-saint-barthelemy",
@@ -170,7 +258,14 @@
     "pays": "DO",
     "ville": "Punta Cana",
     "description": "Gestion de locations courte durée en République dominicaine, notamment Punta Cana, Santo Domingo et Las Terrenas.",
-    "services": ["Gestion Airbnb et Booking", "Tarification", "Communication voyageurs", "Ménage", "Maintenance", "Reporting"],
+    "services": [
+      "Gestion Airbnb et Booking",
+      "Tarification",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
     "telephone": "+1 849 803 4996",
     "siteWeb": "https://hostmyspot.com.do/en",
     "commission": "Sur devis"
@@ -181,7 +276,13 @@
     "pays": "DO",
     "ville": "Punta Cana",
     "description": "Administration de locations de vacances à Punta Cana. Annonces, conciergerie 24h/24, ménage et revenue management.",
-    "services": ["Gestion locative", "Conciergerie 24/7", "Ménage", "Maintenance", "Revenue management"],
+    "services": [
+      "Gestion locative",
+      "Conciergerie 24/7",
+      "Ménage",
+      "Maintenance",
+      "Revenue management"
+    ],
     "telephone": "+1 809 456 1700",
     "siteWeb": "https://puntacanamanagement.com/servicios",
     "commission": "Sur devis"
@@ -192,7 +293,14 @@
     "pays": "DO",
     "ville": "Punta Cana",
     "description": "Gestion de locations à Punta Cana sur Airbnb, Booking et Vrbo. Distribution seule ou exploitation complète.",
-    "services": ["Distribution multi-canaux", "Tarification dynamique", "Accueil voyageurs", "Ménage", "Maintenance", "Reporting"],
+    "services": [
+      "Distribution multi-canaux",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
     "siteWeb": "https://superlattive.com/management-punta-cana",
     "commission": "15% ou 20%"
   },
@@ -202,7 +310,14 @@
     "pays": "DO",
     "ville": "Punta Cana",
     "description": "Gestion complète de locations Airbnb à Punta Cana. Annonces, accueil, ménage, linge et conciergerie 24h/24.",
-    "services": ["Création d'annonces", "Accueil voyageurs", "Ménage", "Linge", "Conciergerie 24/7", "Maintenance"],
+    "services": [
+      "Création d'annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Linge",
+      "Conciergerie 24/7",
+      "Maintenance"
+    ],
     "siteWeb": "https://yourhosthelper.com/en/gestion-locative-punta-cana/",
     "commission": "20%"
   },
@@ -212,7 +327,14 @@
     "pays": "BB",
     "ville": "Bridgetown",
     "description": "Gestion Airbnb à la Barbade. Annonces, tarification, voyageurs, ménage, maintenance et relevés mensuels.",
-    "services": ["Création d'annonces", "Tarification dynamique", "Support voyageurs 24/7", "Ménage", "Maintenance", "Reporting"],
+    "services": [
+      "Création d'annonces",
+      "Tarification dynamique",
+      "Support voyageurs 24/7",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
     "telephone": "+1 246 234 1152",
     "whatsapp": "+1 246 234 1152",
     "email": "info@intouchbarbados.com",
@@ -225,7 +347,12 @@
     "pays": "BB",
     "ville": "Holetown",
     "description": "Gestion de locations de vacances à la Barbade. Réservations, accueil des voyageurs et ménage hôtelier.",
-    "services": ["Optimisation des prix", "Diffusion plateformes", "Accueil voyageurs", "Ménage hôtelier"],
+    "services": [
+      "Optimisation des prix",
+      "Diffusion plateformes",
+      "Accueil voyageurs",
+      "Ménage hôtelier"
+    ],
     "telephone": "+1 246 266 0101",
     "siteWeb": "http://www.sunnybajan.com/",
     "commission": "À partir de 20%"
@@ -236,7 +363,13 @@
     "pays": "BB",
     "ville": "Bridgetown",
     "description": "Gestion de villas à la Barbade, dans les onze paroisses. Réservations, ménage, maintenance et portail propriétaire.",
-    "services": ["Réservations multi-canaux", "Ménage", "Maintenance", "Communication voyageurs", "Portail propriétaire"],
+    "services": [
+      "Réservations multi-canaux",
+      "Ménage",
+      "Maintenance",
+      "Communication voyageurs",
+      "Portail propriétaire"
+    ],
     "email": "owners@staymanager.bb",
     "siteWeb": "https://www.grovegroupco.com/",
     "commission": "Sur devis"
@@ -247,7 +380,12 @@
     "pays": "BS",
     "ville": "Nassau",
     "description": "Gestion de locations courte durée aux Bahamas. Annonces, sélection des voyageurs et entretien du bien.",
-    "services": ["Création d'annonces", "Sélection des voyageurs", "Entretien", "Suivi propriétaire"],
+    "services": [
+      "Création d'annonces",
+      "Sélection des voyageurs",
+      "Entretien",
+      "Suivi propriétaire"
+    ],
     "siteWeb": "https://www.riverstonecaribbean.com/",
     "commission": "Sur devis"
   },
@@ -257,7 +395,13 @@
     "pays": "BS",
     "ville": "Nassau",
     "description": "Gestion de locations courte durée aux Bahamas. Annonces, voyageurs, ménage, tarification et reporting mensuel.",
-    "services": ["Annonces et marketing", "Communication voyageurs", "Ménage", "Tarification dynamique", "Reporting"],
+    "services": [
+      "Annonces et marketing",
+      "Communication voyageurs",
+      "Ménage",
+      "Tarification dynamique",
+      "Reporting"
+    ],
     "telephone": "+1 242 801 8863",
     "email": "contact@islandpropertydoctor.com",
     "siteWeb": "https://islandpropertydoctor.com/",
@@ -269,7 +413,14 @@
     "pays": "PR",
     "ville": "San Juan",
     "description": "Réseau de co-hôtes Airbnb à Porto Rico. Optimisation d'annonce, voyageurs 24h/24, ménage et maintenance sur toute l'île.",
-    "services": ["Optimisation d'annonce", "Tarification dynamique", "Support voyageurs 24/7", "Ménage", "Maintenance", "Permis"],
+    "services": [
+      "Optimisation d'annonce",
+      "Tarification dynamique",
+      "Support voyageurs 24/7",
+      "Ménage",
+      "Maintenance",
+      "Permis"
+    ],
     "telephone": "+1 787 415 5577",
     "whatsapp": "+1 787 415 5577",
     "email": "hosterapr@gmail.com",
@@ -282,7 +433,13 @@
     "pays": "AW",
     "ville": "Noord",
     "description": "Gestion de locations de vacances à Aruba. Équipe locale, ménage, maintenance, tarification et support voyageurs 24h/24.",
-    "services": ["Ménage interne", "Maintenance", "Tarification dynamique", "Support voyageurs 24/7", "Reporting"],
+    "services": [
+      "Ménage interne",
+      "Maintenance",
+      "Tarification dynamique",
+      "Support voyageurs 24/7",
+      "Reporting"
+    ],
     "telephone": "+297 592 7929",
     "whatsapp": "+297 592 7929",
     "email": "info@vacationaruba.com",
@@ -295,7 +452,13 @@
     "pays": "AW",
     "ville": "Oranjestad",
     "description": "Gestion de locations de vacances à Aruba. Réservations, ménage, entretien et conciergerie 24h/24.",
-    "services": ["Gestionnaire local", "Diffusion plateformes", "Tarification quotidienne", "Conciergerie 24/7", "Ménage"],
+    "services": [
+      "Gestionnaire local",
+      "Diffusion plateformes",
+      "Tarification quotidienne",
+      "Conciergerie 24/7",
+      "Ménage"
+    ],
     "siteWeb": "https://www.bocobay.com/vacation-rental-management",
     "commission": "Sur devis"
   },
@@ -305,7 +468,13 @@
     "pays": "AW",
     "ville": "Oranjestad",
     "description": "Gestion de locations à Aruba pour propriétaires à l'étranger. Annonces, voyageurs, ménage, maintenance et relevé mensuel.",
-    "services": ["Annonces et tarifs", "Communication voyageurs", "Ménage", "Maintenance", "Relevé mensuel"],
+    "services": [
+      "Annonces et tarifs",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevé mensuel"
+    ],
     "siteWeb": "https://www.umbrella-aruba.com/vacation-rental-management-aruba",
     "commission": "Sur devis"
   },
@@ -315,7 +484,13 @@
     "pays": "CW",
     "ville": "Willemstad",
     "description": "Co-hôte local à Curaçao. Accueil, remise des clés, ménage, linge et assistance pendant le séjour.",
-    "services": ["Accueil voyageurs", "Remise des clés", "Ménage", "Linge", "Assistance pendant le séjour"],
+    "services": [
+      "Accueil voyageurs",
+      "Remise des clés",
+      "Ménage",
+      "Linge",
+      "Assistance pendant le séjour"
+    ],
     "telephone": "+599 9 560 0814",
     "whatsapp": "+599 9 560 0814",
     "email": "info@housekeeperscuracao.com",
@@ -328,7 +503,13 @@
     "pays": "CW",
     "ville": "Willemstad",
     "description": "Gestion de locations à Curaçao, notamment Blue Bay, Willemstad et Piscadera. Annonces, voyageurs et ménage.",
-    "services": ["Gestion d'annonces", "Tarification dynamique", "Support voyageurs 24/7", "Ménage", "Maintenance"],
+    "services": [
+      "Gestion d'annonces",
+      "Tarification dynamique",
+      "Support voyageurs 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
     "siteWeb": "https://www.lovelyvillascuracao.com/pages/property-management-curacao",
     "commission": "Sur devis"
   },
@@ -338,7 +519,13 @@
     "pays": "CW",
     "ville": "Willemstad",
     "description": "Gestion Airbnb et locations de vacances à Curaçao. Entretien, voyageurs, tarifs et diffusion, ou gestion en ligne seule.",
-    "services": ["Entretien du bien", "Accueil voyageurs", "Tarification", "Diffusion plateformes", "Reporting"],
+    "services": [
+      "Entretien du bien",
+      "Accueil voyageurs",
+      "Tarification",
+      "Diffusion plateformes",
+      "Reporting"
+    ],
     "siteWeb": "https://redkeycollection.com/property-management-curacao/",
     "commission": "Sur devis"
   },
@@ -348,7 +535,14 @@
     "pays": "LC",
     "ville": "Laborie",
     "description": "Gestion de villas et suites à Sainte-Lucie. Tarification, annonces, voyageurs, ménage et reporting.",
-    "services": ["Tarification dynamique", "Annonces", "Support voyageurs 24/7", "Ménage", "Maintenance", "Reporting"],
+    "services": [
+      "Tarification dynamique",
+      "Annonces",
+      "Support voyageurs 24/7",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
     "telephone": "+1 758 519 2583",
     "whatsapp": "+1 758 519 2583",
     "email": "info@bebehomes.com",
@@ -361,7 +555,13 @@
     "pays": "AG",
     "ville": "Jolly Harbour",
     "description": "Gestion de villas et co-hosting Airbnb à Antigua. Tarification quotidienne, voyageurs, ménage et relevé mensuel.",
-    "services": ["Tarification quotidienne", "Annonces Airbnb et Vrbo", "Communication voyageurs", "Ménage", "Relevé mensuel"],
+    "services": [
+      "Tarification quotidienne",
+      "Annonces Airbnb et Vrbo",
+      "Communication voyageurs",
+      "Ménage",
+      "Relevé mensuel"
+    ],
     "whatsapp": "+44 7772 007779",
     "email": "hello@staysinantigua.com",
     "siteWeb": "https://www.staysinantigua.com/",
@@ -373,7 +573,13 @@
     "pays": "KY",
     "ville": "George Town",
     "description": "Gestion de locations de vacances aux îles Caïmans depuis 1989. Réservations, accueil et gestion complète du bien.",
-    "services": ["Gestion complète", "Réservations", "Accueil voyageurs", "Tarification dynamique", "Reporting"],
+    "services": [
+      "Gestion complète",
+      "Réservations",
+      "Accueil voyageurs",
+      "Tarification dynamique",
+      "Reporting"
+    ],
     "siteWeb": "https://www.caymanvacation.com/list-your-property/",
     "commission": "Sur devis"
   },
@@ -383,7 +589,13 @@
     "pays": "KY",
     "ville": "George Town",
     "description": "Gestion Airbnb aux îles Caïmans. Annonces, réservations, check-in, ménage et conciergerie 24h/24.",
-    "services": ["Annonce Airbnb", "Gestion des réservations", "Check-in", "Ménage", "Conciergerie 24/7"],
+    "services": [
+      "Annonce Airbnb",
+      "Gestion des réservations",
+      "Check-in",
+      "Ménage",
+      "Conciergerie 24/7"
+    ],
     "siteWeb": "https://masterhostcayman.com/",
     "commission": "À partir de 10%"
   },
@@ -393,7 +605,13 @@
     "pays": "KY",
     "ville": "George Town",
     "description": "Gestion de locations de vacances à Grand Cayman. Photos, annonces, ménage, maintenance et communication voyageurs 24h/24.",
-    "services": ["Photos professionnelles", "Annonces multi-plateformes", "Ménage", "Maintenance", "Support voyageurs 24/7"],
+    "services": [
+      "Photos professionnelles",
+      "Annonces multi-plateformes",
+      "Ménage",
+      "Maintenance",
+      "Support voyageurs 24/7"
+    ],
     "siteWeb": "https://sunstays.ky/vacation-rental-management-in-grand-cayman/",
     "commission": "15% + frais mensuels"
   },
@@ -403,10 +621,1796 @@
     "pays": "TC",
     "ville": "Providenciales",
     "description": "Gestion de locations courte durée aux Turks-et-Caïcos. Annonces, voyageurs, ménage, tarification et reporting.",
-    "services": ["Annonces et marketing", "Communication voyageurs", "Ménage", "Tarification dynamique", "Reporting"],
+    "services": [
+      "Annonces et marketing",
+      "Communication voyageurs",
+      "Ménage",
+      "Tarification dynamique",
+      "Reporting"
+    ],
     "telephone": "+1 242 801 8863",
     "email": "contact@islandpropertydoctor.com",
     "siteWeb": "https://islandpropertydoctor.com/",
     "commission": "20%"
+  },
+  {
+    "id": "gp6",
+    "nom": "Les Clés du Colibri",
+    "pays": "GP",
+    "ville": "Petit-Bourg",
+    "description": "Conciergerie de location courte durée en Guadeloupe. Annonce, réservations, accueil, ménage et maintenance.",
+    "services": [
+      "Création d’annonce",
+      "Gestion des réservations",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Maintenance"
+    ],
+    "siteWeb": "https://lesclesducolibri.com/proprietaires/",
+    "commission": "Sur devis",
+    "telephone": "+590 691 26 86 12",
+    "email": "lesclesducolibri@gmail.com"
+  },
+  {
+    "id": "gp7",
+    "nom": "Conciergerie Soleil des Îles",
+    "pays": "GP",
+    "ville": "Le Gosier",
+    "description": "Conciergerie au Gosier et à Sainte-Anne. Annonces Airbnb et Booking, réservations, accueil, ménage et dépannage.",
+    "services": [
+      "Gestion des annonces",
+      "Gestion des réservations",
+      "Accueil voyageurs",
+      "Ménage et blanchisserie",
+      "Assistance"
+    ],
+    "siteWeb": "https://www.conciergeriesoleildesiles.com/",
+    "commission": "Sur devis",
+    "telephone": "+590 690 33 89 91",
+    "email": "contact.soleildesiles@proton.me"
+  },
+  {
+    "id": "gp8",
+    "nom": "Tropikal Conciergerie",
+    "pays": "GP",
+    "ville": "Guadeloupe",
+    "description": "Agence de location saisonnière en Guadeloupe, de la commercialisation à l’accueil des voyageurs.",
+    "services": [
+      "Commercialisation",
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.tropikalconciergerie.com/",
+    "commission": "Sur devis",
+    "telephone": "+590 691 26 10 39",
+    "email": "contact@tropikalconciergerie.com"
+  },
+  {
+    "id": "gp9",
+    "nom": "Mondélice Évasion",
+    "pays": "GP",
+    "ville": "Guadeloupe",
+    "description": "Relais local pour locations courte durée en Guadeloupe. Gestion suivie ou prestations à la carte.",
+    "services": [
+      "Check-in et check-out",
+      "Ménage",
+      "Communication voyageurs",
+      "Gestion des imprévus",
+      "Photos professionnelles"
+    ],
+    "siteWeb": "https://mondelice-evasion.fr/conciergerie/",
+    "commission": "15%",
+    "telephone": "+590 690 49 92 73",
+    "email": "contact@mondelice-evasion.fr"
+  },
+  {
+    "id": "gp10",
+    "nom": "Welkeys Guadeloupe",
+    "pays": "GP",
+    "ville": "Guadeloupe",
+    "description": "Agence de gestion locative haut de gamme en Guadeloupe, titulaire de la carte G, avec reversement mensuel des loyers.",
+    "services": [
+      "Gestion locative",
+      "Conciergerie",
+      "Reversement des loyers",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.welkeys.com/conciergerie-airbnb/guadeloupe",
+    "commission": "À partir de 20%",
+    "telephone": "+33 1 84 88 94 50"
+  },
+  {
+    "id": "mq6",
+    "nom": "NEYO Conciergerie",
+    "pays": "MQ",
+    "ville": "Fort-de-France",
+    "description": "Conciergerie Airbnb en Martinique, du nord au sud. Annonces, voyageurs, ménage, maintenance et reporting mensuel.",
+    "services": [
+      "Optimisation d’annonces",
+      "Gestion des réservations",
+      "Check-in et check-out",
+      "Ménage",
+      "Reporting mensuel"
+    ],
+    "siteWeb": "https://neyoconciergerie.com/proprietaires",
+    "commission": "Sur devis",
+    "telephone": "+596 696 68 55 24",
+    "email": "contact@neyo-group.com"
+  },
+  {
+    "id": "mq7",
+    "nom": "Terres d’Ô",
+    "pays": "MQ",
+    "ville": "Sainte-Luce",
+    "description": "Gestion locative saisonnière dans le sud de la Martinique. Commercialisation, check-in, intendance et permanence 7j/7.",
+    "services": [
+      "Création d’annonces",
+      "Gestion des réservations",
+      "Check-in et check-out",
+      "Intendance",
+      "Permanence 7j/7"
+    ],
+    "siteWeb": "https://www.terresdo.com/proprietaires",
+    "commission": "Sur devis",
+    "telephone": "+596 696 03 83 07",
+    "whatsapp": "+596 696 03 83 07",
+    "email": "terresdomartinique@gmail.com"
+  },
+  {
+    "id": "mq8",
+    "nom": "Archipel Solutions",
+    "pays": "MQ",
+    "ville": "Le Diamant",
+    "description": "Conciergerie dans le sud de la Martinique. Gestion complète ou relais sur place pour les arrivées, le ménage et le suivi.",
+    "services": [
+      "Commercialisation",
+      "Relation voyageurs",
+      "Accueil et départ",
+      "Ménage et linge",
+      "Suivi sur place"
+    ],
+    "siteWeb": "https://archipel-solutions.com/proprietaires/",
+    "commission": "15%"
+  },
+  {
+    "id": "mq9",
+    "nom": "Conciergerie Le Colibri",
+    "pays": "MQ",
+    "ville": "Rivière-Salée",
+    "description": "Gestion de locations saisonnières dans le sud de la Martinique. Accueil, remise des clés, propreté et suivi des imprévus.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Remise des clés",
+      "Entretien",
+      "Suivi des imprévus"
+    ],
+    "siteWeb": "https://www.conciergerielecolibri.com/",
+    "commission": "Sur devis",
+    "telephone": "+33 6 72 30 38 89"
+  },
+  {
+    "id": "mq10",
+    "nom": "GUESTIO Martinique",
+    "pays": "MQ",
+    "ville": "Martinique",
+    "description": "Co-hôte pour locations en Martinique. Annonces, calendriers, prix et voyageurs, avec ménage assuré par un prestataire local.",
+    "services": [
+      "Gestion des annonces",
+      "Tarification",
+      "Communication voyageurs 24/7",
+      "Coordination du ménage",
+      "Synchronisation calendriers"
+    ],
+    "siteWeb": "https://www.guestio.fr/villes/martinique",
+    "commission": "Forfait dès 169 €/mois"
+  },
+  {
+    "id": "mf4",
+    "nom": "CAP SXM",
+    "pays": "MF",
+    "ville": "Hope Estate",
+    "description": "Conciergerie de location saisonnière à Saint-Martin. Annonces, réservations, accueil, ménage, maintenance et relevé mensuel.",
+    "services": [
+      "Gestion locative",
+      "Conciergerie",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://cap-sxm.com/confier-mon-bien/",
+    "commission": "22,5% à 30%",
+    "telephone": "+33 6 99 83 12 20",
+    "whatsapp": "+33 6 99 83 12 20",
+    "email": "contact@cap-sxm.com"
+  },
+  {
+    "id": "mf5",
+    "nom": "LLPM",
+    "pays": "MF",
+    "ville": "Marigot",
+    "description": "Gestion de plus de 35 logements côté français de Saint-Martin. Annonces, voyageurs, ménage, maintenance et reporting.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Maintenance",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.llpm.properties/services",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "mf6",
+    "nom": "AT HOME SXM",
+    "pays": "MF",
+    "ville": "Marigot",
+    "description": "Gestion de villas à Saint-Martin. Entretien, gardiennage, locations saisonnières, accueil et reporting.",
+    "services": [
+      "Gestion de villa",
+      "Locations saisonnières",
+      "Accueil voyageurs",
+      "Entretien",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.serviceathome.info/fr/proprietaires/",
+    "commission": "Sur devis",
+    "telephone": "+590 690 76 01 40",
+    "whatsapp": "+590 690 76 01 40",
+    "email": "reservation@serviceathome.info"
+  },
+  {
+    "id": "mf7",
+    "nom": "40Weeks SXM",
+    "pays": "MF",
+    "ville": "Marigot",
+    "description": "Gestion de locations saisonnières à Saint-Martin. Annonces, voyageurs, accueil, ménage, piscine et jardin.",
+    "services": [
+      "Création d’annonce",
+      "Réponse voyageurs 24/7",
+      "Accueil",
+      "Ménage et linge",
+      "Entretien piscine"
+    ],
+    "siteWeb": "https://www.40weeks.fr/en/services-conciergerie-sxm/",
+    "commission": "18% en gestion locative"
+  },
+  {
+    "id": "mf8",
+    "nom": "Azure Keys Concierge",
+    "pays": "MF",
+    "ville": "Marigot",
+    "description": "Conciergerie haut de gamme à Saint-Martin. Accueil, ménage, prestataires et assistance voyageurs 24h/24.",
+    "services": [
+      "Accueil et départs",
+      "Ménage et entretien",
+      "Coordination prestataires",
+      "Assistance 24/7"
+    ],
+    "siteWeb": "https://www.azure-keys-concierge.com/",
+    "commission": "Sur devis",
+    "telephone": "+590 696 32 05 67",
+    "email": "Info-contact@azure-keys-concierge.com"
+  },
+  {
+    "id": "bl2",
+    "nom": "Bucket List Villa",
+    "pays": "BL",
+    "ville": "Saint-Jean",
+    "description": "Gestion locative de villas à Saint-Barthélemy depuis 2008. Annonces, calendriers, accueil, personnel et conciergerie 24h/24.",
+    "services": [
+      "Création d’annonces",
+      "Gestion des calendriers",
+      "Accueil voyageurs",
+      "Gestion du personnel",
+      "Conciergerie 24/7"
+    ],
+    "siteWeb": "https://www.bucketlistvillaestate.com/gestion-locative",
+    "commission": "Sur devis",
+    "telephone": "+590 690 61 02 67",
+    "email": "contact@bucketlistvilla.com"
+  },
+  {
+    "id": "bl3",
+    "nom": "JEM Care",
+    "pays": "BL",
+    "ville": "Gustavia",
+    "description": "Management et conciergerie de villas à Saint-Barthélemy. Maintenance, équipes, sécurité, accueil des locataires et espace propriétaire.",
+    "services": [
+      "Maintenance",
+      "Gestion des équipes",
+      "Sécurité",
+      "Accueil des locataires",
+      "Espace propriétaire"
+    ],
+    "siteWeb": "https://jemcare.fr/",
+    "commission": "Sur devis",
+    "telephone": "+590 690 550 421",
+    "email": "contact@jemcare.fr"
+  },
+  {
+    "id": "bl4",
+    "nom": "Liberty House Saint-Barth",
+    "pays": "BL",
+    "ville": "Gustavia",
+    "description": "Gestion locative et conciergerie de villas de prestige à Saint-Barthélemy. Accueil, ménage hôtelier, tarification et taxe de séjour.",
+    "services": [
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage hôtelier",
+      "Conciergerie",
+      "Taxe de séjour"
+    ],
+    "siteWeb": "https://libertyhouse.fr/fr/proprietaires",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bl5",
+    "nom": "Conciergerie Marine Saint-Barth",
+    "pays": "BL",
+    "ville": "Gustavia",
+    "description": "Gestion partielle ou totale de locations saisonnières à Saint-Barthélemy, et intendance des résidences.",
+    "services": [
+      "Mise en ligne d’annonce",
+      "Contrats",
+      "États des lieux",
+      "Remise des clés",
+      "Intendance"
+    ],
+    "siteWeb": "https://www.conciergerie-marine.com/conciergerie/saint-barth%C3%A9lemy",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bl6",
+    "nom": "WIMCO St Barth Properties",
+    "pays": "BL",
+    "ville": "Saint-Jean",
+    "description": "Gestion et location de villas à Saint-Barthélemy. Réservations, conciergerie sur place, inspections et suivi propriétaire.",
+    "services": [
+      "Réservations",
+      "Conciergerie",
+      "Inspections",
+      "Marketing",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.wimco.com/property-management",
+    "commission": "Sur devis",
+    "telephone": "+1 401 849 8012",
+    "email": "info@wimco.com"
+  },
+  {
+    "id": "bl7",
+    "nom": "Sibarth",
+    "pays": "BL",
+    "ville": "Gustavia",
+    "description": "Agence de location de villas à Saint-Barthélemy, en relation avec les propriétaires et les voyageurs depuis les années 1970.",
+    "services": [
+      "Location de villas",
+      "Relation propriétaires",
+      "Conciergerie",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "https://sibarth.com/about",
+    "commission": "Sur devis",
+    "email": "villas@sibarth.com"
+  },
+  {
+    "id": "do5",
+    "nom": "ZenRepublik",
+    "pays": "DO",
+    "ville": "Las Terrenas",
+    "description": "Gestion de locations de vacances à Las Terrenas. Superhôte Airbnb, gestion locative et suivi propriétaire.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Suivi propriétaire",
+      "Home staging"
+    ],
+    "siteWeb": "https://zenrepublik.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 829 340 0593",
+    "email": "info@ZenRepublik.com"
+  },
+  {
+    "id": "do6",
+    "nom": "Caribbean Dream Properties",
+    "pays": "DO",
+    "ville": "Cabarete",
+    "description": "Gestion de locations de vacances à Cabarete. Annonces, réservations, voyageurs, ménage, maintenance et reporting.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://caribbeandreamdr.com/property-management-cabarete/",
+    "commission": "Sur devis",
+    "telephone": "+1 849 451 5816",
+    "email": "info@caribbeandreamdr.com"
+  },
+  {
+    "id": "do7",
+    "nom": "Caribbean Breeze Properties",
+    "pays": "DO",
+    "ville": "Cabarete",
+    "description": "Gestion de locations à Cabarete et Sosúa. Annonces, voyageurs, ménage, maintenance et reporting mensuel.",
+    "services": [
+      "Annonces",
+      "Support voyageurs 24/7",
+      "Ménage",
+      "Maintenance",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://caribbeanbreezeproperties.net/property-management.html",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "do8",
+    "nom": "The Good Life Sosúa",
+    "pays": "DO",
+    "ville": "Sosúa",
+    "description": "Gestion de locations à Sosúa, Cabarete et Puerto Plata. Voyageurs, ménage, maintenance et portail propriétaire.",
+    "services": [
+      "Communication voyageurs",
+      "Check-in et ménage",
+      "Maintenance",
+      "Portail propriétaire",
+      "Relevé mensuel"
+    ],
+    "siteWeb": "https://www.thegoodlifesosua.com/propertymanagement",
+    "commission": "13% ou 25%",
+    "telephone": "+1 809 890 3176",
+    "email": "info@thegoodlifesosua.com"
+  },
+  {
+    "id": "do9",
+    "nom": "Prime Property Management Las Terrenas",
+    "pays": "DO",
+    "ville": "Las Terrenas",
+    "description": "Gestion de villas à Las Terrenas depuis 2014, pour propriétaires et voyageurs.",
+    "services": [
+      "Gestion de villas",
+      "Sélection des biens",
+      "Suivi propriétaire",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "https://www.travel-lasterrenas.com/about-vacation-rentals-las-terrenas",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "do10",
+    "nom": "Calisto Stays",
+    "pays": "DO",
+    "ville": "Punta Cana",
+    "description": "Gestion de locations à Punta Cana. Annonces, voyageurs, ménage, maintenance et conciergerie 24h/24.",
+    "services": [
+      "Création d’annonces",
+      "Gestion des voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie 24/7"
+    ],
+    "siteWeb": "https://www.calistoservices.com/rental-management",
+    "commission": "15% à 20%"
+  },
+  {
+    "id": "bb4",
+    "nom": "Barbados Villa Services",
+    "pays": "BB",
+    "ville": "Bridgetown",
+    "description": "Gestion de villas et appartements à la Barbade. Réservations, gestionnaire de villa, maintenance et relevés.",
+    "services": [
+      "Réservations",
+      "Gestion de villa",
+      "Maintenance",
+      "Relevés",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.barbadosvillaservices.com/property-management",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bb5",
+    "nom": "Island Villas Barbados",
+    "pays": "BB",
+    "ville": "Holetown",
+    "description": "Gestion de villas et locations de vacances sur la côte ouest de la Barbade. Entretien, voyageurs, comptabilité et conciergerie.",
+    "services": [
+      "Gestion complète",
+      "Marketing",
+      "Maintenance",
+      "Reporting",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.island-villas.com/property-management",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bb6",
+    "nom": "Altman Real Estate",
+    "pays": "BB",
+    "ville": "Bridgetown",
+    "description": "Gestion de maisons de vacances à la Barbade, louées ou non. Inspections, maintenance, personnel et locations de vacances.",
+    "services": [
+      "Inspections",
+      "Maintenance",
+      "Gestion du personnel",
+      "Locations de vacances",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.altmanbarbados.com/property-management",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bb7",
+    "nom": "Barbados Island Properties",
+    "pays": "BB",
+    "ville": "Holetown",
+    "description": "Gestion boutique de locations de vacances sur la côte ouest de la Barbade. Annonces, accueil, ménage et relevés mensuels.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.barbadosislandproperties.com/rent-your-property/",
+    "commission": "20% + TVA"
+  },
+  {
+    "id": "bs3",
+    "nom": "Breathe E-Sea Management",
+    "pays": "BS",
+    "ville": "Nassau",
+    "description": "Gestion de locations courte durée sur New Providence. Superhôte Airbnb et suivi des biens.",
+    "services": [
+      "Gestion courte durée",
+      "Annonces",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.breatheesea.com/about",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bs4",
+    "nom": "Luxury Island Property Management",
+    "pays": "BS",
+    "ville": "Nassau",
+    "description": "Gestion de locations de vacances à Nassau sur Airbnb, Vrbo et Booking. Accueil, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://luxuryisland242.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 242 357 9073",
+    "email": "philippe.luxuryisland242@gmail.com"
+  },
+  {
+    "id": "bs5",
+    "nom": "Guestable Bahamas",
+    "pays": "BS",
+    "ville": "Nassau",
+    "description": "Gestion Airbnb à Nassau et aux Bahamas. Annonces, voyageurs, ménage, maintenance et tarification.",
+    "services": [
+      "Annonces",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Tarification"
+    ],
+    "siteWeb": "https://www.guestable.com/airbnb-property-management-bahamas/",
+    "commission": "Sur devis",
+    "telephone": "+1 800 710 7839"
+  },
+  {
+    "id": "bs6",
+    "nom": "STIVR Bahamas",
+    "pays": "BS",
+    "ville": "Nassau",
+    "description": "Gestion de locations de vacances à Nassau. Analyse du bien, annonces et suivi propriétaire.",
+    "services": [
+      "Analyse du bien",
+      "Annonces",
+      "Gestion locative",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.stivrbahamaspropertymanagement.com/",
+    "commission": "Sur devis",
+    "whatsapp": "+1 242 809 3535",
+    "email": "stivrmanagementbahamas@gmail.com"
+  },
+  {
+    "id": "bs7",
+    "nom": "Bahama Stays",
+    "pays": "BS",
+    "ville": "Nassau",
+    "description": "Gestion de locations de vacances à Nassau, basée à Sandyport.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.bahamastays.com/",
+    "commission": "Sur devis",
+    "email": "hello@bahamastays.com"
+  },
+  {
+    "id": "bs8",
+    "nom": "The Good Life Bahamas",
+    "pays": "BS",
+    "ville": "Nassau",
+    "description": "Gestion de locations de vacances à Nassau. Mise en valeur du bien, entretien et expérience voyageurs.",
+    "services": [
+      "Gestion locative",
+      "Entretien",
+      "Accueil voyageurs",
+      "Annonces"
+    ],
+    "siteWeb": "https://www.thegoodlifebahamasrentals.com/louisa-holowesko/",
+    "commission": "Sur devis",
+    "telephone": "+1 305 701 4133",
+    "email": "rentals@thegoodlifebahamas.com"
+  },
+  {
+    "id": "bs9",
+    "nom": "Shore Concierge Bahamas",
+    "pays": "BS",
+    "ville": "Nassau",
+    "description": "Gestion de locations de vacances aux Bahamas pour propriétaires à l’étranger. Suivi, inspections et commercialisation.",
+    "services": [
+      "Gestion locative",
+      "Inspections",
+      "Maintenance",
+      "Commercialisation"
+    ],
+    "siteWeb": "https://shore-concierge.com",
+    "commission": "Sur devis",
+    "email": "contact@shore-concierge.com"
+  },
+  {
+    "id": "pr2",
+    "nom": "Jatib Property",
+    "pays": "PR",
+    "ville": "San Juan",
+    "description": "Gestion de locations courte durée à San Juan et Carolina. Voyageurs, ménage, prix, taxe de séjour et relevé mensuel.",
+    "services": [
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Tarification",
+      "Taxe de séjour",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.jatibproperty.com/owners",
+    "commission": "18%"
+  },
+  {
+    "id": "pr3",
+    "nom": "SJ Listings Online",
+    "pays": "PR",
+    "ville": "San Juan",
+    "description": "Co-hôte Airbnb à San Juan. Prix, voyageurs, ménage, maintenance et suivi du bien.",
+    "services": [
+      "Optimisation d’annonce",
+      "Tarification",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.sjlistingsonline.com/propertymanagementservicesinsanjuan",
+    "commission": "Sur devis",
+    "email": "contactus@sjlistingsonline.com"
+  },
+  {
+    "id": "pr4",
+    "nom": "Luxe Property Management",
+    "pays": "PR",
+    "ville": "San Juan",
+    "description": "Gestion Airbnb et co-host à Porto Rico, notamment sur la côte nord, ouest et sud.",
+    "services": [
+      "Gestion Airbnb",
+      "Co-hosting",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://luxepropmanagement.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "pr5",
+    "nom": "West Indies Vacation Rentals",
+    "pays": "PR",
+    "ville": "San Juan",
+    "description": "Gestion de plus de 190 locations à Porto Rico. Tarification, diffusion, voyageurs, ménage et reporting.",
+    "services": [
+      "Tarification quotidienne",
+      "Diffusion multi-canaux",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://staywestindies.com/about-us",
+    "commission": "Sur devis",
+    "email": "reservations@staywestindies.com"
+  },
+  {
+    "id": "pr6",
+    "nom": "Coquí Stays",
+    "pays": "PR",
+    "ville": "San Juan",
+    "description": "Gestion de locations à Porto Rico, notamment Condado, Dorado et Rincón. Photos, prix, voyageurs et entretien.",
+    "services": [
+      "Photos",
+      "Tarification",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.coquistays.com/about/",
+    "commission": "Sur devis",
+    "telephone": "+1 617 645 0430"
+  },
+  {
+    "id": "pr7",
+    "nom": "Tropical Vacation Rentals",
+    "pays": "PR",
+    "ville": "Rincón",
+    "description": "Gestion de locations sur la côte ouest de Porto Rico. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Support voyageurs 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.tropicalvacationrentals.net/property-management",
+    "commission": "Sur devis",
+    "telephone": "+1 787 360 7562"
+  },
+  {
+    "id": "aw4",
+    "nom": "Casiola Aruba",
+    "pays": "AW",
+    "ville": "Oranjestad",
+    "description": "Gestion de locations de vacances à Aruba. Tarification, support voyageurs 24h/24, entretien et tableau de bord propriétaire.",
+    "services": [
+      "Tarification",
+      "Support voyageurs 24/7",
+      "Entretien",
+      "Reporting"
+    ],
+    "siteWeb": "https://join.casiola.com/aruba/",
+    "commission": "20%"
+  },
+  {
+    "id": "aw5",
+    "nom": "Top Tier Vacation Rentals",
+    "pays": "AW",
+    "ville": "Oranjestad",
+    "description": "Gestion de locations à Aruba pour propriétaires. Suivi du bien, réservations et accueil des voyageurs.",
+    "services": [
+      "Gestion locative",
+      "Suivi du bien",
+      "Accueil voyageurs",
+      "Réservations"
+    ],
+    "siteWeb": "https://toptiervacationrentals.com/about-us/",
+    "commission": "Sur devis",
+    "telephone": "+1 929 333 7850"
+  },
+  {
+    "id": "aw6",
+    "nom": "Aruba Happy Rentals",
+    "pays": "AW",
+    "ville": "Noord",
+    "description": "Gestion de locations courte et longue durée à Aruba. Gestion, maintenance et accueil des voyageurs.",
+    "services": [
+      "Gestion locative",
+      "Maintenance",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://arubahappyrentals.com/property-management",
+    "commission": "Sur devis",
+    "telephone": "+297 586 2662",
+    "email": "rentals@arubahappyrentals.com"
+  },
+  {
+    "id": "cw4",
+    "nom": "PMI Curaçao",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de locations de vacances à Curaçao. Exploitation, voyageurs, maintenance et suivi propriétaire.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Maintenance",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.pmi-curacao.com/en/our-team/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "cw5",
+    "nom": "NOOM Vacation Rentals",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion complète de locations de vacances à Curaçao. Marketing, réservations, voyageurs et entretien.",
+    "services": [
+      "Marketing",
+      "Réservations",
+      "Accueil voyageurs",
+      "Entretien",
+      "Maintenance"
+    ],
+    "siteWeb": "https://noomcuracao.com/homeownerservices",
+    "commission": "Sur devis",
+    "email": "reservations@noomcuracao.com"
+  },
+  {
+    "id": "cw6",
+    "nom": "Coral & Coco",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de locations à Curaçao. Annonces, prix, réservations, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Réservations",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://coralandcoco.com/property-management-service/",
+    "commission": "Sur devis",
+    "telephone": "+599 9 525 0749",
+    "email": "info@coralandcoco.com"
+  },
+  {
+    "id": "cw7",
+    "nom": "Coral Estate Rentals",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de logements à Coral Estate, Curaçao. Ménage, linge, maintenance, annonces et réservations.",
+    "services": [
+      "Ménage et linge",
+      "Maintenance",
+      "Annonces",
+      "Réservations",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.coralestaterentals.com/en",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "cw8",
+    "nom": "Hecht & Hecht Curaçao",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de locations haut de gamme à Curaçao. Réservations, prix, entretien et versement mensuel.",
+    "services": [
+      "Réservations",
+      "Tarification",
+      "Entretien",
+      "Reporting",
+      "Versement mensuel"
+    ],
+    "siteWeb": "https://www.hechtandhechtcuracao.com/property-management",
+    "commission": "Sur devis",
+    "telephone": "+599 9 528 8758",
+    "email": "info@hechtandhechtcuracao.com"
+  },
+  {
+    "id": "lc2",
+    "nom": "Blue Sky Luxury Saint Lucia",
+    "pays": "LC",
+    "ville": "Rodney Bay",
+    "description": "Gestion de villas à Sainte-Lucie, y compris les locations de vacances. Réservations, personnel, maintenance et reporting.",
+    "services": [
+      "Réservations",
+      "Gestion du personnel",
+      "Maintenance",
+      "Reporting",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://blueskyluxury.com/st-lucia/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 758 452 0450"
+  },
+  {
+    "id": "lc3",
+    "nom": "Chestertons Saint Lucia",
+    "pays": "LC",
+    "ville": "Rodney Bay",
+    "description": "Gestion de villas et appartements de standing à Sainte-Lucie.",
+    "services": [
+      "Gestion de villas",
+      "Entretien",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://chestertonsstlucia.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 758 450 7770",
+    "email": "info@chestertonsstlucia.com"
+  },
+  {
+    "id": "lc4",
+    "nom": "Islander Villas",
+    "pays": "LC",
+    "ville": "Sainte-Lucie",
+    "description": "Gestion de locations de vacances à Sainte-Lucie. Annonces, prix, ménage, voyageurs et application propriétaire.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Ménage",
+      "Support voyageurs",
+      "Application propriétaire"
+    ],
+    "siteWeb": "https://www.islandervillas.com/management.html",
+    "commission": "Sur devis",
+    "telephone": "+1 758 486 1561"
+  },
+  {
+    "id": "lc5",
+    "nom": "Premier Concierge Saint Lucia",
+    "pays": "LC",
+    "ville": "Sainte-Lucie",
+    "description": "Gestion de villas à Sainte-Lucie. Entretien quotidien, accueil, conciergerie et suivi du séjour.",
+    "services": [
+      "Entretien",
+      "Accueil voyageurs",
+      "Conciergerie",
+      "Suivi du séjour"
+    ],
+    "siteWeb": "https://premierconciergesaintlucia.com/property-management/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "lc6",
+    "nom": "Cas en Bas Services",
+    "pays": "LC",
+    "ville": "Gros Islet",
+    "description": "Gestion de biens à Sainte-Lucie. Inspections, accueil, ménage, maintenance, annonces et reporting.",
+    "services": [
+      "Inspections",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Annonces",
+      "Reporting"
+    ],
+    "siteWeb": "https://casenbasservices.com/",
+    "commission": "Sur devis",
+    "email": "contact@casenbasservices.com",
+    "whatsapp": "+41 78 637 32 37",
+    "telephone": "+41 78 637 32 37"
+  },
+  {
+    "id": "ag2",
+    "nom": "Villa Management Antigua",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Gestion de villas à Antigua. Entretien, locations courte durée, comptabilité et conciergerie.",
+    "services": [
+      "Entretien",
+      "Locations courte durée",
+      "Comptabilité",
+      "Conciergerie",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "http://www.villa-management-antigua.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 268 562 8174",
+    "email": "info@villa-management-antigua.com"
+  },
+  {
+    "id": "ag3",
+    "nom": "Away From It All Antigua",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Gestion de villas à Antigua. Annonces, réservations, accueil, maintenance et conciergerie.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Accueil voyageurs",
+      "Maintenance",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.awayfromitallantigua.com/property-management.html",
+    "commission": "Sur devis",
+    "telephone": "+1 268 723 7198",
+    "email": "office@awayfromitallantigua.com"
+  },
+  {
+    "id": "ag4",
+    "nom": "MORA Realty Antigua",
+    "pays": "AG",
+    "ville": "Antigua",
+    "description": "Gestion de biens à Antigua. Entretien, locations de vacances, accueil et reporting propriétaire.",
+    "services": [
+      "Entretien",
+      "Locations de vacances",
+      "Accueil voyageurs",
+      "Reporting"
+    ],
+    "siteWeb": "https://morarealtyantigua.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 268 779 4437",
+    "whatsapp": "+1 268 779 4437",
+    "email": "hello@morarealtyantigua.com"
+  },
+  {
+    "id": "ag5",
+    "nom": "Tailor Made Antigua",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Agent de réservation pour propriétaires à Antigua. Diffusion Airbnb, Vrbo et Marriott Homes & Villas.",
+    "services": [
+      "Diffusion multi-canaux",
+      "Réservations",
+      "Paiements",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.tailormadeantigua.com/owners/",
+    "commission": "Sur devis",
+    "telephone": "+1 268 562 7814",
+    "whatsapp": "+44 7725 899339",
+    "email": "info@tailormadeantigua.com"
+  },
+  {
+    "id": "ag6",
+    "nom": "MGL 365 Management",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Gestion de villas à Antigua. Entretien, marketing, accueil et conciergerie.",
+    "services": [
+      "Entretien",
+      "Marketing",
+      "Accueil voyageurs",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.mgl365antigua.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 268 788 5675"
+  },
+  {
+    "id": "ag7",
+    "nom": "Admiral Management Services",
+    "pays": "AG",
+    "ville": "English Harbour",
+    "description": "Gestion de villas à English Harbour. Marketing, voyageurs, maintenance et ménage.",
+    "services": [
+      "Marketing",
+      "Accueil voyageurs",
+      "Maintenance",
+      "Ménage"
+    ],
+    "siteWeb": "https://www.admiralmanagementservices.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 268 785 4857",
+    "email": "admiralantigua@gmail.com"
+  },
+  {
+    "id": "ky4",
+    "nom": "Impact Rentals",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion de locations courte durée aux îles Caïmans. Annonces, accueil, ménage et relevé mensuel.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevé mensuel"
+    ],
+    "siteWeb": "https://www.impactrentals.ky/",
+    "commission": "15%"
+  },
+  {
+    "id": "ky5",
+    "nom": "Hello Cayman Vacation Rentals",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion de locations aux îles Caïmans. Licences, exploitation locative et contact d’urgence 24h/24.",
+    "services": [
+      "Licences",
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Urgences 24/7"
+    ],
+    "siteWeb": "https://hello.ky/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 345 547 3949",
+    "email": "info@hello.ky"
+  },
+  {
+    "id": "ky6",
+    "nom": "Grand Cayman Property Services",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion de locations courte durée à Grand Cayman. Certifications, annonces, voyageurs, ménage et reporting.",
+    "services": [
+      "Certifications",
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://grandcaymanpropertyservices.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 345 623 9649",
+    "email": "info@grandcaymanpropertyservices.com"
+  },
+  {
+    "id": "ky7",
+    "nom": "Cayman Condos",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion de locations de vacances à Grand Cayman. Réservations, marketing, ménage, maintenance et conciergerie.",
+    "services": [
+      "Réservations",
+      "Marketing",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.cicondos.com/list-your-property",
+    "commission": "Sur devis",
+    "telephone": "+1 800 999 1338",
+    "email": "julie@cicondos.com"
+  },
+  {
+    "id": "ky8",
+    "nom": "Beach Living Cayman",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion de locations de vacances aux îles Caïmans. Tarification, réservations et suivi propriétaire.",
+    "services": [
+      "Tarification",
+      "Réservations",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.beachlivingci.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 345 623 0059",
+    "email": "mail@beachlivingci.com"
+  },
+  {
+    "id": "tc2",
+    "nom": "TKCA Vacation Rentals",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas de luxe aux Turks-et-Caïcos. Tarification, réservations, ménage, maintenance et conciergerie.",
+    "services": [
+      "Tarification",
+      "Réservations",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://tkcavacationrentals.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 649 431 1234"
+  },
+  {
+    "id": "tc3",
+    "nom": "Allied Management",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion et location de biens à Providenciales.",
+    "services": [
+      "Gestion locative",
+      "Entretien",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://alliedturks.com/island-experts/",
+    "commission": "Sur devis",
+    "telephone": "+1 800 807 5724",
+    "email": "info@alliedturks.com"
+  },
+  {
+    "id": "tc4",
+    "nom": "Island House LVM",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas de luxe à Providenciales. Voyageurs, inspections, maintenance et commercialisation.",
+    "services": [
+      "Gestion des voyageurs",
+      "Inspections",
+      "Maintenance",
+      "Commercialisation"
+    ],
+    "siteWeb": "https://www.islandhouselvm.com/about-us",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "tc5",
+    "nom": "Hummingbird Luxury",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion familiale de villas à Providenciales. Entretien, réservations, conciergerie et relevé mensuel.",
+    "services": [
+      "Entretien",
+      "Réservations",
+      "Conciergerie",
+      "Reporting"
+    ],
+    "siteWeb": "https://hummingbirdluxury.com/property-management/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "tc6",
+    "nom": "Vacation Villas Turks and Caicos",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas aux Turks-et-Caïcos. Réservations, comptabilité, ménage et licences.",
+    "services": [
+      "Réservations",
+      "Comptabilité",
+      "Ménage",
+      "Licences",
+      "Reporting"
+    ],
+    "siteWeb": "https://villas.tc/for-villa-owners/",
+    "commission": "Sur devis",
+    "telephone": "+1 649 432 4673",
+    "email": "stay@villas.tc"
+  },
+  {
+    "id": "tc7",
+    "nom": "NV Properties",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas aux Turks-et-Caïcos. Annonces, prix, voyageurs, ménage et reporting.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://nvtci.com/nv-properties/",
+    "commission": "Sur devis",
+    "telephone": "+1 649 432 2211",
+    "email": "PM@NVTCI.com"
+  },
+  {
+    "id": "tc8",
+    "nom": "Tranquility Villa Rentals",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas à Providenciales. Marketing, ménage, maintenance, piscine et reporting.",
+    "services": [
+      "Marketing",
+      "Ménage",
+      "Maintenance",
+      "Piscine",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.tranquilityvillarentals.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 649 232 4109",
+    "email": "admin@tranquilityvillarentals.com"
+  },
+  {
+    "id": "tc9",
+    "nom": "TCI Blue",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de locations de vacances et de résidences à Providenciales.",
+    "services": [
+      "Gestion locative",
+      "Suivi du bien",
+      "Comptabilité",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "https://tciblue.com/management/",
+    "commission": "Sur devis",
+    "telephone": "+1 649 331 3670",
+    "email": "info@tciblue.com"
+  },
+  {
+    "id": "tc10",
+    "nom": "Tradewinds Villa Management",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas à Providenciales. Entretien, comptes, voyageurs et relevé mensuel.",
+    "services": [
+      "Entretien",
+      "Comptabilité",
+      "Accueil voyageurs",
+      "Reporting"
+    ],
+    "siteWeb": "https://tradewindstc.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 649 341 1298"
+  },
+  {
+    "id": "mf9",
+    "nom": "B Home Estate",
+    "pays": "MF",
+    "ville": "Marigot",
+    "description": "Agence à Saint-Martin qui supervise des locations saisonnières. Annonce, check-in, ménage, piscine et conciergerie.",
+    "services": [
+      "Création d’annonce",
+      "Check-in et check-out",
+      "Supervision du ménage",
+      "Entretien piscine",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.bhomeestate.com/services-aux-proprietaires-saint-martin/",
+    "commission": "15% à 20%",
+    "telephone": "+590 690 88 98 18",
+    "email": "bhomesxm@gmail.com"
+  },
+  {
+    "id": "mf10",
+    "nom": "Sun & Keys",
+    "pays": "MF",
+    "ville": "Marigot",
+    "description": "Conciergerie à Saint-Martin. Annonce, accueil, ménage, linge, états des lieux et compte rendu mensuel. Le propriétaire garde son annonce.",
+    "services": [
+      "Mise en ligne",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "États des lieux",
+      "Compte rendu mensuel"
+    ],
+    "siteWeb": "http://www.sun-keys.com/",
+    "commission": "Sur devis",
+    "telephone": "+590 690 45 63 73",
+    "whatsapp": "+590 690 45 63 73",
+    "email": "owners@sun-keys.com"
+  },
+  {
+    "id": "bl8",
+    "nom": "Fred Management",
+    "pays": "BL",
+    "ville": "Saint-Jean",
+    "description": "Gestion complète de villas haut de gamme à Saint-Barthélemy. Entretien, prestataires et gestion locative.",
+    "services": [
+      "Gestion de villa",
+      "Entretien",
+      "Prestataires",
+      "Gestion locative"
+    ],
+    "siteWeb": "https://en.fredmanagement-stbarth.com/",
+    "commission": "Sur devis",
+    "telephone": "+590 690 61 02 67",
+    "email": "fdmanagementsbh@gmail.com"
+  },
+  {
+    "id": "bl9",
+    "nom": "Propco Saint-Barth",
+    "pays": "BL",
+    "ville": "Salines",
+    "description": "Gestion de villas à Saint-Barthélemy. Maintenance préventive, suivi administratif et location.",
+    "services": [
+      "Gestion de villa",
+      "Maintenance préventive",
+      "Suivi administratif",
+      "Location saisonnière"
+    ],
+    "siteWeb": "https://www.propcostbarths.com/us/our-story-management/",
+    "commission": "22,5% en location",
+    "telephone": "+590 590 27 65 39",
+    "whatsapp": "+590 690 67 13 33",
+    "email": "info@propcostbarths.com"
+  },
+  {
+    "id": "bl10",
+    "nom": "EMS Exclusive Management Services",
+    "pays": "BL",
+    "ville": "Colombier",
+    "description": "Intendance de villas à Saint-Barthélemy, avec gestion locative en option. Suivi, personnel, maintenance et rapports.",
+    "services": [
+      "Intendance",
+      "Gestion du personnel",
+      "Maintenance",
+      "Rapports",
+      "Gestion locative"
+    ],
+    "siteWeb": "https://ems-sbh.com/estate-and-villa-management/",
+    "commission": "Sur devis",
+    "telephone": "+590 690 66 62 73",
+    "email": "contact@ems-sbh.com"
+  },
+  {
+    "id": "bb8",
+    "nom": "Chestertons Barbados",
+    "pays": "BB",
+    "ville": "Holetown",
+    "description": "Gestion de villas et appartements sur la côte ouest de la Barbade. Inspections, maintenance, personnel, locations et portail propriétaire.",
+    "services": [
+      "Inspections",
+      "Maintenance",
+      "Gestion du personnel",
+      "Locations",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.chestertonbarbados.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 246 537 4663",
+    "email": "info@chestertonbarbados.com"
+  },
+  {
+    "id": "bb9",
+    "nom": "Blue Sky Luxury Barbados",
+    "pays": "BB",
+    "ville": "Barbade",
+    "description": "Gestion de villas à la Barbade, y compris les locations de vacances. Réservations, personnel, maintenance et reporting.",
+    "services": [
+      "Réservations",
+      "Gestion du personnel",
+      "Maintenance",
+      "Reporting",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://blueskyluxury.com/barbados/property-management/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bb10",
+    "nom": "Marigold Services",
+    "pays": "BB",
+    "ville": "Saint Lucy",
+    "description": "Gestion de locations courte et longue durée sur la côte ouest de la Barbade. Voyageurs, ménage, maintenance et conciergerie.",
+    "services": [
+      "Gestion locative",
+      "Relation voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://marigold-services.webnode.co.uk/",
+    "commission": "Sur devis",
+    "telephone": "+1 246 821 0906",
+    "email": "marigoldservicescaribbean@gmail.com"
+  },
+  {
+    "id": "bs10",
+    "nom": "Latitude Key Bahamas",
+    "pays": "BS",
+    "ville": "Bahamas",
+    "description": "Gestion de locations de vacances aux Bahamas. Tarification, voyageurs, ménage, maintenance et portail propriétaire.",
+    "services": [
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Portail propriétaire"
+    ],
+    "siteWeb": "https://latitudekeyowners.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 754 200 4894"
+  },
+  {
+    "id": "pr8",
+    "nom": "The Marco Polo Collection",
+    "pays": "PR",
+    "ville": "San Juan",
+    "description": "Gestion de locations de vacances à Porto Rico depuis 2011. Voyageurs, ménage, suivi du bien et commercialisation.",
+    "services": [
+      "Communication voyageurs",
+      "Ménage",
+      "Suivi du bien",
+      "Commercialisation",
+      "Check-in et check-out"
+    ],
+    "siteWeb": "https://themarcopolocollection.com/vacation-rental-management-services/",
+    "commission": "Sur devis",
+    "telephone": "+1 787 667 8415",
+    "email": "propowners@marcopolopr.com"
+  },
+  {
+    "id": "pr9",
+    "nom": "PR Vacation Hosts",
+    "pays": "PR",
+    "ville": "San Juan",
+    "description": "Gestion de locations de vacances à Porto Rico, de San Juan à Palmas del Mar. Réservations, accueil, ménage et comptabilité.",
+    "services": [
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Comptabilité"
+    ],
+    "siteWeb": "https://prvacationhosts.com/property-management/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "pr10",
+    "nom": "Tropical Stay Management",
+    "pays": "PR",
+    "ville": "Luquillo",
+    "description": "Gestion de locations à Porto Rico, notamment Luquillo, San Juan et Dorado. Annonces, voyageurs, maintenance et optimisation.",
+    "services": [
+      "Annonces",
+      "Relation voyageurs",
+      "Maintenance",
+      "Optimisation",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://tropicalstaymanagement.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 787 530 8151",
+    "email": "christine@tropicalstaymanagement.com"
+  },
+  {
+    "id": "aw7",
+    "nom": "ArubaRental",
+    "pays": "AW",
+    "ville": "Noord",
+    "description": "Gestion boutique de locations à Aruba. Marketing, prix, voyageurs 24h/24, ménage et maintenance.",
+    "services": [
+      "Marketing",
+      "Tarification",
+      "Communication voyageurs 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://arubarental.com/owners/",
+    "commission": "20%",
+    "telephone": "+297 732 2642",
+    "whatsapp": "+297 732 2642",
+    "email": "hello@arubarental.com"
+  },
+  {
+    "id": "aw8",
+    "nom": "Blue Aruba Rentals",
+    "pays": "AW",
+    "ville": "Eagle Beach",
+    "description": "Gestion de condos et villas à Aruba. Annonces, réservations, ménage, accueil et support 24h/24.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Ménage",
+      "Accueil voyageurs",
+      "Support 24/7"
+    ],
+    "siteWeb": "https://www.bluearuba.com/vacation-rental-management",
+    "commission": "Sur devis",
+    "telephone": "+1 844 999 2425",
+    "email": "info@bluearuba.com"
+  },
+  {
+    "id": "aw9",
+    "nom": "Aruba Island Vacation Rentals",
+    "pays": "AW",
+    "ville": "Oranjestad",
+    "description": "Gestion de locations à Aruba pour propriétaires. Inspections, ménage, maintenance, réservations et reporting.",
+    "services": [
+      "Inspections",
+      "Ménage",
+      "Maintenance",
+      "Réservations",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.arubaivr.com/about-us",
+    "commission": "Sur devis",
+    "telephone": "+297 586 4900"
+  },
+  {
+    "id": "aw10",
+    "nom": "Prestige Vacations Aruba",
+    "pays": "AW",
+    "ville": "Oranjestad",
+    "description": "Gestion de locations à Aruba. Réservations, accueil, ménage, maintenance et portail propriétaire.",
+    "services": [
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Portail propriétaire"
+    ],
+    "siteWeb": "https://prestigevacationsaruba.com/rental-management/",
+    "commission": "Sur devis",
+    "telephone": "+297 582 0509",
+    "email": "inquiries@prestigerealtyaruba.com"
+  },
+  {
+    "id": "cw9",
+    "nom": "PINK Beheer",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de locations de vacances à Curaçao. Accueil, ménage, inspection, maintenance et assistance 24h/24.",
+    "services": [
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Inspection",
+      "Maintenance",
+      "Assistance 24/7"
+    ],
+    "siteWeb": "https://www.pinkbeheer.com/en/vacation-home-management-curacao",
+    "commission": "Sur devis",
+    "telephone": "+599 9 512 0010",
+    "email": "info@pinkbeheer.com"
+  },
+  {
+    "id": "cw10",
+    "nom": "Unique Stay Curaçao",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de locations autour de Mambo Beach et Jan Thiel. Annonces, voyageurs, ménage et suivi financier mensuel.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Suivi financier",
+      "Maintenance"
+    ],
+    "siteWeb": "https://uniquestay-curacao.com/",
+    "commission": "Sur devis",
+    "email": "uniquestay.curacao@gmail.com"
+  },
+  {
+    "id": "lc7",
+    "nom": "Caribbean Girls Properties",
+    "pays": "LC",
+    "ville": "Gros Islet",
+    "description": "Gestion de villas à Sainte-Lucie. Voyageurs, marketing, maintenance et reporting.",
+    "services": [
+      "Communication voyageurs",
+      "Marketing",
+      "Maintenance",
+      "Reporting",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://caribbeangirlsproperties.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 758 484 9928",
+    "email": "Info@caribbeangirlsproperties.com"
+  },
+  {
+    "id": "lc8",
+    "nom": "Discover Villas of Saint Lucia",
+    "pays": "LC",
+    "ville": "Cap Estate",
+    "description": "Gestion et location de villas entre Rodney Bay et Cap Estate. Entretien, location et conciergerie.",
+    "services": [
+      "Gestion de villa",
+      "Location saisonnière",
+      "Entretien",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://discovervillasstlucia.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 758 484 3066",
+    "email": "info@a1stluciavillas.com"
+  },
+  {
+    "id": "lc9",
+    "nom": "Premier Property Management Saint Lucia",
+    "pays": "LC",
+    "ville": "Gros Islet",
+    "description": "Gestion de villas pour propriétaires absents à Sainte-Lucie. Locations courte durée, inspections et maintenance.",
+    "services": [
+      "Locations courte durée",
+      "Inspections",
+      "Maintenance",
+      "Encaissement des loyers"
+    ],
+    "siteWeb": "https://premierstlucia.com/about/",
+    "commission": "Sur devis",
+    "telephone": "+1 758 720 6785",
+    "email": "z.tappin@premierstlucia.com"
+  },
+  {
+    "id": "lc10",
+    "nom": "Wiljosh Real Estate",
+    "pays": "LC",
+    "ville": "Rodney Bay",
+    "description": "Gestion de biens à Sainte-Lucie pour propriétaires à l’étranger. Locations de vacances, maintenance et comptes mensuels.",
+    "services": [
+      "Locations de vacances",
+      "Maintenance",
+      "Comptes mensuels",
+      "Paiement des factures"
+    ],
+    "siteWeb": "https://wiljoshrealestate.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 758 486 7965",
+    "email": "wiljoshlimited@gmail.com"
+  },
+  {
+    "id": "ag8",
+    "nom": "Stay With Us Antigua",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Gestion de locations de vacances à Antigua. Annonces, réservations, accueil, ménage et reporting.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.staywithusantigua.com/about",
+    "commission": "Sur devis",
+    "telephone": "+1 268 725 2314",
+    "email": "info@staywithusantigua.com"
+  },
+  {
+    "id": "ag9",
+    "nom": "casenya",
+    "pays": "AG",
+    "ville": "Sugar Ridge",
+    "description": "Gestion de maisons à Sugar Ridge et Jolly Harbour. Annonces, prix, voyageurs, ménage et relevé mensuel.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Communication voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.casenya.com/property-management",
+    "commission": "À partir de 160 USD/mois",
+    "telephone": "+1 268 714 2146",
+    "whatsapp": "+1 268 714 2146",
+    "email": "info@casenya.com"
+  },
+  {
+    "id": "ag10",
+    "nom": "Absolute Properties Antigua",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Gestion de biens à Antigua. Locations courte et longue durée, factures et maintenance.",
+    "services": [
+      "Locations courte durée",
+      "Gestion des factures",
+      "Maintenance",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://absolutepropertiesantigua.com/about-us/",
+    "commission": "Sur devis",
+    "telephone": "+1 268 562 9808",
+    "email": "info@absolutepropertiesantigua.com"
+  },
+  {
+    "id": "ky9",
+    "nom": "Grand Cayman Villas & Condos",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Commercialisation et gestion de villas et appartements à Grand Cayman. Réservations, voyageurs et gestion sur place.",
+    "services": [
+      "Marketing",
+      "Réservations",
+      "Accueil voyageurs",
+      "Gestion sur place",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.grandcaymanvillas.com/marketing-your-villa/",
+    "commission": "Sur devis",
+    "telephone": "+1 866 358 8455"
+  },
+  {
+    "id": "ky10",
+    "nom": "Cayman Villas",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Agence de location et de gestion de villas aux îles Caïmans depuis 1970. Réservations, voyageurs, ménage et maintenance.",
+    "services": [
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Gestion locative"
+    ],
+    "siteWeb": "https://www.caymanvillas.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 345 945 4144",
+    "email": "reservations@caymanvillas.com"
   }
 ]
