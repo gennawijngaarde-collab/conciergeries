@@ -9,7 +9,8 @@
       "Casablanca",
       "Rabat",
       "Agadir",
-      "Essaouira"
+      "Essaouira",
+      "Tanger"
     ]
   },
   {
@@ -20,7 +21,10 @@
     "villes": [
       "Djerba",
       "Tunis",
-      "Sidi Bou Said"
+      "Sidi Bou Said",
+      "Sousse",
+      "Hammamet",
+      "La Marsa"
     ]
   },
   {
@@ -31,7 +35,8 @@
     "villes": [
       "Dakar",
       "Saly",
-      "Cap Skirring"
+      "Cap Skirring",
+      "Ngaparou"
     ]
   },
   {
@@ -64,7 +69,13 @@
     "villes": [
       "Cap Malheureux",
       "Grand Baie",
-      "Port Louis"
+      "Port Louis",
+      "Maurice",
+      "Flic en Flac",
+      "Pereybère",
+      "Trou aux Biches",
+      "Tamarin",
+      "Albion"
     ]
   },
   {
@@ -86,7 +97,8 @@
     "villes": [
       "Le Cap",
       "Johannesburg",
-      "Durban"
+      "Durban",
+      "Camps Bay"
     ]
   },
   {

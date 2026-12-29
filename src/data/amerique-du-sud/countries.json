@@ -1,15 +1,148 @@
 [
-  { "code": "BR", "nom": "Brazil", "nomFr": "Brésil", "drapeau": "🇧🇷", "villes": ["São Paulo", "Rio de Janeiro"] },
-  { "code": "AR", "nom": "Argentina", "nomFr": "Argentine", "drapeau": "🇦🇷", "villes": ["Buenos Aires"] },
-  { "code": "CO", "nom": "Colombia", "nomFr": "Colombie", "drapeau": "🇨🇴", "villes": ["Medellín", "Cartagena", "Bogotá"] },
-  { "code": "CL", "nom": "Chile", "nomFr": "Chili", "drapeau": "🇨🇱", "villes": ["Santiago", "Viña del Mar"] },
-  { "code": "PE", "nom": "Peru", "nomFr": "Pérou", "drapeau": "🇵🇪", "villes": ["Lima", "Cusco"] },
-  { "code": "EC", "nom": "Ecuador", "nomFr": "Équateur", "drapeau": "🇪🇨", "villes": ["Quito", "Guayaquil"] },
-  { "code": "UY", "nom": "Uruguay", "nomFr": "Uruguay", "drapeau": "🇺🇾", "villes": ["Montevideo", "Punta del Este"] },
-  { "code": "PY", "nom": "Paraguay", "nomFr": "Paraguay", "drapeau": "🇵🇾", "villes": ["Asunción"] },
-  { "code": "BO", "nom": "Bolivia", "nomFr": "Bolivie", "drapeau": "🇧🇴", "villes": ["La Paz"] },
-  { "code": "VE", "nom": "Venezuela", "nomFr": "Venezuela", "drapeau": "🇻🇪", "villes": ["Caracas", "Isla Margarita"] },
-  { "code": "GY", "nom": "Guyana", "nomFr": "Guyana", "drapeau": "🇬🇾", "villes": ["Georgetown"] },
-  { "code": "SR", "nom": "Suriname", "nomFr": "Suriname", "drapeau": "🇸🇷", "villes": ["Paramaribo"] },
-  { "code": "GF", "nom": "French Guiana", "nomFr": "Guyane", "drapeau": "🇬🇫", "villes": ["Cayenne"] }
+  {
+    "code": "BR",
+    "nom": "Brazil",
+    "nomFr": "Brésil",
+    "drapeau": "🇧🇷",
+    "villes": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Florianópolis",
+      "Salvador",
+      "Fortaleza",
+      "Recife",
+      "Curitiba",
+      "Belo Horizonte",
+      "Brasília",
+      "Porto Alegre",
+      "Natal",
+      "Gramado",
+      "Balneário Camboriú",
+      "Búzios",
+      "Cabo Frio",
+      "Porto de Galinhas",
+      "Foz do Iguaçu"
+    ]
+  },
+  {
+    "code": "AR",
+    "nom": "Argentina",
+    "nomFr": "Argentine",
+    "drapeau": "🇦🇷",
+    "villes": [
+      "Buenos Aires",
+      "Bariloche"
+    ]
+  },
+  {
+    "code": "CO",
+    "nom": "Colombia",
+    "nomFr": "Colombie",
+    "drapeau": "🇨🇴",
+    "villes": [
+      "Medellín",
+      "Cartagena",
+      "Bogotá"
+    ]
+  },
+  {
+    "code": "CL",
+    "nom": "Chile",
+    "nomFr": "Chili",
+    "drapeau": "🇨🇱",
+    "villes": [
+      "Santiago",
+      "Viña del Mar",
+      "La Serena",
+      "Pucón"
+    ]
+  },
+  {
+    "code": "PE",
+    "nom": "Peru",
+    "nomFr": "Pérou",
+    "drapeau": "🇵🇪",
+    "villes": [
+      "Lima",
+      "Cusco"
+    ]
+  },
+  {
+    "code": "EC",
+    "nom": "Ecuador",
+    "nomFr": "Équateur",
+    "drapeau": "🇪🇨",
+    "villes": [
+      "Quito",
+      "Guayaquil",
+      "Cuenca"
+    ]
+  },
+  {
+    "code": "UY",
+    "nom": "Uruguay",
+    "nomFr": "Uruguay",
+    "drapeau": "🇺🇾",
+    "villes": [
+      "Montevideo",
+      "Punta del Este"
+    ]
+  },
+  {
+    "code": "PY",
+    "nom": "Paraguay",
+    "nomFr": "Paraguay",
+    "drapeau": "🇵🇾",
+    "villes": [
+      "Asunción"
+    ]
+  },
+  {
+    "code": "BO",
+    "nom": "Bolivia",
+    "nomFr": "Bolivie",
+    "drapeau": "🇧🇴",
+    "villes": [
+      "La Paz",
+      "Santa Cruz"
+    ]
+  },
+  {
+    "code": "VE",
+    "nom": "Venezuela",
+    "nomFr": "Venezuela",
+    "drapeau": "🇻🇪",
+    "villes": [
+      "Caracas",
+      "Isla Margarita"
+    ]
+  },
+  {
+    "code": "GY",
+    "nom": "Guyana",
+    "nomFr": "Guyana",
+    "drapeau": "🇬🇾",
+    "villes": [
+      "Georgetown"
+    ]
+  },
+  {
+    "code": "SR",
+    "nom": "Suriname",
+    "nomFr": "Suriname",
+    "drapeau": "🇸🇷",
+    "villes": [
+      "Paramaribo"
+    ]
+  },
+  {
+    "code": "GF",
+    "nom": "French Guiana",
+    "nomFr": "Guyane",
+    "drapeau": "🇬🇫",
+    "villes": [
+      "Cayenne",
+      "Kourou"
+    ]
+  }
 ]
