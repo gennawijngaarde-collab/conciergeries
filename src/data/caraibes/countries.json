@@ -26,7 +26,8 @@
       "Sainte-Luce",
       "Le Diamant",
       "Rivière-Salée",
-      "Martinique"
+      "Martinique",
+      "Le Marin"
     ]
   },
   {
@@ -38,7 +39,8 @@
       "Marigot",
       "Grand Case",
       "Baie Orientale",
-      "Hope Estate"
+      "Hope Estate",
+      "Saint-Martin"
     ]
   },
   {
@@ -84,7 +86,9 @@
       "Bridgetown",
       "Holetown",
       "Barbade",
-      "Saint Lucy"
+      "Saint Lucy",
+      "Speightstown",
+      "Hastings"
     ]
   },
   {
@@ -94,7 +98,8 @@
     "drapeau": "🇧🇸",
     "villes": [
       "Nassau",
-      "Bahamas"
+      "Bahamas",
+      "Governor's Harbour"
     ]
   },
   {

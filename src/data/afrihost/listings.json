@@ -2330,5 +2330,282 @@
     "telephone": "+255 775 970 511",
     "email": "office@makuti-group.com",
     "id": "tz5"
+  },
+  {
+    "nom": "Prospr Management",
+    "pays": "ZA",
+    "ville": "Le Cap",
+    "description": "Gestion de locations courte durée au Cap. Annonces, prix, voyageurs, ménage et relevés.",
+    "services": [
+      "Annonces",
+      "Tarifs dynamiques",
+      "Voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://prospr.management/",
+    "commission": "16% + TVA",
+    "telephone": "+27 65 804 4989",
+    "email": "info@prospr.management",
+    "id": "za20"
+  },
+  {
+    "nom": "Malachite Stays",
+    "pays": "ZA",
+    "ville": "Le Cap",
+    "description": "Gestion Airbnb au Cap, Hout Bay et côte atlantique. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarifs",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://malachitestays.co.za/",
+    "telephone": "+27 82 890 0641",
+    "email": "info@malachitestays.co.za",
+    "id": "za21"
+  },
+  {
+    "nom": "CTHA",
+    "pays": "ZA",
+    "ville": "Le Cap",
+    "description": "Gestion Airbnb au Cap et au nord de Johannesburg. Annonces, accueil, ménage, linge et maintenance.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Linge",
+      "Maintenance"
+    ],
+    "siteWeb": "https://ctha.co.za/airbnb-management-services/",
+    "commission": "8% à 20% + TVA",
+    "telephone": "+27 86 111 2842",
+    "email": "myproperty@ctha.co.za",
+    "id": "za22"
+  },
+  {
+    "nom": "Bespoke Letting",
+    "pays": "ZA",
+    "ville": "Le Cap",
+    "description": "Gestion de locations courte durée au Cap. Annonces, voyageurs et suivi propriétaire.",
+    "services": [
+      "Gestion locative",
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.bespokeletting.co.za/",
+    "telephone": "+27 72 532 5028",
+    "email": "info@bespokeletting.co.za",
+    "id": "za23"
+  },
+  {
+    "nom": "Sparkeys Gestion",
+    "pays": "MU",
+    "ville": "Grand Baie",
+    "description": "Conciergerie et gestion locative à l'île Maurice. Annonces, voyageurs, ménage et entretien.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Entretien",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://sparkeys-gestion.com/",
+    "commission": "12% à 25%",
+    "telephone": "+230 5732 6160",
+    "email": "contact@sparkeys-gestion.com",
+    "id": "mu9"
+  },
+  {
+    "nom": "First Grand Property Management",
+    "pays": "MU",
+    "ville": "Maurice",
+    "description": "Gestion Airbnb et locations courte durée à Maurice. Prix, voyageurs, maintenance et relevés.",
+    "services": [
+      "Tarifs dynamiques",
+      "Voyageurs 24h/24",
+      "Maintenance",
+      "Inspections",
+      "Relevés"
+    ],
+    "siteWeb": "https://firstgrandpropertymanagement.com/",
+    "telephone": "+230 5259 1644",
+    "email": "info@firstgrandgroup.com",
+    "id": "mu10"
+  },
+  {
+    "nom": "Island Keys Management",
+    "pays": "MU",
+    "ville": "Maurice",
+    "description": "Conciergerie et locations saisonnières à l'île Maurice. Gestion du logement, entretien et accueil des voyageurs.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Entretien",
+      "Conciergerie",
+      "Transferts"
+    ],
+    "siteWeb": "https://conciergerie-maurice.com/",
+    "telephone": "+230 5252 4480",
+    "email": "islandkeysmanagement@gmail.com",
+    "id": "mu11"
+  },
+  {
+    "nom": "M Conciergerie",
+    "pays": "MA",
+    "ville": "Marrakech",
+    "description": "Conciergerie de villas à Marrakech. Annonces, accueil, ménage, entretien et relevés.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Entretien",
+      "Relevés"
+    ],
+    "siteWeb": "https://mconciergeriemaroc.com/",
+    "commission": "16% à 20%",
+    "telephone": "+212 605 95 08 02",
+    "whatsapp": "+212 605 95 08 02",
+    "email": "rayane@mconciergeriemaroc.com",
+    "id": "ma23"
+  },
+  {
+    "nom": "Nouni Conciergerie",
+    "pays": "MA",
+    "ville": "Marrakech",
+    "description": "Conciergerie Airbnb à Marrakech. Accueil, ménage, linge, maintenance et optimisation des revenus.",
+    "services": [
+      "Accueil voyageurs",
+      "Ménage",
+      "Linge",
+      "Maintenance",
+      "Tarifs dynamiques"
+    ],
+    "siteWeb": "https://nouniconciergerie.com/",
+    "commission": "20% TTC",
+    "telephone": "+212 629 52 84 32",
+    "email": "contact@nouniconciergerie.com",
+    "id": "ma24"
+  },
+  {
+    "nom": "Your Host Marrakech",
+    "pays": "MA",
+    "ville": "Marrakech",
+    "description": "Gestion de villas, riads et appartements à Marrakech. Voyageurs, ménage et suivi propriétaire.",
+    "services": [
+      "Gestion locative",
+      "Voyageurs",
+      "Ménage",
+      "Accueil",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.yourhost.ma/",
+    "id": "ma25"
+  },
+  {
+    "nom": "TOBI",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion de locations courte durée à Lagos. Annonces, prix, voyageurs, ménage et relevés.",
+    "services": [
+      "Annonces",
+      "Tarifs",
+      "Voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://usetobi.com/owners",
+    "telephone": "+234 809 720 7692",
+    "whatsapp": "+234 809 720 7692",
+    "email": "contactus@usetobi.com",
+    "id": "ng5"
+  },
+  {
+    "nom": "Shutlet Homes",
+    "pays": "NG",
+    "ville": "Abuja",
+    "description": "Gestion de locations courte durée à Abuja, Lagos et Port Harcourt. Voyageurs, ménage, maintenance et relevés.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://shutlet.net/list-your-home/",
+    "telephone": "+234 707 330 8906",
+    "whatsapp": "+234 707 330 8906",
+    "email": "listings@shutlet.net",
+    "id": "ng6"
+  },
+  {
+    "nom": "Stayven",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion de locations courte durée à Lagos, Abuja et Kano. Annonces, voyageurs, ménage et relevés.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://stayven.com/property-owners/",
+    "telephone": "+234 813 385 0919",
+    "email": "stays@stayven.com",
+    "id": "ng7"
+  },
+  {
+    "nom": "EIO Shortlets",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion d'appartements meublés à Lagos et Abuja. Voyageurs, check-in, ménage et relevés.",
+    "services": [
+      "Gestion locative",
+      "Voyageurs",
+      "Check-in",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://eioshortlets.com/owners",
+    "telephone": "+234 903 947 1110",
+    "whatsapp": "+234 903 947 1110",
+    "email": "eioshortlets@gmail.com",
+    "id": "ng8"
+  },
+  {
+    "nom": "OPTIMI",
+    "pays": "SN",
+    "ville": "Saly",
+    "description": "Conciergerie Airbnb à Saly et Ngaparou. Tarifs, annonces, accueil, ménage et relevés.",
+    "services": [
+      "Tarifs",
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://optimi-groupe.com/conciergerie-airbnb-saly",
+    "id": "sn9"
+  },
+  {
+    "nom": "BrickNoire Conciergerie",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "description": "Conciergerie locative à Abidjan. Annonces, réservations, accueil, ménage et relevés.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://www.bricknoire.com/conciergerie/",
+    "telephone": "+33 6 14 11 39 51",
+    "email": "contact@bricknoire.com",
+    "id": "ci8"
   }
 ]

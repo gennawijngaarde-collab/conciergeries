@@ -2111,5 +2111,40 @@
     "siteWeb": "https://bookhap.com/uy",
     "commission": "5%",
     "id": "uy9"
+  },
+  {
+    "nom": "airesclick",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion Airbnb à Buenos Aires. Messages voyageurs, check-in et ménage.",
+    "services": [
+      "Voyageurs 24h/24",
+      "Check-in",
+      "Ménage",
+      "Tarifs",
+      "Annonces"
+    ],
+    "siteWeb": "https://airesclick.com.ar/",
+    "telephone": "+54 9 11 2466 0642",
+    "email": "consultas@airesclick.com.ar",
+    "id": "ar14"
+  },
+  {
+    "nom": "DepaHostPerú",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Administration de locations temporaires à Lima. Annonces, prix, voyageurs, ménage et relevés.",
+    "services": [
+      "Annonces",
+      "Tarifs",
+      "Voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://depahostperu.com/propietarios/",
+    "telephone": "+51 993 003 968",
+    "whatsapp": "+51 993 003 968",
+    "email": "administracion@depahostperu.com",
+    "id": "pe9"
   }
 ]
