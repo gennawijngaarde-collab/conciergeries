@@ -253,11 +253,117 @@
     "commission": "25%"
   },
   {
+    "id": "do11",
+    "nom": "Property Management DO",
+    "pays": "DO",
+    "ville": "Santo Domingo",
+    "description": "Administration de locations courte durée à Santo Domingo, notamment Piantini, Naco et le Polígono Central. Annonces, voyageurs, ménage et relevé mensuel.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification",
+      "Accueil 24/7",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://propertymanagementrd.com/",
+    "commission": "22%",
+    "telephone": "+1 829 706 1262",
+    "whatsapp": "+1 829 706 1262",
+    "email": "info@propertymanagementrd.com"
+  },
+  {
+    "id": "do12",
+    "nom": "Élevé Stays",
+    "pays": "DO",
+    "ville": "Santo Domingo",
+    "description": "Gestion de résidences courte et moyenne durée à Santo Domingo, à Piantini, Naco, Bella Vista, Gazcue et dans la Zona Colonial.",
+    "services": [
+      "Annonces",
+      "Check-in",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://elevestaysrd.com/",
+    "commission": "20% ou 25%",
+    "email": "admin@elevestaysrd.com"
+  },
+  {
+    "id": "do13",
+    "nom": "Hostwell",
+    "pays": "DO",
+    "ville": "Santo Domingo",
+    "description": "Gestion Airbnb dans le Distrito Nacional, à Naco, Piantini, Gazcue et Evaristo Morales. Annonce, check-in et ménage.",
+    "services": [
+      "Création d’annonce",
+      "Check-in",
+      "Ménage",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "https://hostwellrd.com/",
+    "commission": "15%",
+    "telephone": "+1 829 380 8100",
+    "whatsapp": "+1 829 380 8100",
+    "email": "h.herrera@hostwellrd.com"
+  },
+  {
+    "id": "do14",
+    "nom": "Airplus",
+    "pays": "DO",
+    "ville": "Santo Domingo",
+    "description": "Gestion Airbnb à Santo Domingo, Punta Cana, Juan Dolio, Boca Chica, La Romana et Jarabacoa. Annonce, voyageurs, ménage et maintenance.",
+    "services": [
+      "Création d’annonce",
+      "Tarification",
+      "Accueil 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://airplushost.com/en/owners/",
+    "commission": "Sur devis",
+    "whatsapp": "+1 829 982 6864",
+    "email": "Airplushost@gmail.com"
+  },
+  {
+    "id": "do15",
+    "nom": "YourHostHelper Santo Domingo",
+    "pays": "DO",
+    "ville": "Santo Domingo",
+    "description": "Conciergerie Airbnb à Santo Domingo. Annonces, prix, accueil 24h/24, ménage, linge et maintenance.",
+    "services": [
+      "Création d’annonces",
+      "Tarification dynamique",
+      "Accueil 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://yourhosthelper.com/conciergerie-saint-domingue/",
+    "commission": "20%"
+  },
+  {
+    "id": "do16",
+    "nom": "SupplyRD",
+    "pays": "DO",
+    "ville": "Santo Domingo",
+    "description": "Gestion de propriétés Airbnb à Santo Domingo. Réservations, voyageurs, prix dynamiques, ménage et maintenance.",
+    "services": [
+      "Réservations",
+      "Accueil voyageurs",
+      "Tarification dynamique",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://supplyrd.com/pages/airbnb",
+    "commission": "15% ou 20%",
+    "whatsapp": "+1 809 880 6566",
+    "email": "SupplyRD27@gmail.com"
+  },
+  {
     "id": "do1",
     "nom": "Host My Spot",
     "pays": "DO",
     "ville": "Punta Cana",
-    "description": "Gestion de locations courte durée en République dominicaine, notamment Punta Cana, Santo Domingo et Las Terrenas.",
+    "description": "Gestion de locations courte durée en République dominicaine, à Santo Domingo, Punta Cana, Santiago, Jarabacoa, Juan Dolio, Boca Chica, Las Terrenas et sur la côte nord.",
     "services": [
       "Gestion Airbnb et Booking",
       "Tarification",
@@ -268,7 +374,8 @@
     ],
     "telephone": "+1 849 803 4996",
     "siteWeb": "https://hostmyspot.com.do/en",
-    "commission": "Sur devis"
+    "commission": "20% à 25%",
+    "whatsapp": "+1 849 803 4996"
   },
   {
     "id": "do2",
@@ -320,6 +427,400 @@
     ],
     "siteWeb": "https://yourhosthelper.com/en/gestion-locative-punta-cana/",
     "commission": "20%"
+  },
+  {
+    "id": "do5",
+    "nom": "ZenRepublik",
+    "pays": "DO",
+    "ville": "Las Terrenas",
+    "description": "Gestion de locations de vacances à Las Terrenas. Superhôte Airbnb, gestion locative et suivi propriétaire.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Suivi propriétaire",
+      "Home staging"
+    ],
+    "siteWeb": "https://zenrepublik.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 829 340 0593",
+    "email": "info@ZenRepublik.com"
+  },
+  {
+    "id": "do6",
+    "nom": "Caribbean Dream Properties",
+    "pays": "DO",
+    "ville": "Cabarete",
+    "description": "Gestion de locations de vacances à Cabarete. Annonces, réservations, voyageurs, ménage, maintenance et reporting.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://caribbeandreamdr.com/property-management-cabarete/",
+    "commission": "Sur devis",
+    "telephone": "+1 849 451 5816",
+    "email": "info@caribbeandreamdr.com"
+  },
+  {
+    "id": "do7",
+    "nom": "Caribbean Breeze Properties",
+    "pays": "DO",
+    "ville": "Cabarete",
+    "description": "Gestion de locations à Cabarete et Sosúa. Annonces, voyageurs, ménage, maintenance et reporting mensuel.",
+    "services": [
+      "Annonces",
+      "Support voyageurs 24/7",
+      "Ménage",
+      "Maintenance",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://caribbeanbreezeproperties.net/property-management.html",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "do8",
+    "nom": "The Good Life Sosúa",
+    "pays": "DO",
+    "ville": "Sosúa",
+    "description": "Gestion de locations à Sosúa, Cabarete et Puerto Plata. Voyageurs, ménage, maintenance et portail propriétaire.",
+    "services": [
+      "Communication voyageurs",
+      "Check-in et ménage",
+      "Maintenance",
+      "Portail propriétaire",
+      "Relevé mensuel"
+    ],
+    "siteWeb": "https://www.thegoodlifesosua.com/propertymanagement",
+    "commission": "13% ou 25%",
+    "telephone": "+1 809 890 3176",
+    "email": "info@thegoodlifesosua.com"
+  },
+  {
+    "id": "do9",
+    "nom": "Prime Property Management Las Terrenas",
+    "pays": "DO",
+    "ville": "Las Terrenas",
+    "description": "Gestion de locations de vacances à Las Terrenas depuis 2014. Réservations, check-in, conciergerie, maintenance et relevés.",
+    "services": [
+      "Réservations",
+      "Check-in",
+      "Conciergerie",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://www.travel-lasterrenas.com/property-management-las-terrenas",
+    "commission": "Sur devis",
+    "telephone": "+1 829 584 6821"
+  },
+  {
+    "id": "do10",
+    "nom": "Calisto Stays",
+    "pays": "DO",
+    "ville": "Punta Cana",
+    "description": "Gestion de locations à Punta Cana. Annonces, voyageurs, ménage, maintenance et conciergerie 24h/24.",
+    "services": [
+      "Création d’annonces",
+      "Gestion des voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie 24/7"
+    ],
+    "siteWeb": "https://www.calistoservices.com/rental-management",
+    "commission": "15% à 20%"
+  },
+  {
+    "id": "do17",
+    "nom": "Palmstay",
+    "pays": "DO",
+    "ville": "Punta Cana",
+    "description": "Gestion de locations courte durée à Punta Cana, Cap Cana, Bávaro et Santo Domingo. Annonces, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://palmstaydr.com/",
+    "commission": "25%",
+    "telephone": "+1 829 648 8081",
+    "whatsapp": "+1 829 270 8716",
+    "email": "palmstaydr@gmail.com"
+  },
+  {
+    "id": "do18",
+    "nom": "Super Host DR",
+    "pays": "DO",
+    "ville": "Punta Cana",
+    "description": "Gestion de locations de vacances à Punta Cana, Cap Cana et Bayahibe. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://superhostdr.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 809 299 9868",
+    "whatsapp": "+1 809 299 9868",
+    "email": "info@superhostdr.com"
+  },
+  {
+    "id": "do19",
+    "nom": "Reliable Property Management",
+    "pays": "DO",
+    "ville": "Bávaro",
+    "description": "Gestion de locations de vacances à Bávaro, El Cortecito et Los Corales depuis 2008. Réservations, accueil, ménage et maintenance.",
+    "services": [
+      "Réservations",
+      "Check-in",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://reliablerealtydr.com/page/property-management",
+    "commission": "Sur devis",
+    "telephone": "+1 809 362 7935",
+    "email": "todd@reliablerealtydr.com"
+  },
+  {
+    "id": "do20",
+    "nom": "Vivo Hospitality",
+    "pays": "DO",
+    "ville": "Cap Cana",
+    "description": "Gestion de villas et résidences à Cap Cana, Punta Cana et Bávaro. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://vivo-hospitality.com/owners/cap-cana/",
+    "commission": "Sur devis",
+    "telephone": "+1 231 278 4900",
+    "email": "members@vivo-hospitality.com"
+  },
+  {
+    "id": "do21",
+    "nom": "LuxeCana",
+    "pays": "DO",
+    "ville": "Cap Cana",
+    "description": "Gestion de villas de luxe à Cap Cana et Punta Cana. Entretien du bien, location et suivi propriétaire.",
+    "services": [
+      "Gestion de villas",
+      "Location",
+      "Entretien",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://luxecana.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 809 757 5758",
+    "email": "info@luxecana.com"
+  },
+  {
+    "id": "do22",
+    "nom": "Las Terrenas Villas",
+    "pays": "DO",
+    "ville": "Las Terrenas",
+    "description": "Gestion de maisons et villas à Las Terrenas. Annonces, prix dynamiques, voyageurs, ménage et conciergerie.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://terrenasvillas.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 849 862 9398",
+    "email": "sacha@terrenasvillas.com"
+  },
+  {
+    "id": "do23",
+    "nom": "Cohost Dominican Republic",
+    "pays": "DO",
+    "ville": "Sosúa",
+    "description": "Gestion de locations à Sosúa, Cabarete et Puerto Plata. Annonces, réservations, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://cohostdr.com/Property-Management",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "do24",
+    "nom": "Your DR Rentals",
+    "pays": "DO",
+    "ville": "Cabarete",
+    "description": "Gestion de villas et appartements à Cabarete, Sosúa et Puerto Plata. Annonces, prix, voyageurs, ménage et conciergerie.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil 24/7",
+      "Ménage",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://yourdrrentals.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 809 781 1137",
+    "email": "info@yourdrrentals.com"
+  },
+  {
+    "id": "do25",
+    "nom": "Felmár Property Management",
+    "pays": "DO",
+    "ville": "Cabarete",
+    "description": "Gestion Airbnb et locations de vacances à Cabarete, Sosúa et Puerto Plata. Check-in, ménage, maintenance et conciergerie.",
+    "services": [
+      "Check-in",
+      "Ménage",
+      "Maintenance",
+      "Conciergerie",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://imperiofelmargroup.com/?page_id=485",
+    "commission": "Sur devis",
+    "telephone": "+1 849 815 3640",
+    "whatsapp": "+1 849 815 3640"
+  },
+  {
+    "id": "do26",
+    "nom": "Accomodare",
+    "pays": "DO",
+    "ville": "Puerto Plata",
+    "description": "Gestion de locations courte durée à Puerto Plata, Santiago, Jarabacoa et Cap Cana. Annonces, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://accomodarerd.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 829 924 9996",
+    "whatsapp": "+1 829 924 9996",
+    "email": "accomodare.rd@gmail.com"
+  },
+  {
+    "id": "do27",
+    "nom": "Bellamar Vacations",
+    "pays": "DO",
+    "ville": "Juan Dolio",
+    "description": "Gestion de locations de vacances à Juan Dolio, avec une présence aussi à Cap Cana, Piantini et Naco. Annonces, prix, voyageurs et ménage.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://management.bellamar.vacations/en/",
+    "commission": "20%",
+    "whatsapp": "+1 829 659 5703",
+    "email": "guest@marbellalvr.com"
+  },
+  {
+    "id": "do28",
+    "nom": "Juan Dolio Living",
+    "pays": "DO",
+    "ville": "Juan Dolio",
+    "description": "Gestion de locations courte et longue durée à Juan Dolio. Réservations, accueil, ménage, maintenance et suivi propriétaire.",
+    "services": [
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://juandolio-rentals.com/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+1 809 526 0988",
+    "whatsapp": "+1 849 353 1572",
+    "email": "info@juandoliorealestate.com"
+  },
+  {
+    "id": "do29",
+    "nom": "Prime Vacation",
+    "pays": "DO",
+    "ville": "Bayahibe",
+    "description": "Gestion de maisons à Bayahibe et Dominicus. Annonces, réservations, check-in, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://mejorespropiedadesbayahibe.com/en/propietarios/",
+    "commission": "20%",
+    "whatsapp": "+1 809 924 6484",
+    "email": "primevacationgroup@primevacationgroup.com"
+  },
+  {
+    "id": "do30",
+    "nom": "Casa de Campo Villa Rental Program",
+    "pays": "DO",
+    "ville": "La Romana",
+    "description": "Programme de location des villas de Casa de Campo à La Romana. Gestion, marketing, maintenance et conciergerie.",
+    "services": [
+      "Gestion locative",
+      "Marketing",
+      "Maintenance",
+      "Conciergerie",
+      "Relevé mensuel"
+    ],
+    "siteWeb": "https://www.casadecampo.com.do/owners-residents/villa-rental-program/",
+    "commission": "Sur devis",
+    "telephone": "+1 809 523 8077",
+    "email": "c.cuevas@ccampo.com.do"
+  },
+  {
+    "id": "do31",
+    "nom": "WLH Management & Resorts",
+    "pays": "DO",
+    "ville": "Boca Chica",
+    "description": "Gestion et rental pool de résidences touristiques à Boca Chica, Punta Cana, Las Terrenas et Playa Nueva Romana.",
+    "services": [
+      "Promotion",
+      "Réservations",
+      "Ménage",
+      "Maintenance",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "https://www.wlhmr.com/",
+    "commission": "Sur devis",
+    "telephone": "+1 809 227 4334",
+    "whatsapp": "+1 829 723 3333",
+    "email": "Informacion@wlhre.com"
+  },
+  {
+    "id": "do32",
+    "nom": "Lesdema Expat Services",
+    "pays": "DO",
+    "ville": "Boca Chica",
+    "description": "Gestion de locations à Boca Chica, Santo Domingo, Punta Cana, Las Terrenas et Samaná. Annonces, accueil, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://lesdemaexpatservices.com/owners.html",
+    "commission": "20%",
+    "telephone": "+1 829 559 6051",
+    "email": "contact@lesdemaexpatservices.com"
   },
   {
     "id": "bb1",
@@ -994,108 +1495,6 @@
     "siteWeb": "https://sibarth.com/about",
     "commission": "Sur devis",
     "email": "villas@sibarth.com"
-  },
-  {
-    "id": "do5",
-    "nom": "ZenRepublik",
-    "pays": "DO",
-    "ville": "Las Terrenas",
-    "description": "Gestion de locations de vacances à Las Terrenas. Superhôte Airbnb, gestion locative et suivi propriétaire.",
-    "services": [
-      "Gestion locative",
-      "Accueil voyageurs",
-      "Suivi propriétaire",
-      "Home staging"
-    ],
-    "siteWeb": "https://zenrepublik.com/",
-    "commission": "Sur devis",
-    "telephone": "+1 829 340 0593",
-    "email": "info@ZenRepublik.com"
-  },
-  {
-    "id": "do6",
-    "nom": "Caribbean Dream Properties",
-    "pays": "DO",
-    "ville": "Cabarete",
-    "description": "Gestion de locations de vacances à Cabarete. Annonces, réservations, voyageurs, ménage, maintenance et reporting.",
-    "services": [
-      "Annonces",
-      "Réservations",
-      "Communication voyageurs",
-      "Ménage",
-      "Maintenance",
-      "Reporting"
-    ],
-    "siteWeb": "https://caribbeandreamdr.com/property-management-cabarete/",
-    "commission": "Sur devis",
-    "telephone": "+1 849 451 5816",
-    "email": "info@caribbeandreamdr.com"
-  },
-  {
-    "id": "do7",
-    "nom": "Caribbean Breeze Properties",
-    "pays": "DO",
-    "ville": "Cabarete",
-    "description": "Gestion de locations à Cabarete et Sosúa. Annonces, voyageurs, ménage, maintenance et reporting mensuel.",
-    "services": [
-      "Annonces",
-      "Support voyageurs 24/7",
-      "Ménage",
-      "Maintenance",
-      "Tarification",
-      "Reporting"
-    ],
-    "siteWeb": "https://caribbeanbreezeproperties.net/property-management.html",
-    "commission": "Sur devis"
-  },
-  {
-    "id": "do8",
-    "nom": "The Good Life Sosúa",
-    "pays": "DO",
-    "ville": "Sosúa",
-    "description": "Gestion de locations à Sosúa, Cabarete et Puerto Plata. Voyageurs, ménage, maintenance et portail propriétaire.",
-    "services": [
-      "Communication voyageurs",
-      "Check-in et ménage",
-      "Maintenance",
-      "Portail propriétaire",
-      "Relevé mensuel"
-    ],
-    "siteWeb": "https://www.thegoodlifesosua.com/propertymanagement",
-    "commission": "13% ou 25%",
-    "telephone": "+1 809 890 3176",
-    "email": "info@thegoodlifesosua.com"
-  },
-  {
-    "id": "do9",
-    "nom": "Prime Property Management Las Terrenas",
-    "pays": "DO",
-    "ville": "Las Terrenas",
-    "description": "Gestion de villas à Las Terrenas depuis 2014, pour propriétaires et voyageurs.",
-    "services": [
-      "Gestion de villas",
-      "Sélection des biens",
-      "Suivi propriétaire",
-      "Accueil voyageurs"
-    ],
-    "siteWeb": "https://www.travel-lasterrenas.com/about-vacation-rentals-las-terrenas",
-    "commission": "Sur devis"
-  },
-  {
-    "id": "do10",
-    "nom": "Calisto Stays",
-    "pays": "DO",
-    "ville": "Punta Cana",
-    "description": "Gestion de locations à Punta Cana. Annonces, voyageurs, ménage, maintenance et conciergerie 24h/24.",
-    "services": [
-      "Création d’annonces",
-      "Gestion des voyageurs",
-      "Ménage",
-      "Maintenance",
-      "Conciergerie 24/7"
-    ],
-    "siteWeb": "https://www.calistoservices.com/rental-management",
-    "commission": "15% à 20%"
   },
   {
     "id": "bb4",
