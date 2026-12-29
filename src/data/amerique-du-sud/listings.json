@@ -3171,5 +3171,92 @@
     "telephone": "+597 422 644",
     "email": "info@surgoed.com",
     "id": "sr5"
+  },
+  {
+    "id": "pe17",
+    "nom": "DefiNex",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Administration Airbnb à Lima. Annonces, réservations, voyageurs, ménage, prix dynamiques et reporting mensuel.",
+    "services": [
+      "Gestion Airbnb",
+      "Réservations",
+      "Ménage",
+      "Tarification dynamique",
+      "Reporting"
+    ],
+    "siteWeb": "https://definex.net/",
+    "telephone": "+51 934 555 951",
+    "email": "contacto@definex.net"
+  },
+  {
+    "id": "pe18",
+    "nom": "Maison Nova",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Administration de locations temporaires à Lima, notamment Miraflores, San Isidro et Barranco. Prix, voyageurs, ménage et reporting.",
+    "services": [
+      "Gestion Airbnb",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://maisonnovabnb.com/",
+    "telephone": "+51 963 389 549",
+    "whatsapp": "+51 963 389 549",
+    "email": "hola@maisonnovabnb.com"
+  },
+  {
+    "id": "uy13",
+    "nom": "Bell Property Management",
+    "pays": "UY",
+    "ville": "Montevideo",
+    "description": "Gestion de locations courte durée à Montevideo via Airbnb, Booking et d'autres plateformes, avec administration de biens.",
+    "services": [
+      "Gestion courte durée",
+      "Airbnb",
+      "Booking",
+      "Administration de biens"
+    ],
+    "siteWeb": "https://bell.uy/",
+    "telephone": "+598 99 877 712",
+    "email": "contacto@bell.uy"
+  },
+  {
+    "id": "ve5",
+    "nom": "Contigo Mgmt",
+    "pays": "VE",
+    "ville": "Caracas",
+    "description": "Gestion de locations courte durée à Caracas. Annonces, prix dynamiques, check-in, ménage et assistance 24h/24.",
+    "services": [
+      "Gestion courte durée",
+      "Tarification dynamique",
+      "Check-in",
+      "Ménage",
+      "Assistance 24h/24"
+    ],
+    "siteWeb": "https://contigomgmt.com/",
+    "telephone": "+57 322 892 5849",
+    "whatsapp": "+57 322 892 5849",
+    "email": "info@contigomgmt.com",
+    "commission": "Commission sur les revenus, sans abonnement mensuel"
+  },
+  {
+    "id": "ar21",
+    "nom": "Lotus",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion intégrale Airbnb à Buenos Aires. Check-in, messages, prix, ménage avec équipe propre et reporting mensuel.",
+    "services": [
+      "Gestion Airbnb",
+      "Check-in",
+      "Ménage",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://lotuscompany.ar/gestion-airbnb/",
+    "telephone": "+54 9 11 7889 9554",
+    "commission": "15% du net"
   }
 ]

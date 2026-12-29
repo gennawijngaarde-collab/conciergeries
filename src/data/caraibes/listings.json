@@ -4777,5 +4777,296 @@
     "telephone": "+1 649 231 6077",
     "email": "reservations@pavilionmanagement.tc",
     "id": "tc17"
+  },
+  {
+    "id": "tc18",
+    "nom": "Island Villa Management",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas de vacances à Providenciales. Réservations, accueil des voyageurs et suivi des biens confiés.",
+    "services": [
+      "Gestion de villas",
+      "Réservations",
+      "Accueil voyageurs",
+      "Entretien"
+    ],
+    "siteWeb": "https://islandvillatci.com/",
+    "telephone": "+1 649 946 4445",
+    "email": "stay@islandvillatci.com"
+  },
+  {
+    "id": "tc19",
+    "nom": "Caribbean Escapes",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion complète de villas à Providenciales. Entretien, personnel, tarification, plateformes et conciergerie pour les propriétaires.",
+    "services": [
+      "Gestion de villas",
+      "Entretien",
+      "Personnel",
+      "Tarification",
+      "Conciergerie",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.caribbeanescapestci.com/property-management",
+    "telephone": "+1 649 231 2382",
+    "email": "info@caribbeanescapestci.com"
+  },
+  {
+    "id": "tc20",
+    "nom": "Cerulean Turks and Caicos",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion immobilière et locations de vacances aux Turks-et-Caïcos, basée à Providenciales.",
+    "services": [
+      "Gestion de propriété",
+      "Locations de vacances",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "https://www.ceruleantci.com/",
+    "telephone": "+1 649 244 8717",
+    "email": "info@ceruleanturksandcaicos.com"
+  },
+  {
+    "id": "ag17",
+    "nom": "Green Haven Property Management",
+    "pays": "AG",
+    "ville": "Saint John's",
+    "description": "Gestion de biens résidentiels et de locations saisonnières à Antigua-et-Barbuda. Commercialisation, encaissement, entretien et reporting.",
+    "services": [
+      "Gestion de propriété",
+      "Locations saisonnières",
+      "Entretien",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.greenhavenpm.com/",
+    "telephone": "+1 268 775 4476"
+  },
+  {
+    "id": "ag18",
+    "nom": "Greywoods Properties AG",
+    "pays": "AG",
+    "ville": "Saint John's",
+    "description": "Gestion de locations courte et longue durée à Antigua-et-Barbuda. Tarification, inspections, entretien et suivi des propriétaires.",
+    "services": [
+      "Gestion courte durée",
+      "Locations longue durée",
+      "Inspections",
+      "Entretien"
+    ],
+    "siteWeb": "https://greywoodspropertiesag.com/",
+    "telephone": "+1 268 468 6456",
+    "email": "info@greywoodspropertiesag.com"
+  },
+  {
+    "id": "ky16",
+    "nom": "Plum Property Services",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion opérationnelle de locations saisonnières aux îles Caïmans. Inspections, services voyageurs, inventaire et licences tourisme.",
+    "services": [
+      "Gestion saisonnière",
+      "Inspections",
+      "Services voyageurs",
+      "Licences tourisme"
+    ],
+    "siteWeb": "https://plum.ky/short-term-property-management/",
+    "telephone": "+1 345 936 0435",
+    "email": "info@plum.ky"
+  },
+  {
+    "id": "ky17",
+    "nom": "Cayman Premium Vacations",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion de locations courte durée à Grand Cayman. Annonces, prix, voyageurs, ménage, maintenance et taxe de séjour.",
+    "services": [
+      "Gestion courte durée",
+      "Tarification dynamique",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://caymanpremiumvacations.com/property-owners/",
+    "telephone": "+1 345 927 8237",
+    "email": "contact@thecpm.ky"
+  },
+  {
+    "id": "ky18",
+    "nom": "North Coast Resort Management",
+    "pays": "KY",
+    "ville": "North Side",
+    "description": "Gestion et location de plus de 50 biens à Cayman Kai, North Side. Réservations, entretien et représentation des propriétaires.",
+    "services": [
+      "Gestion de propriété",
+      "Réservations",
+      "Entretien",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "https://www.caymankai.com/",
+    "telephone": "+1 345 947 9135",
+    "email": "info@caymankai.com"
+  },
+  {
+    "id": "lc13",
+    "nom": "Lucian Homes Realty",
+    "pays": "LC",
+    "ville": "Sainte-Lucie",
+    "description": "Gestion de villas et appartements à Sainte-Lucie, y compris les locations courte durée. Voyageurs, entretien, personnel et reporting.",
+    "services": [
+      "Gestion de propriété",
+      "Locations courte durée",
+      "Entretien",
+      "Personnel",
+      "Reporting"
+    ],
+    "siteWeb": "https://lucianhomes.com/propertymanagement.php",
+    "telephone": "+1 758 716 6464",
+    "whatsapp": "+1 758 716 6464"
+  },
+  {
+    "id": "bb21",
+    "nom": "Dulcedo Estate Agency",
+    "pays": "BB",
+    "ville": "Bridgetown",
+    "description": "Gestion de locations de vacances à la Barbade. Annonces Airbnb et Vrbo, voyageurs, entretien et conciergerie.",
+    "services": [
+      "Gestion de vacances",
+      "Annonces",
+      "Voyageurs",
+      "Entretien",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.dulcedoestateagency.com/services",
+    "telephone": "+1 246 251 8895",
+    "whatsapp": "+1 246 251 8895",
+    "email": "dulcedoestateagency@gmail.com"
+  },
+  {
+    "id": "mf21",
+    "nom": "Madame Realty",
+    "pays": "MF",
+    "ville": "Simpson Bay",
+    "description": "Conciergerie et gestion de villas à Saint-Martin, des deux côtés de l'île. Accueil, ménage, entretien et suivi des propriétaires à distance.",
+    "services": [
+      "Conciergerie",
+      "Accueil voyageurs",
+      "Ménage",
+      "Entretien",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://madamerealty.com/",
+    "telephone": "+590 690 23 25 90",
+    "email": "reservation@madamerealty.com"
+  },
+  {
+    "id": "cw21",
+    "nom": "Indigo Palm Property Management",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de maisons de vacances à Curaçao. Accueil des voyageurs, entretien du logement et suivi des propriétaires.",
+    "services": [
+      "Gestion de vacances",
+      "Accueil voyageurs",
+      "Entretien",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.indigopalmbeheer.com/"
+  },
+  {
+    "id": "cw22",
+    "nom": "TropiKey",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Location et gestion de logements de vacances à Curaçao. Présentation, réservations, accueil, ménage et relevé mensuel.",
+    "services": [
+      "Gestion de vacances",
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.tropikey.nl/voor-eigenaren.html",
+    "telephone": "+599 9 563 2339",
+    "email": "contact@tropikey.nl"
+  },
+  {
+    "id": "cw23",
+    "nom": "Island Haven Collection",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de locations saisonnières à Curaçao. Annonces Airbnb et Booking, prix, voyageurs, ménage et reporting mensuel.",
+    "services": [
+      "Gestion saisonnière",
+      "Annonces",
+      "Tarification",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://islandhavencollection.com/owners",
+    "email": "islandhavencollection@gmail.com"
+  },
+  {
+    "id": "aw21",
+    "nom": "Aruba Villa Vacation",
+    "pays": "AW",
+    "ville": "Palm Beach",
+    "description": "Gestion et accueil de villas et appartements de vacances à Aruba, avec assistance voyageurs 24h/24.",
+    "services": [
+      "Gestion de vacances",
+      "Accueil voyageurs",
+      "Assistance 24h/24"
+    ],
+    "siteWeb": "https://arubavillavacation.com/",
+    "telephone": "+297 587 5580",
+    "email": "sales@arubavillavacationhomes.com"
+  },
+  {
+    "id": "tc21",
+    "nom": "TCI Signature Villa Collection",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de propriétés aux Turks-et-Caïcos. Création d'annonces, tarification, entretien préventif et suivi des propriétaires.",
+    "services": [
+      "Gestion de propriété",
+      "Annonces",
+      "Tarification",
+      "Entretien",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.tcisignaturevillacollection.com/copy-of-concierge-services",
+    "telephone": "+1 649 232 6154",
+    "email": "info@tcisignaturevillacollection.com"
+  },
+  {
+    "id": "ag19",
+    "nom": "Stanley's Real Estate",
+    "pays": "AG",
+    "ville": "English Harbour",
+    "description": "Agence à English Harbour. Locations de villas courte et longue durée et gestion de biens pour les propriétaires.",
+    "services": [
+      "Gestion de propriété",
+      "Locations de villas",
+      "Administration"
+    ],
+    "siteWeb": "https://stanleysestates.com/",
+    "telephone": "+1 268 562 7599",
+    "email": "info@stanleysestates.com"
+  },
+  {
+    "id": "ky19",
+    "nom": "Momentum Realty",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Agence immobilière aux îles Caïmans, spécialisée dans la gestion de locations courte durée. Entretien, conformité et suivi des propriétaires.",
+    "services": [
+      "Gestion courte durée",
+      "Entretien",
+      "Conformité",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://momentumrealty.ky/",
+    "telephone": "+1 345 322 7741",
+    "email": "info@momentumrealty.ky"
   }
 ]
