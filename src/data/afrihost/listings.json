@@ -2641,5 +2641,190 @@
     "telephone": "+254 724 012 413",
     "email": "info@atlasabodes.co.ke",
     "id": "ke10"
+  },
+  {
+    "nom": "Conciergerie Tunisie",
+    "pays": "TN",
+    "ville": "Sousse",
+    "description": "Conciergerie Airbnb à Sousse et Tunis. Gestion complète des locations courte durée pour propriétaires.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Accueil",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.conciergerie-tunisie.com/",
+    "telephone": "+216 51 464 319",
+    "whatsapp": "+216 51 464 319",
+    "email": "contact@conciergerie-tunisie.com",
+    "id": "tn8"
+  },
+  {
+    "nom": "Darine Djerba Services",
+    "pays": "TN",
+    "ville": "Djerba",
+    "description": "Conciergerie et gestion locative saisonnière à Djerba. Réservations, entretien des villas, piscines et jardins.",
+    "services": [
+      "Gestion locative",
+      "Réservations",
+      "Entretien",
+      "Piscine",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://darinedjerba.com/",
+    "telephone": "+216 25 442 214",
+    "email": "contact@darinedjerba.com",
+    "id": "tn9"
+  },
+  {
+    "nom": "Modus Stays",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion de logements meublés en Égypte sur Airbnb et Booking. Annonces, prix, voyageurs et opérations locales.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Voyageurs",
+      "Calendrier",
+      "Check-in autonome"
+    ],
+    "siteWeb": "https://modusstays.com/owners/",
+    "email": "info@modusstays.com",
+    "id": "eg8"
+  },
+  {
+    "nom": "Ma Conciergerie",
+    "pays": "MU",
+    "ville": "Grand Baie",
+    "description": "Conciergerie et gestion locative courte durée à l'île Maurice. Annonces, accueil, ménage et blanchisserie.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Blanchisserie",
+      "Gardiennage"
+    ],
+    "siteWeb": "https://maconciergerie.mu/",
+    "commission": "25%",
+    "telephone": "+230 5253 6697",
+    "email": "conciergerie@mydodolife.com",
+    "id": "mu12"
+  },
+  {
+    "nom": "Cap Residences",
+    "pays": "SN",
+    "ville": "Saly",
+    "description": "Gestion locative de villas et appartements sur la Petite Côte. Annonces, voyageurs, ménage et tarification.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Accueil",
+      "Tarification"
+    ],
+    "siteWeb": "https://capresidences.com/offres-proprietaires/",
+    "commission": "15% à 25%",
+    "telephone": "+221 77 193 63 04",
+    "whatsapp": "+221 77 193 63 04",
+    "email": "contact@capresidences.com",
+    "id": "sn10"
+  },
+  {
+    "nom": "AJI Conciergerie",
+    "pays": "SN",
+    "ville": "Ngaparou",
+    "description": "Conciergerie immobilière à Ngaparou et Saly. Locations courte durée, accueil, ménage et entretien de piscine.",
+    "services": [
+      "Locations courte durée",
+      "Accueil voyageurs",
+      "Ménage",
+      "Piscine",
+      "Réservations"
+    ],
+    "siteWeb": "https://aji.sn/conciergerie-immobiliere/",
+    "telephone": "+221 78 445 37 55",
+    "id": "sn11"
+  },
+  {
+    "nom": "Ayisha Keys",
+    "pays": "SN",
+    "ville": "Saly",
+    "description": "Conciergerie haut de gamme sur la Petite Côte pour propriétaires de la diaspora. Accueil, ménage et gestion courte durée.",
+    "services": [
+      "Accueil voyageurs",
+      "Ménage",
+      "Gestion locative",
+      "Personnel de maison",
+      "Transferts"
+    ],
+    "siteWeb": "https://conciergeriesaly.com/",
+    "commission": "15% à 20%",
+    "id": "sn12"
+  },
+  {
+    "nom": "YourHost Kenya",
+    "pays": "KE",
+    "ville": "Nairobi",
+    "description": "Gestion de locations courte et longue durée au Kenya. Séjours exécutifs, entretien et suivi des voyageurs.",
+    "services": [
+      "Locations courte durée",
+      "Voyageurs",
+      "Ménage",
+      "Entretien",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://yourhost.io",
+    "telephone": "+254 745 556 740",
+    "email": "reservations@yourhost.io",
+    "id": "ke11"
+  },
+  {
+    "nom": "African Land Kenya",
+    "pays": "KE",
+    "ville": "Nairobi",
+    "description": "Gestion Airbnb et locations courte durée à Nairobi et Mombasa. Annonces, voyageurs, ménage et relevés mensuels.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://african.land/property-management",
+    "commission": "25%",
+    "id": "ke12"
+  },
+  {
+    "nom": "African Land Ghana",
+    "pays": "GH",
+    "ville": "Accra",
+    "description": "Gestion Airbnb et locations courte durée à Accra et Kumasi. Annonces, voyageurs, ménage et relevés mensuels.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://african.land/property-management",
+    "commission": "25%",
+    "id": "gh7"
+  },
+  {
+    "nom": "African Land Nigeria",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion de short-lets à Lagos et Abuja. Annonces, voyageurs, ménage, maintenance et relevés mensuels.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://african.land/property-management",
+    "commission": "25%",
+    "id": "ng9"
   }
 ]

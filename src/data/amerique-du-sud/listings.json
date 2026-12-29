@@ -2215,5 +2215,169 @@
     "commission": "15% à 25%",
     "email": "contacto@guestgurus.com.ar",
     "id": "ar15"
+  },
+  {
+    "nom": "Calamari Homes",
+    "pays": "CO",
+    "ville": "Cartagena",
+    "description": "Gestion de locations courte durée à Carthagène et Medellín. Annonces, prix, voyageurs, ménage et conformité RNT.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "RNT et SIRE"
+    ],
+    "siteWeb": "https://calamari.homes/",
+    "commission": "10% ou 30%",
+    "telephone": "+57 301 452 1887",
+    "email": "calamari.checkin@gmail.com",
+    "id": "co18"
+  },
+  {
+    "nom": "Vancasta",
+    "pays": "CO",
+    "ville": "Cartagena",
+    "description": "Opérateur de locations courte durée en Colombie. Annonces, prix dynamiques, voyageurs et conformité SIRE et TRA.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://www.vancasta.com/es/acerca-de",
+    "id": "co19"
+  },
+  {
+    "nom": "Bookhap Argentine",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion de locations temporaires en Argentine. Prix quotidiens, annonces et réservations à Buenos Aires, Córdoba, Mendoza et Bariloche.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Réservations",
+      "Calendriers synchronisés"
+    ],
+    "siteWeb": "https://bookhap.com/ar",
+    "commission": "5%",
+    "id": "ar16"
+  },
+  {
+    "nom": "Wedoex",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion de locations temporaires en Argentine. Photos, prix dynamiques, voyageurs et diffusion multi-plateformes.",
+    "services": [
+      "Photos",
+      "Annonces",
+      "Tarification dynamique",
+      "Voyageurs",
+      "Check-in"
+    ],
+    "siteWeb": "https://www.wedoex.com/",
+    "commission": "15% à 25%",
+    "telephone": "+54 9 3446 66 9292",
+    "email": "hola@wedoex.com",
+    "id": "ar17"
+  },
+  {
+    "nom": "BT Homes",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion de locations temporaires en Argentine. Prix, voyageurs, ménage, maintenance et relevés mensuels.",
+    "services": [
+      "Tarification dynamique",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://www.bthomes.world/es/owners",
+    "telephone": "+54 9 11 7066 8266",
+    "email": "arg@bthomes.com.mx",
+    "id": "ar18"
+  },
+  {
+    "nom": "Estadía Sur",
+    "pays": "AR",
+    "ville": "Bariloche",
+    "description": "Gestion de locations temporaires à Bariloche. Annonces, voyageurs, ménage et relevés en ligne.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Check-in",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://estadiasur.com/",
+    "email": "contacto@estadiasur.com",
+    "id": "ar19"
+  },
+  {
+    "nom": "Apartments Bariloche",
+    "pays": "AR",
+    "ville": "Bariloche",
+    "description": "Gestion de locations temporaires à Bariloche, San Martín de los Andes et Buenos Aires. Voyageurs, ménage et prix dynamiques.",
+    "services": [
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Tarification dynamique",
+      "Relevés"
+    ],
+    "siteWeb": "https://www.apartmentsbariloche.com/owners/list-your-home",
+    "id": "ar20"
+  },
+  {
+    "nom": "Cañuelas",
+    "pays": "EC",
+    "ville": "Cuenca",
+    "description": "Gestion Airbnb à Cuenca. Réservations, ménage, annonces et accueil des voyageurs.",
+    "services": [
+      "Réservations",
+      "Ménage",
+      "Annonces",
+      "Accueil voyageurs",
+      "Maintenance"
+    ],
+    "siteWeb": "https://canuelasec.com/",
+    "telephone": "+593 98 406 3070",
+    "whatsapp": "+593 98 406 3070",
+    "email": "canuelas.airbnb@gmail.com",
+    "id": "ec8"
+  },
+  {
+    "nom": "PrimeHost",
+    "pays": "CL",
+    "ville": "Santiago",
+    "description": "Administration de locations courte durée à Santiago. Annonces, prix, voyageurs, ménage et standard hôtelier.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Voyageurs",
+      "Ménage",
+      "Check-in autonome"
+    ],
+    "siteWeb": "https://primehost.cl/",
+    "id": "cl12"
+  },
+  {
+    "nom": "Homie",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Gestion Airbnb à Lima, notamment Miraflores, Barranco et San Isidro. Photos, voyageurs, ménage et relevés mensuels.",
+    "services": [
+      "Photos",
+      "Annonces",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://homiebnb.com/",
+    "telephone": "+51 912 407 529",
+    "email": "contacto@homiebnb.com",
+    "id": "pe10"
   }
 ]
