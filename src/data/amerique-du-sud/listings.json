@@ -1,0 +1,878 @@
+[
+  {
+    "id": "br1",
+    "nom": "Fonte",
+    "pays": "BR",
+    "ville": "São Paulo",
+    "description": "Gestion d’immeubles de temporada à São Paulo, Rio de Janeiro et au Pernambouc. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.somosfonte.com/",
+    "commission": "15% ou 20%"
+  },
+  {
+    "id": "br2",
+    "nom": "Pineapples",
+    "pays": "BR",
+    "ville": "Rio de Janeiro",
+    "description": "Gestion de locations saisonnières à Rio de Janeiro et São Paulo. Check-in, ménage, maintenance, prix dynamiques et relevés.",
+    "services": [
+      "Check-in",
+      "Ménage",
+      "Maintenance",
+      "Tarification dynamique",
+      "Reporting"
+    ],
+    "siteWeb": "https://pineapples.com.br/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "br3",
+    "nom": "Anfitrião SP",
+    "pays": "BR",
+    "ville": "São Paulo",
+    "description": "Administration Airbnb à São Paulo et dans l’ABC. Annonce, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Création d’annonce",
+      "Tarification",
+      "Communication voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.anfitriaosp.com.br/",
+    "commission": "15% ou 20%"
+  },
+  {
+    "id": "br4",
+    "nom": "As Hosts",
+    "pays": "BR",
+    "ville": "Rio de Janeiro",
+    "description": "Gestion complète Airbnb à Copacabana et dans la zone sud de Rio. Annonce, voyageurs, ménage et maintenance.",
+    "services": [
+      "Création d’annonce",
+      "Accueil voyageurs",
+      "Ménage",
+      "Lavanderie",
+      "Maintenance"
+    ],
+    "siteWeb": "https://ashosts.com.br/proprietarios/",
+    "commission": "20%"
+  },
+  {
+    "id": "br5",
+    "nom": "The Host",
+    "pays": "BR",
+    "ville": "São Paulo",
+    "description": "Gestion de locations saisonnières à Campos do Jordão, sur le littoral nord et à São Paulo. Annonce, prix, voyageurs et ménage.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://thehostbrazil.com.br/proprietarios/",
+    "commission": "18%"
+  },
+  {
+    "id": "ar1",
+    "nom": "Oceanic Buenos Aires",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion de locations temporaires à Buenos Aires. Annonces, tarifs, réservations, et en gestion intégrale ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarifs",
+      "Réservations",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://oceanicpropiedades.com/gestion-propiedades-buenos-aires/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ar2",
+    "nom": "Grupo FH",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion de plus de 150 locations à Buenos Aires, Mar del Plata, Rosario et Bariloche. Réservations, voyageurs, ménage et reporting.",
+    "services": [
+      "Photos",
+      "Réservations",
+      "Accueil voyageurs 24/7",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://grupofh.com.ar/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ar3",
+    "nom": "Alojando",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Administration Airbnb à Buenos Aires. Publication, prix, réservations, ménage, check-in et liquidation mensuelle.",
+    "services": [
+      "Publication multi-portails",
+      "Tarification",
+      "Ménage",
+      "Check-in",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.alojando.com.ar/administracion-alquileres-temporarios",
+    "commission": "20%"
+  },
+  {
+    "id": "ar4",
+    "nom": "BeeMyHost",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion Airbnb à Buenos Aires. Publication, prix, voyageurs, ménage, maintenance et reporting.",
+    "services": [
+      "Publication",
+      "Tarification dynamique",
+      "Ménage",
+      "Check-in",
+      "Maintenance"
+    ],
+    "siteWeb": "https://beemyhost.com.ar/",
+    "commission": "9% à 18%"
+  },
+  {
+    "id": "ar5",
+    "nom": "Qüin Baires",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Administration de locations temporaires à Buenos Aires. Annonce, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Photos",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://quinbaires.com/",
+    "commission": "12% ou 20%"
+  },
+  {
+    "id": "co1",
+    "nom": "Gutiérrez Group",
+    "pays": "CO",
+    "ville": "Medellín",
+    "description": "Gestion de locations courte durée à Medellín, Cartagena et Guatapé. Annonces, voyageurs, ménage, permis et reporting.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs 24/7",
+      "Ménage",
+      "Permis RNT",
+      "Reporting"
+    ],
+    "siteWeb": "https://gutierrezgroup.com.co/services/real-estate/property-management/",
+    "commission": "Sur devis",
+    "telephone": "+57 320 725 4732",
+    "whatsapp": "+57 320 725 4732",
+    "email": "contacto@gutierrezgroup.com.co"
+  },
+  {
+    "id": "co2",
+    "nom": "Renteo",
+    "pays": "CO",
+    "ville": "Bogotá",
+    "description": "Administration Airbnb en Colombie, à Bogotá, Medellín, Cartagena et Santa Marta. Prix, ménage, support 24h/24 et conformité.",
+    "services": [
+      "Tarification",
+      "Ménage",
+      "Support 24/7",
+      "Conformité",
+      "Portail propriétaire"
+    ],
+    "siteWeb": "https://www.renteo.com.co/administracion-propiedades-airbnb",
+    "commission": "À partir de 20%"
+  },
+  {
+    "id": "co3",
+    "nom": "Elevare",
+    "pays": "CO",
+    "ville": "Medellín",
+    "description": "Gestion de locations à Medellín et Cartagena. Annonce, réservations, check-in, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://elevare.com.co/",
+    "commission": "15%"
+  },
+  {
+    "id": "co4",
+    "nom": "Medellín Concierge",
+    "pays": "CO",
+    "ville": "Medellín",
+    "description": "Administration de locations courte durée à Medellín. Voyageurs, prix, ménage, maintenance et registres RNT, SIRE et TRA.",
+    "services": [
+      "Accueil voyageurs 24/7",
+      "Tarification",
+      "Ménage",
+      "Maintenance",
+      "Conformité"
+    ],
+    "siteWeb": "https://www.medellinconcierge.net/es/",
+    "commission": "12% à 20%"
+  },
+  {
+    "id": "co5",
+    "nom": "TheKey Host",
+    "pays": "CO",
+    "ville": "Medellín",
+    "description": "Gestion de logements touristiques à Medellín, Bogotá et Cartagena.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.thekeyhost.com.co/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "cl1",
+    "nom": "Great Host",
+    "pays": "CL",
+    "ville": "Viña del Mar",
+    "description": "Administration Airbnb à Concón, Viña del Mar, Providencia, Las Condes et Vitacura. Annonce, voyageurs, paiements et ménage.",
+    "services": [
+      "Création d’annonce",
+      "Accueil voyageurs 24/7",
+      "Paiements",
+      "Ménage",
+      "Tarification"
+    ],
+    "siteWeb": "https://greathost.cl/",
+    "commission": "15% ou 20%"
+  },
+  {
+    "id": "cl2",
+    "nom": "Host Rental",
+    "pays": "CL",
+    "ville": "Viña del Mar",
+    "description": "Administration de locations courte durée à Viña del Mar, Valparaíso, Reñaca et Concón. Check-in, ménage et maintenance.",
+    "services": [
+      "Réservations",
+      "Check-in et check-out",
+      "Ménage",
+      "Maintenance",
+      "Multi-plateformes"
+    ],
+    "siteWeb": "https://www.hostrental.cl/",
+    "commission": "Sur devis",
+    "telephone": "+56 9 8576 1212",
+    "whatsapp": "+56 9 8576 1212",
+    "email": "contacto@hostrental.cl"
+  },
+  {
+    "id": "cl3",
+    "nom": "Nestia",
+    "pays": "CL",
+    "ville": "Santiago",
+    "description": "Administration de locations courte durée à Santiago. Ménage, maintenance, prix, voyageurs et panel propriétaire.",
+    "services": [
+      "Ménage",
+      "Maintenance",
+      "Tarification",
+      "Accueil voyageurs 24/7",
+      "Panel propriétaire"
+    ],
+    "siteWeb": "https://www.nestia.cl/",
+    "commission": "22,5% + IVA"
+  },
+  {
+    "id": "cl4",
+    "nom": "QuickHost",
+    "pays": "CL",
+    "ville": "Santiago",
+    "description": "Administration de locations courte durée à Santiago, Viña del Mar et dans d’autres villes du Chili.",
+    "services": [
+      "Communication 24/7",
+      "Ménage",
+      "Maintenance",
+      "Check-in",
+      "Reporting"
+    ],
+    "siteWeb": "https://quickhost.cl/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "cl5",
+    "nom": "Bookhap Chili",
+    "pays": "CL",
+    "ville": "Santiago",
+    "description": "Administration Airbnb et locations temporaires au Chili. Prix, annonces et réservations sur Airbnb, Booking et Expedia.",
+    "services": [
+      "Tarification",
+      "Annonces",
+      "Réservations",
+      "Synchronisation calendriers"
+    ],
+    "siteWeb": "https://bookhap.com/cl",
+    "commission": "5%"
+  },
+  {
+    "id": "pe1",
+    "nom": "Rentify",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Gestion Airbnb à Miraflores, Barranco et dans d’autres districts de Lima. Annonce, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://rentify.pe/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "pe2",
+    "nom": "Limabnb",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Administration de locations vacances à Lima. Check-in, voyageurs, prix, ménage et photographie.",
+    "services": [
+      "Check-in et check-out",
+      "Accueil voyageurs",
+      "Tarification",
+      "Ménage",
+      "Photos"
+    ],
+    "siteWeb": "https://limabnb.com/",
+    "commission": "15% + IGV"
+  },
+  {
+    "id": "pe3",
+    "nom": "Hosteo",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Gestion boutique de locations à Miraflores, San Isidro et Barranco. Voyageurs, ménage, maintenance et liquidation mensuelle.",
+    "services": [
+      "Accueil voyageurs 24/7",
+      "Ménage",
+      "Maintenance",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://hosteo.pe/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "pe4",
+    "nom": "Aloja Host",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Administration de locations temporaires à Barranco, Miraflores et dans d’autres districts de Lima.",
+    "services": [
+      "Réservations",
+      "Vérification voyageurs",
+      "Ménage",
+      "Calendriers"
+    ],
+    "siteWeb": "https://aloja-host.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "pe5",
+    "nom": "AbitArt",
+    "pays": "PE",
+    "ville": "Cusco",
+    "description": "Co-accueil et administration Airbnb à Cusco. Annonces, prix, voyageurs, ménage, maintenance et reporting mensuel.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://abitart.pe/",
+    "commission": "Sur devis",
+    "telephone": "+51 993 275 546",
+    "whatsapp": "+51 993 275 546",
+    "email": "ventas@abitart.pe"
+  },
+  {
+    "id": "ec1",
+    "nom": "Ecuarent",
+    "pays": "EC",
+    "ville": "Quito",
+    "description": "Administration de locations à Quito, Guayaquil, Loja et Cuenca. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://ecuarent.com/property-management/",
+    "commission": "15% à 20%"
+  },
+  {
+    "id": "ec2",
+    "nom": "Frontdesk",
+    "pays": "EC",
+    "ville": "Guayaquil",
+    "description": "Administration Airbnb à Guayaquil, Salinas et sur la côte. Prix, opération et reporting mensuel.",
+    "services": [
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.frontdesk.rentals/",
+    "commission": "25%"
+  },
+  {
+    "id": "ec3",
+    "nom": "Bookhap Équateur",
+    "pays": "EC",
+    "ville": "Quito",
+    "description": "Administration de locations vacances en Équateur. Prix, annonces et réservations à Quito, Guayaquil et Cuenca.",
+    "services": [
+      "Tarification",
+      "Annonces",
+      "Réservations",
+      "Synchronisation calendriers"
+    ],
+    "siteWeb": "https://bookhap.com/ec",
+    "commission": "5%"
+  },
+  {
+    "id": "uy1",
+    "nom": "Hoster",
+    "pays": "UY",
+    "ville": "Montevideo",
+    "description": "Administration de locations Airbnb à Montevideo et Punta del Este. Photos, prix, check-in, ménage et maintenance.",
+    "services": [
+      "Photos",
+      "Tarification",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.hoster.com.uy/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "uy2",
+    "nom": "Inmobiliaria Plus",
+    "pays": "UY",
+    "ville": "Montevideo",
+    "description": "Administration Airbnb à Montevideo et Punta del Este. Publication, prix, accueil, ménage et reporting mensuel.",
+    "services": [
+      "Publication",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://inmobiliaria.plus/administracion-de-airbnb-en-montevideo-y-punta-del-este/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "uy3",
+    "nom": "WeHost Uruguay",
+    "pays": "UY",
+    "ville": "Montevideo",
+    "description": "Gestion de locations temporaires à Montevideo. Annonce, prix, voyageurs, check-in et ménage.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs 24/7",
+      "Check-in",
+      "Ménage"
+    ],
+    "siteWeb": "https://wehosturuguay.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "uy4",
+    "nom": "Zafri Solutions",
+    "pays": "UY",
+    "ville": "Montevideo",
+    "description": "Gestion Airbnb à Montevideo et Punta del Este. Réservations, check-in, ménage et aménagement.",
+    "services": [
+      "Réservations",
+      "Check-in",
+      "Ménage",
+      "Aménagement"
+    ],
+    "siteWeb": "https://zafri.com.uy/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "uy5",
+    "nom": "PHPunta",
+    "pays": "UY",
+    "ville": "Punta del Este",
+    "description": "Gestion de locations vacances à Punta del Este, La Barra et Montevideo. Prix, diffusion, accueil et maintenance.",
+    "services": [
+      "Tarification",
+      "Diffusion multi-canaux",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://phpunta.uy/propietarios.html",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "uy6",
+    "nom": "uruBNB",
+    "pays": "UY",
+    "ville": "Montevideo",
+    "description": "Gestion de locations vacances en Uruguay. Publication, réservations, voyageurs et coordination locale.",
+    "services": [
+      "Publication",
+      "Réservations",
+      "Accueil voyageurs",
+      "Coordination locale"
+    ],
+    "siteWeb": "https://urubnb.com/?lang=es",
+    "commission": "15%",
+    "telephone": "+598 98 433 512",
+    "email": "hola@urubnb.com"
+  },
+  {
+    "id": "py1",
+    "nom": "Guaraní Capital",
+    "pays": "PY",
+    "ville": "Asunción",
+    "description": "Administration Airbnb à Asunción. Annonce, prix, voyageurs, ménage, maintenance et liquidation mensuelle.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://book.guaranicapital.com/propietarios/",
+    "commission": "15%",
+    "whatsapp": "+595 983 118 881",
+    "email": "info@guaranicapital.com"
+  },
+  {
+    "id": "py2",
+    "nom": "Aura Capital",
+    "pays": "PY",
+    "ville": "Asunción",
+    "description": "Administration de locations courte durée à Asunción pour propriétaires à l’étranger. Annonces, accueil, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://auracapital.com.py/es/administracion-alquileres-paraguay/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "py3",
+    "nom": "Arrendus",
+    "pays": "PY",
+    "ville": "Asunción",
+    "description": "Gestion à distance de locations au Paraguay. Panel en ligne, voyageurs, ménage et reporting mensuel.",
+    "services": [
+      "Panel propriétaire",
+      "Accueil voyageurs 24/7",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://arrendus.com.py/propietarios/",
+    "commission": "10%"
+  },
+  {
+    "id": "py4",
+    "nom": "MOA Properties",
+    "pays": "PY",
+    "ville": "Asunción",
+    "description": "Gestion de locations courte durée à Asunción. Annonce, voyageurs, ménage, prix et reporting mensuel.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs 24/7",
+      "Ménage",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.moa-properties.com/",
+    "commission": "20%"
+  },
+  {
+    "id": "bo1",
+    "nom": "Nuna Wasi",
+    "pays": "BO",
+    "ville": "La Paz",
+    "description": "Administration de locations Airbnb à La Paz. Accueil des voyageurs et suivi du logement.",
+    "services": [
+      "Gestion Airbnb",
+      "Accueil voyageurs",
+      "Entretien",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.nunawasibolivia.com/",
+    "commission": "Sur devis",
+    "telephone": "+591 2 277 9777",
+    "email": "contacto@nunawasibolivia.com"
+  },
+  {
+    "id": "bo2",
+    "nom": "Porto Vacanze",
+    "pays": "BO",
+    "ville": "La Paz",
+    "description": "Gestion boutique de locations à La Paz. Ménage, maintenance, voyageurs, prix et reporting mensuel.",
+    "services": [
+      "Ménage",
+      "Maintenance",
+      "Accueil voyageurs",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://portovacanze.com/es/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "bo3",
+    "nom": "Fourtaleza",
+    "pays": "BO",
+    "ville": "La Paz",
+    "description": "Commercialisation et gestion de locations Airbnb à La Paz.",
+    "services": [
+      "Commercialisation Airbnb",
+      "Gestion locative",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://fourtaleza.com.bo/servicios",
+    "commission": "Sur devis",
+    "telephone": "+591 775 725 26",
+    "email": "contacto@fourtaleza.com.bo"
+  },
+  {
+    "id": "ve1",
+    "nom": "GoUppers",
+    "pays": "VE",
+    "ville": "Caracas",
+    "description": "Gestion de locations vacances à Caracas et sur l’île de Margarita. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.gouppers.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "ve2",
+    "nom": "Genuino Host",
+    "pays": "VE",
+    "ville": "Caracas",
+    "description": "Gestion Airbnb à Caracas, Margarita, La Guaira et Higuerote. Accueil, ménage, réparations et liquidation mensuelle.",
+    "services": [
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting",
+      "Application propriétaire"
+    ],
+    "siteWeb": "https://genuinohost.com/propietarios",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "gy1",
+    "nom": "Troperti Guyana",
+    "pays": "GY",
+    "ville": "Georgetown",
+    "description": "Gestion de locations vacances au Guyana. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://troperti-gy.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "gy2",
+    "nom": "Paradigm Realty",
+    "pays": "GY",
+    "ville": "Georgetown",
+    "description": "Gestion Airbnb à Georgetown. Annonce, prix, voyageurs, ménage et relevé mensuel.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://paradigmrealty.gy/management",
+    "commission": "Sur devis",
+    "telephone": "+592 624 8198",
+    "email": "n.duggan@paradigmrealty.gy"
+  },
+  {
+    "id": "gy3",
+    "nom": "Prime Real Estate Guyana",
+    "pays": "GY",
+    "ville": "Georgetown",
+    "description": "Gestion de locations courte durée à Georgetown. Photos, prix, support 24h/24, ménage et maintenance.",
+    "services": [
+      "Photos",
+      "Tarification",
+      "Support 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://primerealestateguyana.com/",
+    "commission": "Sur devis",
+    "telephone": "+592 664 3496"
+  },
+  {
+    "id": "sr1",
+    "nom": "Greenleaf Residences",
+    "pays": "SR",
+    "ville": "Paramaribo",
+    "description": "Gestion de locations courte durée à Paramaribo. Annonces, prix, voyageurs, ménage et reporting.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.greenleafresidences.com/our-services",
+    "commission": "Sur devis",
+    "telephone": "+597 852 6153",
+    "whatsapp": "+597 852 6153",
+    "email": "info@greenleafresidences.com"
+  },
+  {
+    "id": "sr2",
+    "nom": "Correa Suriname",
+    "pays": "SR",
+    "ville": "Paramaribo",
+    "description": "Gestion de locations à Paramaribo. Marketing, check-in, ménage, maintenance et suivi financier.",
+    "services": [
+      "Marketing",
+      "Check-in",
+      "Ménage",
+      "Maintenance",
+      "Suivi financier"
+    ],
+    "siteWeb": "https://www.correasuriname.nl/en/host-with-us",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "sr3",
+    "nom": "Kaido Management",
+    "pays": "SR",
+    "ville": "Paramaribo",
+    "description": "Gestion de locations courte durée au Suriname, avec suivi propriétaire et reporting.",
+    "services": [
+      "Gestion locative",
+      "Suivi propriétaire",
+      "Reporting"
+    ],
+    "siteWeb": "https://kaidomanagement.com/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "gf1",
+    "nom": "Check In Guyane",
+    "pays": "GF",
+    "ville": "Cayenne",
+    "description": "Conciergerie de location saisonnière à Cayenne, Rémire-Montjoly et Matoury. Annonce, accueil, ménage et maintenance.",
+    "services": [
+      "Création d’annonce",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Reporting"
+    ],
+    "siteWeb": "https://checkin-guyane.fr/",
+    "commission": "Sur devis",
+    "telephone": "+594 694 997 987",
+    "email": "contact@checkin-guyane.fr"
+  },
+  {
+    "id": "gf2",
+    "nom": "Kaz Émeraude",
+    "pays": "GF",
+    "ville": "Cayenne",
+    "description": "Conciergerie de locations saisonnières à Cayenne. Gestion opérationnelle et suivi du logement.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Entretien",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.kazemeraude.com/conciergerie-airbnb-cayenne",
+    "commission": "Sur devis",
+    "telephone": "+594 694 363 954",
+    "whatsapp": "+594 694 363 954",
+    "email": "contact@kazemeraude.fr"
+  },
+  {
+    "id": "gf3",
+    "nom": "YourHostHelper Cayenne",
+    "pays": "GF",
+    "ville": "Cayenne",
+    "description": "Conciergerie Airbnb à Cayenne. Photos, accueil, ménage et gestion complète.",
+    "services": [
+      "Photos",
+      "Accueil voyageurs 24/7",
+      "Ménage",
+      "Gestion locative"
+    ],
+    "siteWeb": "https://yourhosthelper.com/tarifs-conciergerie-cayenne/",
+    "commission": "20%"
+  },
+  {
+    "id": "gf4",
+    "nom": "Amazon Conciergerie Guyane",
+    "pays": "GF",
+    "ville": "Cayenne",
+    "description": "Gestion locative saisonnière à Cayenne et Kourou. Annonces, réservations, accueil et ménage.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.amazonconciergerie-guyane.com/gestion-locative/",
+    "commission": "Sur devis"
+  },
+  {
+    "id": "gf5",
+    "nom": "Hostel Toucan",
+    "pays": "GF",
+    "ville": "Cayenne",
+    "description": "Conciergerie de location saisonnière en Guyane. Annonces, réservations, accueil, ménage et reporting.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://hosteltoucan.com/proprietaires/",
+    "commission": "20%"
+  }
+]
