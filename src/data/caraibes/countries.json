@@ -10,7 +10,11 @@
       "Saint-François",
       "Le Gosier",
       "Petit-Bourg",
-      "Guadeloupe"
+      "Guadeloupe",
+      "Capesterre-Belle-Eau",
+      "Sainte-Anne",
+      "Bouillante",
+      "Les Abymes"
     ]
   },
   {
@@ -27,7 +31,9 @@
       "Le Diamant",
       "Rivière-Salée",
       "Martinique",
-      "Le Marin"
+      "Le Marin",
+      "Le François",
+      "La Trinité"
     ]
   },
   {
@@ -40,7 +46,8 @@
       "Grand Case",
       "Baie Orientale",
       "Hope Estate",
-      "Saint-Martin"
+      "Saint-Martin",
+      "Orient Bay"
     ]
   },
   {
@@ -52,7 +59,10 @@
       "Gustavia",
       "Saint-Jean",
       "Salines",
-      "Colombier"
+      "Colombier",
+      "Anse des Cayes",
+      "Toiny",
+      "Saint-Barthélemy"
     ]
   },
   {
@@ -88,7 +98,8 @@
       "Barbade",
       "Saint Lucy",
       "Speightstown",
-      "Hastings"
+      "Hastings",
+      "Saint James"
     ]
   },
   {
@@ -99,7 +110,9 @@
     "villes": [
       "Nassau",
       "Bahamas",
-      "Governor's Harbour"
+      "Governor's Harbour",
+      "Green Turtle Cay",
+      "Hope Town"
     ]
   },
   {
@@ -110,7 +123,9 @@
     "villes": [
       "San Juan",
       "Rincón",
-      "Luquillo"
+      "Luquillo",
+      "Manatí",
+      "Dorado"
     ]
   },
   {
@@ -122,7 +137,10 @@
       "Noord",
       "Oranjestad",
       "Palm Beach",
-      "Eagle Beach"
+      "Eagle Beach",
+      "Aruba",
+      "Malmok",
+      "Paradera"
     ]
   },
   {

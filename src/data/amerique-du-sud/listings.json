@@ -2146,5 +2146,74 @@
     "whatsapp": "+51 993 003 968",
     "email": "administracion@depahostperu.com",
     "id": "pe9"
+  },
+  {
+    "nom": "Aloja Properties",
+    "pays": "CO",
+    "ville": "Cartagena",
+    "description": "Gestion de locations courte durée à Cartagena. Voyageurs, ménage, tarifs et suivi du logement.",
+    "services": [
+      "Voyageurs",
+      "Ménage",
+      "Tarifs",
+      "Accueil",
+      "Suivi du bien"
+    ],
+    "siteWeb": "https://alojaproperties.com/",
+    "telephone": "+57 324 278 2953",
+    "whatsapp": "+57 324 278 2953",
+    "email": "info@alojaproperties.com",
+    "id": "co15"
+  },
+  {
+    "nom": "Aluna Stays",
+    "pays": "CO",
+    "ville": "Medellín",
+    "description": "Gestion de locations de vacances à Medellín. Prix, plateformes, ménage et logistique.",
+    "services": [
+      "Tarifs dynamiques",
+      "Annonces",
+      "Ménage",
+      "Voyageurs",
+      "Logistique"
+    ],
+    "siteWeb": "https://alunastays.com/",
+    "email": "info@alunastays.com",
+    "id": "co16"
+  },
+  {
+    "nom": "Casa Villegas",
+    "pays": "CO",
+    "ville": "Medellín",
+    "description": "Gestion Airbnb à Medellín. Annonces, prix, voyageurs, ménage, maintenance et RNT.",
+    "services": [
+      "Annonces",
+      "Tarifs dynamiques",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "RNT"
+    ],
+    "siteWeb": "https://casavillegas.co/",
+    "telephone": "+57 300 772 2332",
+    "whatsapp": "+57 300 772 2332",
+    "email": "hola@casavillegas.co",
+    "id": "co17"
+  },
+  {
+    "nom": "Guest Gurus",
+    "pays": "AR",
+    "ville": "Buenos Aires",
+    "description": "Gestion de locations temporaires à Buenos Aires. Annonces, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "Linge",
+      "Maintenance"
+    ],
+    "siteWeb": "https://guestgurus.com.ar/",
+    "commission": "15% à 25%",
+    "email": "contacto@guestgurus.com.ar",
+    "id": "ar15"
   }
 ]

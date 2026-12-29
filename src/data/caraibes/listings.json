@@ -3832,5 +3832,159 @@
     "telephone": "+590 590 51 18 54",
     "email": "info@missimmo.com",
     "id": "bl14"
+  },
+  {
+    "nom": "Tropicalia Rentals",
+    "pays": "PR",
+    "ville": "San Juan",
+    "description": "Gestion de locations de vacances à Porto Rico. Annonces, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Gestion locative"
+    ],
+    "siteWeb": "https://www.tropicaliarentals.com/",
+    "email": "hello@tropicaliarentals.com",
+    "id": "pr20"
+  },
+  {
+    "nom": "Premium Rental Management",
+    "pays": "PR",
+    "ville": "Manatí",
+    "description": "Gestion Airbnb à Porto Rico. Annonces, prix, voyageurs, ménage, maintenance et taxe de séjour.",
+    "services": [
+      "Annonces",
+      "Tarifs",
+      "Voyageurs",
+      "Ménage",
+      "Taxe de séjour"
+    ],
+    "siteWeb": "https://premiumrentalpr.com/",
+    "telephone": "+1 787 991 7070",
+    "whatsapp": "+1 787 991 7070",
+    "email": "info@premiumrentalpr.com",
+    "id": "pr21"
+  },
+  {
+    "nom": "Paradise Villas and Vacations",
+    "pays": "PR",
+    "ville": "Dorado",
+    "description": "Gestion de villas de vacances à Dorado et Porto Rico. Coordination des voyageurs, présentation du logement et suivi local.",
+    "services": [
+      "Gestion de villas",
+      "Voyageurs",
+      "Accueil",
+      "Entretien",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.gopvv.com/",
+    "telephone": "+1 787 915 0626",
+    "whatsapp": "+1 787 915 0626",
+    "email": "info@paradisevandv.com",
+    "id": "pr22"
+  },
+  {
+    "nom": "Premier Properties Antigua",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Gestion de locations de vacances à Antigua. Annonces, voyageurs, ménage, inspections et maintenance.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Inspections",
+      "Maintenance"
+    ],
+    "siteWeb": "https://premierpropertiesantigua.com/faqs/",
+    "telephone": "+1 268 778 6463",
+    "email": "saskia@premierpropertiesantigua.com",
+    "id": "ag11"
+  },
+  {
+    "nom": "AruHome Rentals",
+    "pays": "AW",
+    "ville": "Paradera",
+    "description": "Gestion de locations de vacances à Aruba pour propriétaires. Accueil, suivi du logement et locations saisonnières.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Suivi propriétaire",
+      "Locations de vacances",
+      "Entretien"
+    ],
+    "siteWeb": "https://aruhomevacation.com/about-us/",
+    "telephone": "+297 592 7402",
+    "email": "guest-aruhome@hotmail.com",
+    "id": "aw16"
+  },
+  {
+    "nom": "Property Management Cayman",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion de locations de vacances aux îles Caïmans. Annonces, ménage, maintenance et suivi propriétaire.",
+    "services": [
+      "Gestion locative",
+      "Annonces",
+      "Ménage",
+      "Maintenance",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://www.propertymanagementcayman.com/",
+    "telephone": "+1 345 924 9249",
+    "email": "rentals@propertymanagementcayman.com",
+    "id": "ky11"
+  },
+  {
+    "nom": "Home in Antigua",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Gestion de locations de vacances à Antigua. Annonces, réservations, ménage, maintenance et relevés.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://homeinantigua.com/management/",
+    "telephone": "+1 268 783 6951",
+    "whatsapp": "+1 268 783 6951",
+    "email": "info@homeinantigua.com",
+    "id": "ag12"
+  },
+  {
+    "nom": "Caicos Villa Management",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas et locations de vacances à Providenciales. Réservations, ménage, maintenance et relevés.",
+    "services": [
+      "Réservations",
+      "Ménage",
+      "Maintenance",
+      "Inspections",
+      "Relevés"
+    ],
+    "siteWeb": "https://caicosvillamanagement.com/property-management/",
+    "telephone": "+1 649 244 2606",
+    "id": "tc11"
+  },
+  {
+    "nom": "Blue Heron Vacations",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas de vacances à Providenciales. Locations, suivi propriétaire et évaluation des biens.",
+    "services": [
+      "Gestion de villas",
+      "Locations de vacances",
+      "Suivi propriétaire",
+      "Voyageurs",
+      "Entretien"
+    ],
+    "siteWeb": "https://blueherontci.com/",
+    "telephone": "+1 649 232 3901",
+    "email": "claudius@blueherontci.com",
+    "id": "tc12"
   }
 ]

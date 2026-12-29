@@ -2607,5 +2607,39 @@
     "telephone": "+33 6 14 11 39 51",
     "email": "contact@bricknoire.com",
     "id": "ci8"
+  },
+  {
+    "nom": "Adalia Properties",
+    "pays": "KE",
+    "ville": "Nairobi",
+    "description": "Gestion Airbnb et locations courte durée au Kenya. Annonces, voyageurs, ménage et relevés mensuels.",
+    "services": [
+      "Annonces",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "Check-in",
+      "Relevés"
+    ],
+    "siteWeb": "https://adalia.co.ke/",
+    "telephone": "+254 722 101 507",
+    "email": "info@adalia.co.ke",
+    "id": "ke9"
+  },
+  {
+    "nom": "Atlas Abodes",
+    "pays": "KE",
+    "ville": "Nairobi",
+    "description": "Gestion de locations courte durée à Nairobi. Annonces, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarifs",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://atlasabodes.co.ke/",
+    "telephone": "+254 724 012 413",
+    "email": "info@atlasabodes.co.ke",
+    "id": "ke10"
   }
 ]
