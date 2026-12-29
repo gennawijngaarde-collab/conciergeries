@@ -16,6 +16,12 @@ const markets = [
     description:
       'L’annuaire des conciergeries Airbnb dans les îles caribéennes, de la Guadeloupe et la Martinique jusqu’à Aruba, la Barbade et les îles Caïmans.',
   },
+  {
+    name: 'Amérique du Sud',
+    path: '/amerique-du-sud',
+    description:
+      'L’annuaire des conciergeries Airbnb en Amérique du Sud, du Brésil et de l’Argentine jusqu’au Pérou, à la Colombie et à la Guyane.',
+  },
 ];
 
 export default function Internationale() {
@@ -28,7 +34,7 @@ export default function Internationale() {
           </Badge>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 leading-tight">Internationale</h1>
           <p className="text-lg text-blue-100 leading-relaxed max-w-3xl">
-            Les conciergeries hors de France. L’Afrique et les Caraïbes ont chacune leur annuaire.
+            Les conciergeries hors de France. L’Afrique, les Caraïbes et l’Amérique du Sud ont chacune leur annuaire.
           </p>
         </div>
       </section>

@@ -20,6 +20,7 @@ const Footer = () => {
       { label: 'Internationale', path: '/internationale' },
       { label: 'Afrique', path: '/afrique' },
       { label: 'Caraïbes', path: '/caraibes' },
+      { label: 'Amérique du Sud', path: '/amerique-du-sud' },
     ],
     topCities: [
       { label: 'Paris', path: '/conciergeries?city=Paris' },

@@ -8,6 +8,7 @@ import { useAuth } from '@/context/AuthContext';
 const internationalLinks = [
   { path: '/afrique', label: 'Afrique' },
   { path: '/caraibes', label: 'Caraïbes' },
+  { path: '/amerique-du-sud', label: 'Amérique du Sud' },
 ];
 
 const compactNavPaths = ['/hub', '/outils-airbnb', '/faq', '/contact'];
@@ -120,7 +121,7 @@ const Header = () => {
               <Link
                 to="/internationale"
                 className={`px-2.5 py-2 rounded-lg text-sm font-medium transition-all inline-flex items-center gap-1 whitespace-nowrap ${
-                  isActive('/internationale') || isActive('/afrique') || isActive('/caraibes')
+                  isActive('/internationale') || isActive('/afrique') || isActive('/caraibes') || isActive('/amerique-du-sud')
                     ? 'bg-blue-600 text-white'
                     : 'text-gray-700 hover:bg-gray-100 hover:text-blue-600'
                 }`}
@@ -129,7 +130,7 @@ const Header = () => {
                 Internationale
                 <ChevronDown className="w-4 h-4" aria-hidden />
               </Link>
-              <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute right-0 top-full z-50 min-w-44 pt-1">
+              <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute right-0 top-full z-50 min-w-52 pt-1">
                 <div className="rounded-lg border border-gray-100 bg-white py-1 shadow-lg">
                   {internationalLinks.map((link) => (
                     <Link
@@ -214,7 +215,7 @@ const Header = () => {
                 to="/internationale"
                 onClick={closeMobileMenu}
                 className={`px-4 py-3 rounded-lg text-base font-medium transition-all min-h-11 flex items-center ${
-                  isActive('/internationale') || isActive('/afrique') || isActive('/caraibes')
+                  isActive('/internationale') || isActive('/afrique') || isActive('/caraibes') || isActive('/amerique-du-sud')
                     ? 'bg-blue-600 text-white'
                     : 'text-gray-700 hover:bg-gray-100 hover:text-blue-600'
                 }`}
