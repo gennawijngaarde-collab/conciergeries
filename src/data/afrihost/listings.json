@@ -2826,5 +2826,246 @@
     "siteWeb": "https://african.land/property-management",
     "commission": "25%",
     "id": "ng9"
+  },
+  {
+    "nom": "Conciergerie Azur Tunisie",
+    "pays": "TN",
+    "ville": "Hammamet",
+    "description": "Gestion locative saisonnière à Hammamet et Nabeul. Réservations, accueil, ménage et reversement propriétaire.",
+    "services": [
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://conciergerie-azur-tunisie.com/gestion-locative-hammamet-nabeul.html",
+    "commission": "20% à 30%",
+    "telephone": "+216 50 618 310",
+    "whatsapp": "+216 50 618 310",
+    "id": "tn10"
+  },
+  {
+    "nom": "Home in Tunisia",
+    "pays": "TN",
+    "ville": "Sousse",
+    "description": "Gestion locative et conciergerie à Sousse. Locations saisonnières, accueil, ménage et suivi à distance.",
+    "services": [
+      "Gestion locative",
+      "Locations saisonnières",
+      "Accueil",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.homeintunisia.com/fr/p/gestion-locative-conciergerie",
+    "telephone": "+216 73 210 426",
+    "email": "contact@homeintunisia.com",
+    "id": "tn11"
+  },
+  {
+    "nom": "My Home IT Tunisie",
+    "pays": "TN",
+    "ville": "La Marsa",
+    "description": "Conciergerie Airbnb et Booking en Tunisie. Gestion complète ou co-hôte à distance pour propriétaires.",
+    "services": [
+      "Annonces",
+      "Voyageurs 24h/24",
+      "Tarification dynamique",
+      "Ménage",
+      "Espace propriétaire"
+    ],
+    "siteWeb": "https://www.myhomeit.fr/tunisie",
+    "commission": "10% ou 20% TTC",
+    "telephone": "+33 1 59 44 02 51",
+    "id": "tn12"
+  },
+  {
+    "nom": "Cozy Apartments Ghana",
+    "pays": "GH",
+    "ville": "Accra",
+    "description": "Gestion de locations courte durée à Accra depuis 2019. Voyageurs, ménage, design et conformité.",
+    "services": [
+      "Gestion locative",
+      "Voyageurs",
+      "Ménage",
+      "Design",
+      "Conformité"
+    ],
+    "siteWeb": "https://www.cozyapartmentsghana.com/page/owners",
+    "telephone": "+233 20 380 3318",
+    "email": "cozyapartmentsgh@gmail.com",
+    "id": "gh8"
+  },
+  {
+    "nom": "Holistay Ghana",
+    "pays": "GH",
+    "ville": "Accra",
+    "description": "Gestion d'appartements courte durée à Accra. Maintenance, voyageurs, encaissement et relevés.",
+    "services": [
+      "Gestion locative",
+      "Maintenance",
+      "Voyageurs",
+      "Encaissement",
+      "Relevés"
+    ],
+    "siteWeb": "https://holistaygh.com/our-services/",
+    "telephone": "+233 243 290 838",
+    "email": "priscilla@holistaygh.com",
+    "id": "gh9"
+  },
+  {
+    "nom": "Monkoncierge",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "description": "Conciergerie et gestion locative à Abidjan. Mise en marché, séjours voyageurs et entretien des biens.",
+    "services": [
+      "Gestion locative",
+      "Voyageurs",
+      "Entretien",
+      "Assistance 7j/7",
+      "Équipements"
+    ],
+    "siteWeb": "https://monkoncierge.com/",
+    "telephone": "+225 07 09 05 57 40",
+    "email": "contact@monkoncierge.com",
+    "id": "ci9"
+  },
+  {
+    "nom": "KYMS Group",
+    "pays": "TZ",
+    "ville": "Zanzibar",
+    "description": "Gestion de villas à Zanzibar. Voyageurs, ménage, maintenance, réservations et relevés propriétaires.",
+    "services": [
+      "Gestion de villas",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://www.kyms-group.com/property-management",
+    "telephone": "+255 715 423 242",
+    "email": "hello@kyms-group.com",
+    "id": "tz6"
+  },
+  {
+    "nom": "Asana Living",
+    "pays": "TZ",
+    "ville": "Zanzibar",
+    "description": "Gestion locative de villas à Zanzibar. Réservations, accueil, ménage, maintenance et relevés mensuels.",
+    "services": [
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://asanazanzibar.com/en/asana-living",
+    "telephone": "+40 728 850 349",
+    "email": "asanazanzibar@gmail.com",
+    "id": "tz7"
+  },
+  {
+    "nom": "L'Intendance de Nosy Be",
+    "pays": "MG",
+    "ville": "Nosy Be",
+    "description": "Conciergerie et gestion de villas à Nosy Be. Locations saisonnières, accueil, entretien et relevés mensuels.",
+    "services": [
+      "Locations saisonnières",
+      "Accueil voyageurs",
+      "Entretien",
+      "Conciergerie",
+      "Relevés"
+    ],
+    "siteWeb": "https://www.intendancenosybe.com/",
+    "commission": "20% à 30%",
+    "telephone": "+261 34 85 53 570",
+    "whatsapp": "+261 34 85 53 570",
+    "email": "contact@intendancenosybe.com",
+    "id": "mg6"
+  },
+  {
+    "nom": "Kennah",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion de locations courte durée au Caire. Aménagement, annonces, voyageurs, ménage et tableau de bord propriétaire.",
+    "services": [
+      "Annonces",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "Maintenance",
+      "Tarification"
+    ],
+    "siteWeb": "https://kennahstays.com/list_your_property",
+    "commission": "Le propriétaire conserve 75%",
+    "telephone": "+20 100 145 7687",
+    "email": "info@kennahstays.com",
+    "id": "eg9"
+  },
+  {
+    "nom": "Regypt",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion de locations journalières au Caire, notamment Maadi, Zamalek et New Cairo. Annonces, voyageurs et ménage.",
+    "services": [
+      "Préparation",
+      "Annonces",
+      "Voyageurs",
+      "Check-in",
+      "Ménage"
+    ],
+    "siteWeb": "https://regypt.com/en/owners/short-term-rental-management",
+    "telephone": "+20 103 203 3320",
+    "id": "eg10"
+  },
+  {
+    "nom": "Bayora Stays",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion de locations courte durée au Grand Caire. Tarifs, réservations, voyageurs, ménage et relevés mensuels.",
+    "services": [
+      "Tarification",
+      "Réservations",
+      "Voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://bayorastays.com/property-management",
+    "commission": "20%",
+    "telephone": "+20 105 092 6273",
+    "whatsapp": "+20 105 092 6273",
+    "id": "eg11"
+  },
+  {
+    "nom": "Haven Stays",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion de short-lets à Lagos pour propriétaires, y compris la diaspora. Annonces, voyageurs, ménage et relevés.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Check-in",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://havenstaysng.com/property-management",
+    "telephone": "+234 810 615 6641",
+    "email": "hello@havenstaysng.com",
+    "id": "ng10"
+  },
+  {
+    "nom": "Foreal Estate Management",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion de short-lets sur le corridor de Lekki. Voyageurs, ménage, maintenance et relevés mensuels.",
+    "services": [
+      "Short-lets",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://forealestatemanagement.com/",
+    "commission": "25%",
+    "id": "ng11"
   }
 ]

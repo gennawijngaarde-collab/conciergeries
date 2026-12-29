@@ -4388,5 +4388,69 @@
     "telephone": "+1 649 431 8061",
     "email": "info@tvr.tc",
     "id": "tc13"
+  },
+  {
+    "nom": "Barbados Sotheby's International Realty",
+    "pays": "BB",
+    "ville": "Barbade",
+    "description": "Gestion de propriétés et locations de vacances à la Barbade. Inspections, accueil des voyageurs, maintenance et relevés propriétaires.",
+    "services": [
+      "Gestion locative",
+      "Locations de vacances",
+      "Inspections",
+      "Accueil voyageurs",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.barbadossothebysrealty.com/services/property-management",
+    "telephone": "+1 246 243 8738",
+    "id": "bb20"
+  },
+  {
+    "nom": "Whiteglass Getaways Bahamas",
+    "pays": "BS",
+    "ville": "Nassau",
+    "description": "Gestion de villas de vacances aux Bahamas. Annonces, prix dynamiques, voyageurs 24h/24, ménage et relevés.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://whiteglassgetaways.com/the-bahamas/",
+    "telephone": "+1 888 364 5040",
+    "id": "bs18"
+  },
+  {
+    "nom": "Salt Property Management",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de maisons de vacances à Curaçao. Annonces, réservations, check-in, ménage, maintenance et conciergerie.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.salt-propertymanagement.nl/verhuurder/",
+    "id": "cw18"
+  },
+  {
+    "nom": "Chrissi's Curacao",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de villas et locations de vacances à Curaçao. Voyageurs, ménage, inspections et maintenance.",
+    "services": [
+      "Gestion de villas",
+      "Voyageurs",
+      "Ménage",
+      "Inspections",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.chrissis-curacao.com/",
+    "telephone": "+599 9 510 8256",
+    "email": "info@chrissis-curacao.com",
+    "id": "cw19"
   }
 ]

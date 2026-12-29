@@ -2379,5 +2379,90 @@
     "telephone": "+51 912 407 529",
     "email": "contacto@homiebnb.com",
     "id": "pe10"
+  },
+  {
+    "nom": "Wynwood House Colombie",
+    "pays": "CO",
+    "ville": "Bogotá",
+    "description": "Gestion d'appartements en location courte durée à Bogotá et en Colombie. Opération complète, voyageurs et ménage.",
+    "services": [
+      "Gestion locative",
+      "Voyageurs 24h/24",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://wynwood-house.com/owner-partner/",
+    "telephone": "+1 786 841 2518",
+    "email": "sales@wynwood-house.com",
+    "id": "co20"
+  },
+  {
+    "nom": "MODOS",
+    "pays": "CO",
+    "ville": "Bogotá",
+    "description": "Administration de locations courte durée en Colombie. Mise en ligne, prix dynamiques, voyageurs, ménage et relevés.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://modos.com.co/",
+    "telephone": "+57 310 786 6763",
+    "whatsapp": "+57 310 786 6763",
+    "email": "felipe@modos.com.co",
+    "id": "co21"
+  },
+  {
+    "nom": "Wynwood House Pérou",
+    "pays": "PE",
+    "ville": "Lima",
+    "description": "Gestion d'appartements en location courte durée à Lima. Opération complète, voyageurs, ménage et maintenance.",
+    "services": [
+      "Gestion locative",
+      "Voyageurs 24h/24",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://wynwood-house.com/owner-partner/",
+    "telephone": "+51 987 405 275",
+    "email": "sales@wynwood-house.com",
+    "id": "pe11"
+  },
+  {
+    "nom": "Costa Home Rentals",
+    "pays": "CL",
+    "ville": "Viña del Mar",
+    "description": "Administration boutique de locations courte durée à Viña del Mar, Concón et Las Condes. Annonces, prix, ménage et voyageurs.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Ménage",
+      "Voyageurs 24h/24",
+      "Photos"
+    ],
+    "siteWeb": "https://www.costahome.cl/rentabiliza.html",
+    "email": "imoreno@costahome.cl",
+    "id": "cl13"
+  },
+  {
+    "nom": "Bee Host",
+    "pays": "EC",
+    "ville": "Quito",
+    "description": "Administration Airbnb à Quito. Tarifs, calendrier, voyageurs, ménage et maintenance.",
+    "services": [
+      "Tarification",
+      "Calendrier",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://lp.bee-property.com/home-administracionbee",
+    "commission": "12% ou 18%",
+    "telephone": "+593 99 475 4599",
+    "id": "ec9"
   }
 ]
