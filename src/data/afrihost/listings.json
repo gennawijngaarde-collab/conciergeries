@@ -3067,5 +3067,601 @@
     "siteWeb": "https://forealestatemanagement.com/",
     "commission": "25%",
     "id": "ng11"
+  },
+  {
+    "nom": "Flatlab Tunisie",
+    "pays": "TN",
+    "ville": "Tunis",
+    "description": "Gestion locative Airbnb à Tunis, La Marsa, Sidi Bou Saïd et Hammamet. Équipe francophone, ménage inclus et reporting mensuel.",
+    "services": [
+      "Gestion locative",
+      "Ménage",
+      "Linge",
+      "Conciergerie",
+      "Reporting"
+    ],
+    "siteWeb": "https://flat-lab.com/fr/tunisie",
+    "email": "contact@flat-lab.com",
+    "commission": "20% tout inclus",
+    "id": "tn13"
+  },
+  {
+    "nom": "SuperHost Tunisia",
+    "pays": "TN",
+    "ville": "La Marsa",
+    "description": "Conciergerie et location de vacances en Tunisie. Mise en location des logements de propriétaires, de La Marsa à Djerba.",
+    "services": [
+      "Mise en location",
+      "Conciergerie",
+      "Accueil voyageurs",
+      "Transferts",
+      "Support WhatsApp"
+    ],
+    "siteWeb": "https://www.superhost.com.tn/en",
+    "telephone": "+216 24 336 335",
+    "whatsapp": "+216 24 336 335",
+    "email": "contact@superhost.com.tn",
+    "id": "tn14"
+  },
+  {
+    "nom": "Kapital Conseil Immobilier",
+    "pays": "SN",
+    "ville": "Dakar",
+    "description": "Gestion locative à Dakar pour propriétaires et diaspora, y compris location saisonnière Airbnb et Booking.",
+    "services": [
+      "Gestion locative",
+      "Location saisonnière",
+      "Reporting",
+      "Maintenance",
+      "Suivi diaspora"
+    ],
+    "siteWeb": "https://kapitalconseilimmobilier.com/gestion-locative-dakar-senegal/",
+    "telephone": "+221 77 926 22 34",
+    "whatsapp": "+221 77 926 22 34",
+    "email": "contact@kapitalconseilimmobilier.com",
+    "commission": "15% à 20% en saisonnier",
+    "id": "sn13"
+  },
+  {
+    "nom": "e-residence CI",
+    "pays": "CI",
+    "ville": "Abidjan",
+    "description": "Gestion déléguée de résidences meublées à Abidjan. Réservations, check-in, ménage et virement mensuel aux propriétaires.",
+    "services": [
+      "Réservations",
+      "Check-in",
+      "Ménage",
+      "Reporting",
+      "Maintenance"
+    ],
+    "siteWeb": "https://e-residence.ci/gestion-deleguee",
+    "commission": "18% à 28%",
+    "id": "ci10"
+  },
+  {
+    "nom": "Haven Suites",
+    "pays": "KE",
+    "ville": "Nairobi",
+    "description": "Gestion Airbnb à Nairobi et sur la côte kényane. Annonces, prix, voyageurs, ménage et reporting propriétaires.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://havensuitesbnb.com/",
+    "commission": "15%",
+    "id": "ke13"
+  },
+  {
+    "nom": "ZuriHaus Stays",
+    "pays": "KE",
+    "ville": "Nairobi",
+    "description": "Co-hosting et lancement Airbnb à Nairobi pour propriétaires, notamment la diaspora. Voyageurs 24h/24, prix et reporting.",
+    "services": [
+      "Co-hosting",
+      "Photos",
+      "Voyageurs 24h/24",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://zurihausstays.com/",
+    "email": "enquiries@zurihausstays.com",
+    "commission": "15%",
+    "id": "ke14"
+  },
+  {
+    "nom": "Astarron Signature",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion shortlet et Airbnb au Nigeria. Préparation, photos, calendriers, voyageurs, ménage et relevés propriétaires.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://astarron.com/owner-services/shortlet-management",
+    "telephone": "+234 813 389 9368",
+    "whatsapp": "+234 813 389 9368",
+    "email": "info@astarron.com",
+    "id": "ng12"
+  },
+  {
+    "nom": "Elegant Hospitality",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion d'appartements en courte durée à New Cairo. Ameublement, photos, prix, voyageurs et opérations quotidiennes.",
+    "services": [
+      "Gestion locative",
+      "Ameublement",
+      "Tarification",
+      "Voyageurs",
+      "Ménage"
+    ],
+    "siteWeb": "https://westayelegant.com/en/list-your-unit",
+    "telephone": "+20 10 2000 2253",
+    "email": "ahmed@elegantcairo.com",
+    "id": "eg12"
+  },
+  {
+    "nom": "BNB-Prestige",
+    "pays": "MU",
+    "ville": "Maurice",
+    "description": "Gestion de locations courte durée et entretien de biens à Maurice. Accompagnement des propriétaires et maximisation des revenus.",
+    "services": [
+      "Gestion locative",
+      "Entretien",
+      "Annonces",
+      "Voyageurs",
+      "Maintenance"
+    ],
+    "siteWeb": "https://bnb-prestige.com",
+    "email": "support@bnb-prestige.com",
+    "commission": "12%",
+    "id": "mu13"
+  },
+  {
+    "nom": "Orisun",
+    "pays": "MU",
+    "ville": "Trou aux Biches",
+    "description": "Gestion locative courte durée dans le nord de Maurice. Annonces, tarification, voyageurs 24h/24 et rapport mensuel.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Voyageurs 24h/24",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://orisun-living.com",
+    "email": "info@orisun-living.com",
+    "commission": "30%",
+    "id": "mu14"
+  },
+  {
+    "nom": "Blue Zebra Property Management",
+    "pays": "MU",
+    "ville": "Tamarin",
+    "description": "Gestion de biens et locations courte durée sur la côte ouest de Maurice. Réservations, voyageurs, ménage et maintenance.",
+    "services": [
+      "Locations courte durée",
+      "Réservations",
+      "Ménage",
+      "Maintenance",
+      "Gestion de biens"
+    ],
+    "siteWeb": "https://bluezebra.mu",
+    "telephone": "+230 5972 0191",
+    "email": "hello@bluezebra.mu",
+    "id": "mu15"
+  },
+  {
+    "nom": "Paradise Keys",
+    "pays": "MU",
+    "ville": "Albion",
+    "description": "Conciergerie et gestion locative saisonnière à Maurice. Check-in, photos, décoration, entretien et annonces.",
+    "services": [
+      "Check-in",
+      "Photos",
+      "Décoration",
+      "Entretien",
+      "Annonces"
+    ],
+    "siteWeb": "https://paradise-keys.com",
+    "telephone": "+230 5254 8853",
+    "email": "contact@paradise-keys.com",
+    "id": "mu16"
+  },
+  {
+    "nom": "Sealodge",
+    "pays": "MU",
+    "ville": "Grand Baie",
+    "description": "Conciergerie haut de gamme à Maurice. Gestion complète de propriétés en courte durée, tarification, ménage et portail propriétaire.",
+    "services": [
+      "Gestion locative",
+      "Tarification",
+      "Ménage",
+      "Accueil voyageurs",
+      "Portail propriétaire"
+    ],
+    "siteWeb": "https://www.sealodge-mauritius.com/fr",
+    "id": "mu17"
+  },
+  {
+    "nom": "Nosy Be Official",
+    "pays": "MG",
+    "ville": "Nosy Be",
+    "description": "Gestion de locations de vacances à Nosy Be et Nosy Komba. Annonces, photos, prix, voyageurs, ménage et rapports mensuels.",
+    "services": [
+      "Annonces",
+      "Photos",
+      "Tarification",
+      "Voyageurs",
+      "Ménage"
+    ],
+    "siteWeb": "https://www.nosybeofficial.com/",
+    "telephone": "+261 32 17 993 59",
+    "email": "contact@nosybeofficial.com",
+    "commission": "20%",
+    "id": "mg7"
+  },
+  {
+    "nom": "Althea",
+    "pays": "MU",
+    "ville": "Maurice",
+    "description": "Gestion de locations courte durée à Maurice depuis 2016. Plateformes, design, ménage et maintenance entre les séjours.",
+    "services": [
+      "Locations courte durée",
+      "Annonces",
+      "Design",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://althea.mu",
+    "telephone": "+230 5479 2123",
+    "email": "bonjour@althea.mu",
+    "id": "mu18"
+  },
+  {
+    "nom": "Serenity Signature Concierge",
+    "pays": "MU",
+    "ville": "Maurice",
+    "description": "Conciergerie et gestion Airbnb à Maurice. Annonces, voyageurs, check-in, ménage, linge et maintenance.",
+    "services": [
+      "Gestion Airbnb",
+      "Annonces",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://serenity.mu",
+    "telephone": "+230 5513 9749",
+    "email": "info@serenity.mu",
+    "id": "mu19"
+  },
+  {
+    "nom": "WeHost Maurice",
+    "pays": "MU",
+    "ville": "Maurice",
+    "description": "Gestion de locations de vacances à Maurice. Annonces, check-in, ménage, voyageurs et tableau de bord propriétaire.",
+    "services": [
+      "Annonces",
+      "Check-in",
+      "Ménage",
+      "Voyageurs",
+      "Tableau de bord"
+    ],
+    "siteWeb": "https://wehost.rentals",
+    "telephone": "+230 5908 4848",
+    "email": "contact@wehost.rentals",
+    "id": "mu20"
+  },
+  {
+    "nom": "Tides Properties",
+    "pays": "MU",
+    "ville": "Cap Malheureux",
+    "description": "Gestion de villas et appartements sur la côte nord de Maurice. Accueil des voyageurs et services dédiés aux propriétaires.",
+    "services": [
+      "Gestion locative",
+      "Accueil voyageurs",
+      "Ménage",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://tides-properties.com",
+    "telephone": "+230 5757 6857",
+    "email": "info@tides-properties.com",
+    "id": "mu21"
+  },
+  {
+    "nom": "letStay",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion de locations courte durée au Caire. Annonces, prix, voyageurs, ménage, maintenance et relevés mensuels.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://letstayhq.com",
+    "telephone": "+20 109 893 9777",
+    "whatsapp": "+20 109 893 9777",
+    "email": "hello@letstayhq.com",
+    "id": "eg13"
+  },
+  {
+    "nom": "SalHost",
+    "pays": "CV",
+    "ville": "Sal",
+    "description": "Gestion de locations courte durée à Sal. Annonces, voyageurs, ménage, maintenance et relevés mensuels pour propriétaires à l'étranger.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés"
+    ],
+    "siteWeb": "https://salhost.cv/pt/",
+    "telephone": "+238 586 81 97",
+    "email": "info@salhost.cv",
+    "commission": "15%",
+    "id": "cv4"
+  },
+  {
+    "nom": "I Love Boa Vista",
+    "pays": "CV",
+    "ville": "Boa Vista",
+    "description": "Gestion d'appartements de vacances à Boa Vista. Présence locale, ménage, maintenance, reporting et conformité locative.",
+    "services": [
+      "Gestion locative",
+      "Ménage",
+      "Maintenance",
+      "Reporting",
+      "Conformité"
+    ],
+    "siteWeb": "https://www.iloveboavista.com/en/property-management",
+    "email": "info@iloveboavista.com",
+    "id": "cv5"
+  },
+  {
+    "nom": "Albis Harena",
+    "pays": "CV",
+    "ville": "Sal",
+    "description": "Gestion complète de locations de vacances à Sal. Marketing, réservations, voyageurs, ménage et rapports mensuels.",
+    "services": [
+      "Marketing",
+      "Réservations",
+      "Voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.albisharena.com/list-your-property/",
+    "telephone": "+238 599 30 60",
+    "email": "albisharena@gmail.com",
+    "id": "cv6"
+  },
+  {
+    "nom": "ShortBookings",
+    "pays": "NA",
+    "ville": "Swakopmund",
+    "description": "Gestion de locations courte durée en Namibie. Marketing, réservations, voyageurs, ménage et relevés propriétaires.",
+    "services": [
+      "Marketing",
+      "Réservations",
+      "Voyageurs",
+      "Ménage",
+      "Relevés"
+    ],
+    "siteWeb": "https://shortbookings.net/",
+    "telephone": "+264 81 244 2139",
+    "email": "kernyticinvestments@gmail.com",
+    "id": "na5"
+  },
+  {
+    "nom": "Monalisa Apartments",
+    "pays": "TZ",
+    "ville": "Dar es Salaam",
+    "description": "Co-hosting de locations courte durée en Tanzanie. Annonces Airbnb et Booking, voyageurs, prix et coordination du ménage.",
+    "services": [
+      "Co-hosting",
+      "Annonces",
+      "Voyageurs",
+      "Tarification",
+      "Ménage"
+    ],
+    "siteWeb": "https://monalisa.co.tz/list-your-home/",
+    "telephone": "+255 737 397 700",
+    "whatsapp": "+255 737 397 700",
+    "email": "info@monalisa.co.tz",
+    "commission": "15% à 20%",
+    "id": "tz8"
+  },
+  {
+    "nom": "RPM Addis",
+    "pays": "ET",
+    "ville": "Addis Abeba",
+    "description": "Gestion immobilière à Addis-Abeba, y compris ménage Airbnb, maintenance et suivi des biens pour les propriétaires.",
+    "services": [
+      "Gestion locative",
+      "Ménage Airbnb",
+      "Maintenance",
+      "Inspections",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://rpm-addis.com/",
+    "telephone": "+251 941 470 586",
+    "email": "info@rpmaddis.com",
+    "id": "et6"
+  },
+  {
+    "nom": "Elevare Airbnb",
+    "pays": "BW",
+    "ville": "Gaborone",
+    "description": "Gestion de locations courte durée à Gaborone. Annonces, marketing, voyageurs, prix et coordination du ménage.",
+    "services": [
+      "Annonces",
+      "Marketing",
+      "Voyageurs",
+      "Tarification",
+      "Ménage"
+    ],
+    "siteWeb": "https://elevare-property-elevate.lovable.app/services",
+    "email": "russellpaledi@gmail.com",
+    "id": "bw4"
+  },
+  {
+    "nom": "HostPro Ghana",
+    "pays": "GH",
+    "ville": "Accra",
+    "description": "Gestion opérationnelle de locations courte durée à Accra. Voyageurs, prix, opérations et co-hosting sur les comptes propriétaires.",
+    "services": [
+      "Co-hosting",
+      "Voyageurs",
+      "Tarification",
+      "Opérations",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.hostpro.agency/",
+    "commission": "5% à 15%",
+    "id": "gh10"
+  },
+  {
+    "nom": "Apartments by Jenriana",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion de shortlets au Nigeria. Formule complète ou mise en ligne, voyageurs, maintenance, tableau de bord et versement mensuel.",
+    "services": [
+      "Gestion complète",
+      "Voyageurs",
+      "Maintenance",
+      "Tableau de bord",
+      "Versement mensuel"
+    ],
+    "siteWeb": "https://www.apartmentsbyjenriana.com/become-a-partner",
+    "telephone": "+234 902 411 4514",
+    "email": "hello@apartmentsbyjenriana.com",
+    "commission": "15% à 30%",
+    "id": "ng13"
+  },
+  {
+    "nom": "AstroHomes",
+    "pays": "NG",
+    "ville": "Abuja",
+    "description": "Gestion shortlet à Abuja, Lagos et Port Harcourt. Inspection, marketing, voyageurs, prix dynamiques et rapports mensuels.",
+    "services": [
+      "Inspection",
+      "Marketing",
+      "Voyageurs",
+      "Prix dynamiques",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.astrohomes.net/how-astrohomes-manages-shortlet-properties-in-abuja-lagos-and-port-harcourt-for-owners/",
+    "telephone": "+234 803 284 1515",
+    "id": "ng14"
+  },
+  {
+    "nom": "Wachem Guest House",
+    "pays": "TN",
+    "ville": "La Marsa",
+    "description": "Gestion complète Airbnb en Tunisie. Annonce, tarifs, voyageurs, accueil, ménage et relevé mensuel pour les propriétaires.",
+    "services": [
+      "Gestion Airbnb",
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage"
+    ],
+    "siteWeb": "https://w-g-h.com/gestion",
+    "telephone": "+33 7 45 26 60 84",
+    "whatsapp": "+33 7 45 26 60 84",
+    "email": "contact@w-g-h.com",
+    "commission": "10% à 20% HT",
+    "id": "tn15"
+  },
+  {
+    "nom": "Toucan Egypt",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion de locations courte durée au Caire, à El Gouna et sur la côte nord. Tarification, voyageurs, ménage et relevés mensuels.",
+    "services": [
+      "Gestion courte durée",
+      "Tarification",
+      "Voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://toucanegypt.com/",
+    "telephone": "+20 105 597 9799",
+    "email": "info@toucanegypt.com",
+    "id": "eg14"
+  },
+  {
+    "nom": "Niche Stays",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestionnaire de locations courte durée au Caire, sur la côte nord et à Ain Sokhna. Préparation, annonces, voyageurs, ménage et maintenance.",
+    "services": [
+      "Gestion courte durée",
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://niche-stays.com/about",
+    "email": "host@niche-stays.com",
+    "id": "eg15"
+  },
+  {
+    "nom": "LaCasa Stays",
+    "pays": "EG",
+    "ville": "Le Caire",
+    "description": "Gestion d'appartements courte durée au Caire. Photographie, tarification, voyageurs, ménage et reporting propriétaire.",
+    "services": [
+      "Gestion courte durée",
+      "Photographie",
+      "Tarification",
+      "Voyageurs",
+      "Ménage"
+    ],
+    "siteWeb": "https://lacasastays.com/",
+    "email": "support@lacasastays.com",
+    "commission": "25%",
+    "id": "eg16"
+  },
+  {
+    "nom": "Heristays",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Gestion shortlet d'immeubles entiers à Lagos. Ameublement, exploitation, plateformes, ménage et reporting propriétaire.",
+    "services": [
+      "Gestion shortlet",
+      "Ameublement",
+      "Plateformes",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://heristays.com/heristays-host-partner/",
+    "id": "ng15"
+  },
+  {
+    "nom": "Corinth Group",
+    "pays": "NG",
+    "ville": "Lagos",
+    "description": "Exploitation shortlet et appartements avec services à Lagos, Ikoyi, Victoria Island et Lekki. Accueil, ménage, tarification et reporting.",
+    "services": [
+      "Gestion shortlet",
+      "Accueil voyageurs",
+      "Ménage",
+      "Tarification",
+      "Reporting"
+    ],
+    "siteWeb": "https://corinthgrouplimited.com/services/short-let-management-lagos",
+    "telephone": "+234 906 810 7272",
+    "whatsapp": "+234 906 810 7272",
+    "email": "enquiries@corinthgrouplimited.com",
+    "id": "ng16"
   }
 ]

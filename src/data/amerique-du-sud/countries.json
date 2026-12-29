@@ -52,7 +52,9 @@
     "drapeau": "🇨🇱",
     "villes": [
       "Santiago",
-      "Viña del Mar"
+      "Viña del Mar",
+      "La Serena",
+      "Pucón"
     ]
   },
   {
@@ -101,7 +103,8 @@
     "nomFr": "Bolivie",
     "drapeau": "🇧🇴",
     "villes": [
-      "La Paz"
+      "La Paz",
+      "Santa Cruz"
     ]
   },
   {
@@ -138,7 +141,8 @@
     "nomFr": "Guyane",
     "drapeau": "🇬🇫",
     "villes": [
-      "Cayenne"
+      "Cayenne",
+      "Kourou"
     ]
   }
 ]

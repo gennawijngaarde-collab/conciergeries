@@ -4452,5 +4452,330 @@
     "telephone": "+599 9 510 8256",
     "email": "info@chrissis-curacao.com",
     "id": "cw19"
+  },
+  {
+    "nom": "Williams Villa Management",
+    "pays": "CW",
+    "ville": "Willemstad",
+    "description": "Gestion de villas et locations de vacances à Curaçao pour propriétaires internationaux. Annonces Airbnb, accueil, ménage, maintenance et relevés mensuels.",
+    "services": [
+      "Gestion locative",
+      "Annonces Airbnb",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Relevés mensuels"
+    ],
+    "siteWeb": "https://www.williams-villamanagement.com/",
+    "telephone": "+599 9 523 9463",
+    "email": "info@williams-villamanagement.com",
+    "id": "cw20"
+  },
+  {
+    "nom": "Check & Clean Conciergerie",
+    "pays": "MF",
+    "ville": "Bellevue",
+    "description": "Conciergerie de locations saisonnières à Saint-Martin. Accueil des voyageurs, ménage, linge et maintenance 24h/24 pour les propriétaires.",
+    "services": [
+      "Accueil voyageurs",
+      "Ménage",
+      "Linge",
+      "Maintenance 24h/24",
+      "Gestion locative"
+    ],
+    "siteWeb": "https://checkncleanconciergerie.com",
+    "telephone": "+590 690 88 22 75",
+    "email": "checknclean.sxm@gmail.com",
+    "id": "mf18"
+  },
+  {
+    "nom": "4U Real Estate",
+    "pays": "MF",
+    "ville": "Simpson Bay",
+    "description": "Agence immobilière à Sint Maarten et Saint-Martin. Gestion de locations saisonnières, tarification dynamique, accueil et maintenance.",
+    "services": [
+      "Locations saisonnières",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Maintenance",
+      "Relevés propriétaires"
+    ],
+    "siteWeb": "https://www.4u-realestate.org/the-agency-4u-real-estate/our-services/rental-management/",
+    "telephone": "+590 690 53 64 86",
+    "email": "contact@4u-realestate.org",
+    "id": "mf19"
+  },
+  {
+    "nom": "Properties Solutions",
+    "pays": "BL",
+    "ville": "Public",
+    "description": "Gestion technique de villas à Saint-Barthélemy. Entretien, inspections avant et après séjour, accueil des voyageurs et conciergerie.",
+    "services": [
+      "Gestion de villas",
+      "Inspections",
+      "Accueil voyageurs",
+      "Maintenance",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://propsolutions.fr/",
+    "telephone": "+590 690 35 58 30",
+    "email": "cepator@yahoo.fr",
+    "id": "bl17"
+  },
+  {
+    "nom": "Dojo On The Island",
+    "pays": "AG",
+    "ville": "English Harbour",
+    "description": "Gestion de locations courte durée à Antigua. Annonces, voyageurs, ménage et, en formule complète, piscine, jardin et maintenance.",
+    "services": [
+      "Annonces",
+      "Voyageurs",
+      "Ménage",
+      "Maintenance",
+      "Taxes de séjour"
+    ],
+    "siteWeb": "https://www.dojoontheisland.com/owner-agreements",
+    "telephone": "+1 268 779 3888",
+    "email": "dream@dojoontheisland.com",
+    "commission": "30% à 40%",
+    "id": "ag15"
+  },
+  {
+    "nom": "Antigua Estates",
+    "pays": "AG",
+    "ville": "Jolly Harbour",
+    "description": "Gestion locative et de villas à Jolly Harbour via PPA Ltd. Inspections, maintenance, accueil des voyageurs et relevés mensuels.",
+    "services": [
+      "Gestion locative",
+      "Inspections",
+      "Maintenance",
+      "Accueil voyageurs",
+      "Relevés mensuels"
+    ],
+    "siteWeb": "https://www.antiguaestates.com/property-management/",
+    "commission": "dès 150 USD/mois + 20%",
+    "id": "ag16"
+  },
+  {
+    "nom": "Coral Oasis",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas de luxe à Providenciales. Entretien, personnel, inspections, conformité et relevés financiers pour les propriétaires.",
+    "services": [
+      "Gestion de villas",
+      "Personnel",
+      "Maintenance",
+      "Inspections",
+      "Relevés financiers"
+    ],
+    "siteWeb": "https://www.coraloasistci.com/property-management",
+    "telephone": "+1 649 244 2827",
+    "email": "info@coraloasistci.com",
+    "id": "tc14"
+  },
+  {
+    "nom": "St. Martin Sotheby's Realty",
+    "pays": "MF",
+    "ville": "Marigot",
+    "description": "Gestion de villas et appartements de luxe à Saint-Martin et Sint Maarten. Commercialisation, réservations, personnel, entretien et conciergerie 24h/24.",
+    "services": [
+      "Gestion locative",
+      "Réservations",
+      "Personnel",
+      "Entretien",
+      "Conciergerie 24h/24"
+    ],
+    "siteWeb": "https://sxmsir.com/fr/stories/providing-the-best-property-management-services-in-saint-martin-and-sint-maarten",
+    "telephone": "+1 213 805 0840",
+    "email": "realestate@stmartinsothebysrealty.com",
+    "id": "mf20"
+  },
+  {
+    "nom": "LVM Group",
+    "pays": "BS",
+    "ville": "Harbour Island",
+    "description": "Gestion du programme locatif de résidences privées à Harbour Island. Tarifs, calendrier, sélection des voyageurs, inspections et reporting propriétaires.",
+    "services": [
+      "Programme locatif",
+      "Tarification",
+      "Sélection voyageurs",
+      "Inspections",
+      "Reporting"
+    ],
+    "siteWeb": "https://thelvmgroup.com/owners",
+    "telephone": "+1 646 643 0124",
+    "whatsapp": "+1 646 643 0124",
+    "email": "Jeff@thelvmgroup.com",
+    "id": "bs19"
+  },
+  {
+    "nom": "Reverie Collection",
+    "pays": "BS",
+    "ville": "Harbour Island",
+    "description": "Gestion de maisons de luxe à Harbour Island. Marketing, réservations, conciergerie, personnel, ménage et entretien pour les propriétaires.",
+    "services": [
+      "Marketing",
+      "Réservations",
+      "Conciergerie",
+      "Ménage",
+      "Entretien"
+    ],
+    "siteWeb": "https://reverie.optavate.com/join-the-reverie-collection/",
+    "telephone": "+1 720 772 8401",
+    "email": "info@reveriecollection.com",
+    "id": "bs20"
+  },
+  {
+    "nom": "Ten Sails",
+    "pays": "KY",
+    "ville": "George Town",
+    "description": "Gestion de locations de vacances à Grand Cayman. Stratégie tarifaire, voyageurs, maintenance et suivi propriétaire.",
+    "services": [
+      "Locations de vacances",
+      "Tarification",
+      "Voyageurs",
+      "Maintenance",
+      "Suivi propriétaire"
+    ],
+    "siteWeb": "https://tensails.ky/property-management/",
+    "telephone": "+1 345 526 1000",
+    "email": "contact@tensails.ky",
+    "id": "ky15"
+  },
+  {
+    "nom": "Eden Rock Villa Rental",
+    "pays": "BL",
+    "ville": "Saint-Jean",
+    "description": "Location et services de villas à Saint-Barthélemy. Conciergerie 24h/24, majordomes, chefs privés et accueil des voyageurs pour les propriétaires.",
+    "services": [
+      "Location de villas",
+      "Conciergerie 24h/24",
+      "Majordomes",
+      "Chefs privés",
+      "Accueil voyageurs"
+    ],
+    "siteWeb": "https://www.edenrockvillarental.com/en/st-barths/",
+    "telephone": "+590 590 29 81 70",
+    "email": "reservations.edenrock@oetkerhotels.com",
+    "id": "bl18"
+  },
+  {
+    "nom": "Le Barth Villas",
+    "pays": "BL",
+    "ville": "Gustavia",
+    "description": "Collection de villas à Saint-Barthélemy. Programme locatif, gestion de propriété, personnel et conciergerie pour les propriétaires.",
+    "services": [
+      "Programme locatif",
+      "Gestion de propriété",
+      "Personnel",
+      "Conciergerie",
+      "Ménage"
+    ],
+    "siteWeb": "https://www.lebarthvillas.com/en",
+    "telephone": "+590 590 77 49 49",
+    "whatsapp": "+590 690 76 96 00",
+    "email": "reservations@lebarthvillas.com",
+    "id": "bl19"
+  },
+  {
+    "nom": "Oasis Marigot",
+    "pays": "LC",
+    "ville": "Marigot Bay",
+    "description": "Commercialisation de villas à Sainte-Lucie pour les propriétaires. Réservations, conciergerie voyageurs et versement mensuel.",
+    "services": [
+      "Commercialisation",
+      "Réservations",
+      "Conciergerie",
+      "Transferts",
+      "Versement mensuel"
+    ],
+    "siteWeb": "https://www.oasismarigot.com/reservations/list-your-villa-with-us/",
+    "telephone": "+1 800 263 4202",
+    "email": "info@oasismarigot.com",
+    "commission": "25% à 35%",
+    "id": "lc12"
+  },
+  {
+    "nom": "My Villa In St-Barth",
+    "pays": "BL",
+    "ville": "Colombier",
+    "description": "Agence immobilière à Saint-Barthélemy. Location saisonnière de villas, gestion des réservations et suivi propriétaire, avec des honoraires de location plafonnés.",
+    "services": [
+      "Location saisonnière",
+      "Gestion des réservations",
+      "Suivi propriétaire",
+      "Taxe de séjour"
+    ],
+    "siteWeb": "https://www.myvillainstbarth.com/en/pages/our-fee",
+    "telephone": "+590 590 51 35 10",
+    "email": "contact@myvillainstbarth.com",
+    "commission": "jusqu'à 25%",
+    "id": "bl20"
+  },
+  {
+    "nom": "Caraibis",
+    "pays": "BL",
+    "ville": "Saint-Barthélemy",
+    "description": "Conciergerie de luxe pour villas à Saint-Barthélemy. Gestion des séjours, sélection de voyageurs et valorisation du bien pour les propriétaires.",
+    "services": [
+      "Gestion de villas",
+      "Conciergerie",
+      "Accueil voyageurs",
+      "Valorisation du bien"
+    ],
+    "siteWeb": "https://caraibis.com/saint-barthelemy/",
+    "whatsapp": "+33 7 63 70 34 28",
+    "email": "contact@caraibis.com",
+    "id": "bl21"
+  },
+  {
+    "nom": "The Source",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion de villas de luxe aux Turks-et-Caïcos. Programme locatif, personnel, conciergerie et entretien pour les propriétaires.",
+    "services": [
+      "Gestion de villas",
+      "Programme locatif",
+      "Personnel",
+      "Conciergerie",
+      "Entretien"
+    ],
+    "siteWeb": "https://thesource.tc/about/",
+    "telephone": "+1 888 413 3808",
+    "id": "tc15"
+  },
+  {
+    "nom": "Island Escapes",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestionnaire local de villas à Providenciales. Réservations, entretien quotidien, accueil des voyageurs et conciergerie.",
+    "services": [
+      "Gestion de propriété",
+      "Réservations",
+      "Entretien",
+      "Accueil voyageurs",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://islandescapestci.com",
+    "telephone": "+1 649 941 4006",
+    "email": "villarentals@islandescapestci.com",
+    "id": "tc16"
+  },
+  {
+    "nom": "Pavilion Management",
+    "pays": "TC",
+    "ville": "Providenciales",
+    "description": "Gestion boutique de villas aux Turks-et-Caïcos. Équipe dédiée par villa, accueil, ménage et services pour les propriétaires.",
+    "services": [
+      "Gestion de villas",
+      "Équipe dédiée",
+      "Accueil voyageurs",
+      "Ménage",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://pavilionmanagement.tc",
+    "telephone": "+1 649 231 6077",
+    "email": "reservations@pavilionmanagement.tc",
+    "id": "tc17"
   }
 ]
