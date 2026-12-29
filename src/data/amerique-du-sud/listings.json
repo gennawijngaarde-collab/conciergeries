@@ -80,6 +80,675 @@
     "commission": "18%"
   },
   {
+    "id": "br6",
+    "nom": "Auora",
+    "pays": "BR",
+    "ville": "São Paulo",
+    "description": "Gestion complète de locations saisonnières à São Paulo. Annonce, prix, voyageurs, ménage, linge hôtelier et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.auorahost.com.br/pt/proprietarios",
+    "commission": "Sur devis",
+    "telephone": "+55 11 99877-5268",
+    "whatsapp": "+55 11 99877-5268",
+    "email": "atendimento@auorahost.com.br"
+  },
+  {
+    "id": "br7",
+    "nom": "Anfitri",
+    "pays": "BR",
+    "ville": "São Paulo",
+    "description": "Administration Airbnb à São Paulo. Annonce, photos, prix, check-in, ménage hôtelier, maintenance et rapports mensuels.",
+    "services": [
+      "Création d’annonce",
+      "Tarification",
+      "Check-in",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://anfitri.com.br/",
+    "commission": "Sur devis",
+    "telephone": "+55 11 5297-0703",
+    "whatsapp": "+55 11 5104-4410",
+    "email": "falecom@anfitri.com.br"
+  },
+  {
+    "id": "br8",
+    "nom": "ÍZI Stays",
+    "pays": "BR",
+    "ville": "São Paulo",
+    "description": "Gestion Airbnb à São Paulo, notamment Paulista, Pinheiros, Itaim et Vila Olímpia. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://izistays.com.br/gestao-temporada-sao-paulo",
+    "commission": "15% à 25%",
+    "telephone": "+55 11 4003-7936",
+    "whatsapp": "+55 11 91217-5962",
+    "email": "contato@izistays.com.br"
+  },
+  {
+    "id": "br9",
+    "nom": "Meu Anfitrião",
+    "pays": "BR",
+    "ville": "São Paulo",
+    "description": "Gestion de locations saisonnières à São Paulo, avec opération complète, blanchisserie et linge. Annonces sur plus de 40 plateformes.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil 24h",
+      "Ménage et blanchisserie",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.meuanfitriao.com.br/",
+    "commission": "20% à São Paulo",
+    "telephone": "+55 11 3164-6966",
+    "whatsapp": "+55 11 99522-6533"
+  },
+  {
+    "id": "br10",
+    "nom": "B.Homy",
+    "pays": "BR",
+    "ville": "São Paulo",
+    "description": "Gestion professionnelle Airbnb à São Paulo et dans plus de 15 villes. Annonces, prix dynamiques, ménage, maintenance et décoration.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://bhomy.com/proprietarios",
+    "commission": "Sur devis",
+    "telephone": "+55 11 4673-2494",
+    "email": "contato@bhomy.com"
+  },
+  {
+    "id": "br11",
+    "nom": "marécarioca",
+    "pays": "BR",
+    "ville": "Rio de Janeiro",
+    "description": "Administration Airbnb à Rio, zone sud, centre, Barra et Recreio. Annonce, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil 24/7",
+      "Ménage",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://marecarioca.com.br/",
+    "commission": "15% à 25%",
+    "whatsapp": "+55 21 97061-9464",
+    "email": "contato@marecarioca.com.br"
+  },
+  {
+    "id": "br12",
+    "nom": "Prime Super Host",
+    "pays": "BR",
+    "ville": "Rio de Janeiro",
+    "description": "Gestion de locations saisonnières à Rio, zone sud et Barra. Annonces, réservations, check-in, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://primesuperhost.com.br/",
+    "commission": "Sur devis",
+    "telephone": "+55 21 97175-1144",
+    "whatsapp": "+55 21 97175-1144",
+    "email": "comercial@primesuperhost.com.br"
+  },
+  {
+    "id": "br13",
+    "nom": "Estadia Carioca",
+    "pays": "BR",
+    "ville": "Rio de Janeiro",
+    "description": "Gestion d’immeubles haut de gamme à Rio depuis 2012. Prix, annonces, voyageurs, ménage, maintenance et conciergerie.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.estadiacarioca.com.br/",
+    "commission": "Sur devis",
+    "telephone": "+55 21 3420-3436",
+    "whatsapp": "+55 21 98889-9659",
+    "email": "reservas@estadiacarioca.com.br"
+  },
+  {
+    "id": "br14",
+    "nom": "GB House & Co.",
+    "pays": "BR",
+    "ville": "Rio de Janeiro",
+    "description": "Gestion Airbnb et conciergerie privée à Rio. Annonce, voyageurs, check-in, ménage, inspection et maintenance.",
+    "services": [
+      "Gestion Airbnb",
+      "Accueil voyageurs",
+      "Check-in",
+      "Ménage",
+      "Conciergerie"
+    ],
+    "siteWeb": "https://www.gbhouseco.com.br/",
+    "commission": "25%",
+    "whatsapp": "+55 21 99355-6405"
+  },
+  {
+    "id": "br15",
+    "nom": "Hospedou",
+    "pays": "BR",
+    "ville": "Cabo Frio",
+    "description": "Administration de locations saisonnières à Cabo Frio, Arraial do Cabo, Búzios et Rio. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://hospedou.com/",
+    "commission": "Sur devis",
+    "whatsapp": "+55 22 99920-3688",
+    "email": "gestao@hospedou.com"
+  },
+  {
+    "id": "br16",
+    "nom": "D'HostHouse",
+    "pays": "BR",
+    "ville": "Búzios",
+    "description": "Gestion de maisons de temporada à Búzios, Cabo Frio, Rio, Florianópolis et Praia do Rosa. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://dhosthouse.com.br/proprietarios",
+    "commission": "Sur devis",
+    "whatsapp": "+55 21 99582-9033",
+    "email": "contato@dhosthouse.com.br"
+  },
+  {
+    "id": "br17",
+    "nom": "Xvantage",
+    "pays": "BR",
+    "ville": "Búzios",
+    "description": "Gestion de maisons haut de gamme à Búzios. Annonce, prix, sélection des voyageurs, ménage, maintenance et reversement.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://xvantage.com.br/buzios",
+    "commission": "18% à 25%",
+    "whatsapp": "+55 11 5028-7700",
+    "email": "atendimento@xvantage.com.br"
+  },
+  {
+    "id": "br18",
+    "nom": "Seazone",
+    "pays": "BR",
+    "ville": "Florianópolis",
+    "description": "Gestion Airbnb dans plus de 50 villes, avec une forte présence à Florianópolis. Annonce, prix, accueil, ménage et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://seazone.com.br/lps/gestao-de-airbnb",
+    "commission": "Sur devis",
+    "whatsapp": "+55 48 3112-1173",
+    "email": "contato@seazone.com.br"
+  },
+  {
+    "id": "br19",
+    "nom": "Férias Floripa",
+    "pays": "BR",
+    "ville": "Florianópolis",
+    "description": "Administration de locations saisonnières dans le sud de l’île, Campeche et Morro das Pedras. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.feriasfloripa.com.br/",
+    "commission": "Sur devis",
+    "whatsapp": "+55 48 99133-5152",
+    "email": "contato@feriasfloripa.com.br"
+  },
+  {
+    "id": "br20",
+    "nom": "535 Homes",
+    "pays": "BR",
+    "ville": "Salvador",
+    "description": "Gestion de locations saisonnières dans toute la Bahia. Annonces, prix, voyageurs 24h, ménage, maintenance et portail propriétaire.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil 24h",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://535homes.com.br/",
+    "commission": "27%",
+    "telephone": "+55 71 4042-2422",
+    "email": "info@535homes.com.br"
+  },
+  {
+    "id": "br21",
+    "nom": "Viva+71",
+    "pays": "BR",
+    "ville": "Salvador",
+    "description": "Administration Airbnb à Salvador, notamment Barra, Rio Vermelho et Pituba. Annonce, prix, linge, ménage et support voyageurs.",
+    "services": [
+      "Gestion Airbnb",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Maintenance"
+    ],
+    "siteWeb": "https://viva71.com.br/proprietarios",
+    "commission": "20%",
+    "email": "contato@viva71.com.br"
+  },
+  {
+    "id": "br22",
+    "nom": "NN Soluções",
+    "pays": "BR",
+    "ville": "Salvador",
+    "description": "Gestion de locations saisonnières à Salvador, avec offre à distance pour Brasília et São Paulo. Annonce, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.nnimoveis.com.br/",
+    "commission": "Sur devis",
+    "whatsapp": "+55 11 92199-3572",
+    "email": "contato@nnimoveis.com.br"
+  },
+  {
+    "id": "br23",
+    "nom": "Fortaleza Temporada",
+    "pays": "BR",
+    "ville": "Fortaleza",
+    "description": "Administration de locations saisonnières à Fortaleza. Annonces, réservations directes, voyageurs, ménage et relevés.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Réservations",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.fortalezatemporada.com/pt/proprietarios",
+    "commission": "Sur devis",
+    "telephone": "+55 85 98606-8222",
+    "whatsapp": "+55 85 98606-8222",
+    "email": "contato@fortalezatemporada.com.br"
+  },
+  {
+    "id": "br24",
+    "nom": "Holiday Stays",
+    "pays": "BR",
+    "ville": "Fortaleza",
+    "description": "Gestion de locations saisonnières basée à Fortaleza, avec plus de 380 biens. Annonces, prix, voyageurs, ménage et maintenance.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.holidaystays.net/pt/proprietarios",
+    "commission": "10% ou 15%",
+    "telephone": "+55 85 3514-5116",
+    "email": "holidaystaysoficial@gmail.com"
+  },
+  {
+    "id": "br25",
+    "nom": "Be My Guest",
+    "pays": "BR",
+    "ville": "Fortaleza",
+    "description": "Opération complète de locations saisonnières au Ceará depuis 2019. Photos, annonces, prix, ménage, maintenance et reversement.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.bemyguestbr.com/anuncie",
+    "commission": "Sur devis",
+    "whatsapp": "+55 85 2180-6105"
+  },
+  {
+    "id": "br26",
+    "nom": "HousiLoc",
+    "pays": "BR",
+    "ville": "Recife",
+    "description": "Gestion Airbnb et Booking à Recife, Muro Alto et Gravatá. Annonce, prix, voyageurs, ménage, linge et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage et linge",
+      "Maintenance"
+    ],
+    "siteWeb": "https://housiloc.com.br/",
+    "commission": "20%",
+    "whatsapp": "+55 81 93618-1314",
+    "email": "contato@housiloc.com.br"
+  },
+  {
+    "id": "br27",
+    "nom": "Flat na Praia",
+    "pays": "BR",
+    "ville": "Porto de Galinhas",
+    "description": "Gestion de flats à Porto de Galinhas, Muro Alto et sur le littoral jusqu’à Recife. Annonces, prix, voyageurs, ménage et relevés.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.flatnapraia.com/pt/proprietarios",
+    "commission": "20% du net",
+    "whatsapp": "+55 81 99936-4698"
+  },
+  {
+    "id": "br28",
+    "nom": "DUO Temporadas",
+    "pays": "BR",
+    "ville": "Porto de Galinhas",
+    "description": "Administration de flats à Porto de Galinhas, Tamandaré et Praia dos Carneiros. Annonces, prix, voyageurs, ménage et vistoria.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil 24h",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.duotemporadas.com.br/",
+    "commission": "20% du net",
+    "whatsapp": "+55 81 99486-9792"
+  },
+  {
+    "id": "br29",
+    "nom": "Liora Stays",
+    "pays": "BR",
+    "ville": "Curitiba",
+    "description": "Gestion de locations saisonnières à Curitiba. Photos, annonce, prix, voyageurs, ménage, maintenance et portail propriétaire.",
+    "services": [
+      "Création d’annonce",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://liorastays.com.br/",
+    "commission": "17% à 22%",
+    "whatsapp": "+55 41 99212-4375",
+    "email": "contato@liorastays.com.br"
+  },
+  {
+    "id": "br30",
+    "nom": "HostnJoy",
+    "pays": "BR",
+    "ville": "Belo Horizonte",
+    "description": "Gestion Airbnb dans 16 villes brésiliennes, siège à Belo Horizonte. Annonce, prix, voyageurs, ménage et reversement Pix.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil 24/7",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://hostnjoy.com.br/gestao-airbnb",
+    "commission": "16%",
+    "whatsapp": "+55 31 98604-4645",
+    "email": "contato@hostnjoy.com"
+  },
+  {
+    "id": "br31",
+    "nom": "MyStay",
+    "pays": "BR",
+    "ville": "Belo Horizonte",
+    "description": "Gestion de locations saisonnières exclusivement à Belo Horizonte. Réservations, voyageurs, ménage, maintenance et check-in.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Check-in"
+    ],
+    "siteWeb": "https://mystay.com.br/",
+    "commission": "Sur devis",
+    "telephone": "+55 31 9224-0094",
+    "email": "contato@mystay.com.br"
+  },
+  {
+    "id": "br32",
+    "nom": "Vamos Gramado",
+    "pays": "BR",
+    "ville": "Gramado",
+    "description": "Gestion de plus de 90 biens de temporada à Gramado et dans la Serra Gaúcha. Photos, annonces, check-in, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.vamosgramado.com.br/",
+    "commission": "Sur devis",
+    "telephone": "+55 54 99689-8907",
+    "whatsapp": "+55 54 99689-8907",
+    "email": "vamosgramado@gmail.com"
+  },
+  {
+    "id": "br33",
+    "nom": "Hostly",
+    "pays": "BR",
+    "ville": "Porto Alegre",
+    "description": "Gestion de locations de courte durée à Porto Alegre et dans la Serra Gaúcha. Annonces, prix, voyageurs, ménage et reporting.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil 24h",
+      "Ménage",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.hostly.com.br/",
+    "commission": "Sur devis",
+    "telephone": "+55 51 98907-5893",
+    "email": "falecom@hostly.com.br"
+  },
+  {
+    "id": "br34",
+    "nom": "Multistay",
+    "pays": "BR",
+    "ville": "Porto Alegre",
+    "description": "Gestion d’appartements de courte durée à Porto Alegre. Annonces, voyageurs, ménage, blanchisserie et maintenance.",
+    "services": [
+      "Annonces",
+      "Accueil voyageurs",
+      "Ménage",
+      "Blanchisserie",
+      "Maintenance"
+    ],
+    "siteWeb": "https://multistay.com.br/",
+    "commission": "Sur devis",
+    "whatsapp": "+55 51 9117-9774",
+    "email": "contato@multistay.com.br"
+  },
+  {
+    "id": "br35",
+    "nom": "Rezervo",
+    "pays": "BR",
+    "ville": "Porto Alegre",
+    "description": "Gestion totale de locations saisonnières à Porto Alegre. Voyageurs, arrivées, ménage, vistoria et reversement.",
+    "services": [
+      "Accueil voyageurs",
+      "Check-in",
+      "Ménage",
+      "Inspection",
+      "Reversement"
+    ],
+    "siteWeb": "https://www.rezervo.com.br/proprietario",
+    "commission": "Sur devis",
+    "telephone": "+55 51 99373-5836",
+    "email": "contato@rezervo.com.br"
+  },
+  {
+    "id": "br36",
+    "nom": "Carpediem Homes",
+    "pays": "BR",
+    "ville": "Natal",
+    "description": "Administration de locations saisonnières dans le Nordeste, siège à Natal. Annonces, prix, voyageurs, ménage et support 24h.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Accueil 24h",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://carpediemhomes.com.br/proprietario/",
+    "commission": "20% ou 25%",
+    "telephone": "+55 84 4020-5255",
+    "whatsapp": "+55 84 99216-3473",
+    "email": "contato@carpediemhomes.com.br"
+  },
+  {
+    "id": "br37",
+    "nom": "Qavi",
+    "pays": "BR",
+    "ville": "Natal",
+    "description": "Gestion de plus de 800 biens de temporada, surtout à Natal, Pipa et sur les plages du Rio Grande do Norte. Annonces, prix, ménage et reversement.",
+    "services": [
+      "Annonces multi-plateformes",
+      "Tarification dynamique",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.quartoavista.com.br/pt-BR/owners",
+    "commission": "Sur devis",
+    "whatsapp": "+55 84 98180-8282",
+    "email": "contato@quartoavista.com.br"
+  },
+  {
+    "id": "br38",
+    "nom": "Anfitrião BC",
+    "pays": "BR",
+    "ville": "Balneário Camboriú",
+    "description": "Gestion Airbnb à Balneário Camboriú et Praia Brava depuis 2019. Annonce, prix, check-in, ménage et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.anfitriaobc.com.br/",
+    "commission": "Sur devis",
+    "whatsapp": "+55 47 98893-9782",
+    "email": "contato@anfitriaobc.com.br"
+  },
+  {
+    "id": "br39",
+    "nom": "Curta Temporada",
+    "pays": "BR",
+    "ville": "Balneário Camboriú",
+    "description": "Gestion de plus de 70 biens à Balneário Camboriú et dans la région. Annonces, check-in, ménage, maintenance et relevés.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Check-in",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://www.curtabc.com.br/pt/proprietarios",
+    "commission": "Sur devis",
+    "whatsapp": "+55 47 99930-5782",
+    "email": "curtatemporadareservas@gmail.com"
+  },
+  {
+    "id": "br40",
+    "nom": "Zenva",
+    "pays": "BR",
+    "ville": "Brasília",
+    "description": "Gestion de locations saisonnières à Brasília. Photos, annonces, prix, voyageurs, ménage, linge et maintenance.",
+    "services": [
+      "Annonces",
+      "Tarification dynamique",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://zenva.com.br/gestao/",
+    "commission": "Sur devis",
+    "telephone": "+55 11 4230-0423",
+    "email": "comercial@zenva.com.br"
+  },
+  {
+    "id": "br41",
+    "nom": "Eferli",
+    "pays": "BR",
+    "ville": "Brasília",
+    "description": "Gestion professionnelle de locations saisonnières à Brasília. Annonces, prix, voyageurs, ménage, maintenance et suivi financier.",
+    "services": [
+      "Annonces",
+      "Tarification",
+      "Accueil voyageurs",
+      "Ménage",
+      "Maintenance"
+    ],
+    "siteWeb": "https://eferli.com/",
+    "commission": "Sur devis",
+    "whatsapp": "+55 61 99606-8166"
+  },
+  {
+    "id": "br42",
+    "nom": "I-GUest",
+    "pays": "BR",
+    "ville": "Foz do Iguaçu",
+    "description": "Administration de locations saisonnières à Foz do Iguaçu et sur la triple frontière. Réservations, gestion du bien et accueil voyageurs.",
+    "services": [
+      "Annonces",
+      "Réservations",
+      "Accueil voyageurs",
+      "Gestion du bien",
+      "Reporting"
+    ],
+    "siteWeb": "https://www.iguest.com.br/",
+    "commission": "Sur devis",
+    "telephone": "+55 45 3030-1566",
+    "whatsapp": "+55 45 99151-5042",
+    "email": "contato@iguest.com.br"
+  },
+  {
     "id": "ar1",
     "nom": "Oceanic Buenos Aires",
     "pays": "AR",
